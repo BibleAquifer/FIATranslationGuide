@@ -35,11 +35,11 @@
 "preferred_label": "حبيب"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Live.3",
@@ -49,11 +49,11 @@
 "preferred_label": "يَحْيَا"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "محبة"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "person:Gaius.4",
@@ -63,20 +63,6 @@
 "preferred_label": "غَايُسُ"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "مُلْتَزِم"
-},
-{
-"id": "keyterm:Faithfulness",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "أمانة"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -84,11 +70,18 @@
 "preferred_label": "اسم"
 },
 {
-"id": "keyterm:Church",
+"id": "keyterm:Ought",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "كنيسة"
+"preferred_label": "مُلْتَزِم"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "سَبَبُ فَرَحٍ"
 },
 {
 "id": "deity:Lord",
@@ -98,11 +91,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:CauseOfJoy",
+"id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "سَبَبُ فَرَحٍ"
+"preferred_label": "أمانة"
+},
+{
+"id": "keyterm:Church",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "كنيسة"
 },
 {
 "id": "keyterm:Pray",
@@ -181,6 +181,20 @@
 "preferred_label": "دِيمِتْرِيُوس"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "صُنْعُ ٱلسَّلَامِ"
+},
+{
 "id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.24,
@@ -202,11 +216,11 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:DoGood",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "يَصْنَعُ خَيْرًا"
 },
 {
 "id": "keyterm:True",
@@ -216,18 +230,11 @@
 "preferred_label": "حقّ"
 },
 {
-"id": "keyterm:DoGood",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "يَصْنَعُ خَيْرًا"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Hope",
@@ -237,25 +244,11 @@
 "preferred_label": "رَجَاء"
 },
 {
-"id": "keyterm:Peace",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "صُنْعُ ٱلسَّلَامِ"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "realia:Ink",
-"type": "realia",
-"confidence": 0.22,
-"match_method": "canonical",
-"preferred_label": "حِبْر"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "realia:Pen",
@@ -263,6 +256,13 @@
 "confidence": 0.22,
 "match_method": "canonical",
 "preferred_label": "قَلَم"
+},
+{
+"id": "realia:Ink",
+"type": "realia",
+"confidence": 0.22,
+"match_method": "canonical",
+"preferred_label": "حِبْر"
 },
 {
 "id": "flora:Reed",

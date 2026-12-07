@@ -21,6 +21,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.425,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.425,
@@ -28,11 +35,25 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Fellowship",
 "type": "keyterm",
-"confidence": 0.425,
+"confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "जीवन"
+"preferred_label": "सहभागिता"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "आनन्द का कारण"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "यीशु"
 },
 {
 "id": "keyterm:BearWitness",
@@ -47,27 +68,6 @@
 "confidence": 0.2625,
 "match_method": "canonical",
 "preferred_label": "सदा"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "आनन्द का कारण"
-},
-{
-"id": "keyterm:Fellowship",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "सहभागिता"
 }
 ]
 }
@@ -101,6 +101,13 @@
 "preferred_label": "पाप करना"
 },
 {
+"id": "keyterm:Fellowship",
+"type": "keyterm",
+"confidence": 0.3375,
+"match_method": "canonical",
+"preferred_label": "सहभागिता"
+},
+{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.3375,
@@ -108,11 +115,11 @@
 "preferred_label": "पवित्र करना"
 },
 {
-"id": "keyterm:Fellowship",
+"id": "keyterm:Live.3",
 "type": "keyterm",
-"confidence": 0.3375,
+"confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "सहभागिता"
+"preferred_label": "जीवन बिताना"
 },
 {
 "id": "keyterm:Truth",
@@ -129,11 +136,11 @@
 "preferred_label": "धर्मी होना"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "जीवन बिताना"
+"preferred_label": "यीशु"
 },
 {
 "id": "deity:Lord",
@@ -143,32 +150,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
 "id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "विश्वासयोग्यता"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "क्षमा करना"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
 },
 {
 "id": "keyterm:UnjustDeed",
@@ -178,18 +164,32 @@
 "preferred_label": "अधर्म का काम"
 },
 {
-"id": "keyterm:Propitiation",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "प्रायश्चित का ढकना"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "लहू"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "क्षमा करना"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "प्रायश्चित का ढकना"
 }
 ]
 }
@@ -223,11 +223,11 @@
 "preferred_label": "आज्ञा"
 },
 {
-"id": "keyterm:True",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "सच्चा"
+"preferred_label": "प्रेम"
 },
 {
 "id": "keyterm:Live.3",
@@ -237,18 +237,11 @@
 "preferred_label": "जीवन बिताना"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "बाध्य"
+"preferred_label": "सच्चा"
 },
 {
 "id": "keyterm:Beloved",
@@ -263,6 +256,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "सत्य"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "बाध्य"
 },
 {
 "id": "keyterm:StumblingBlock",
@@ -324,11 +324,11 @@
 "preferred_label": "दैनिक जीवन"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "शरीर"
+"preferred_label": "प्रेम"
 },
 {
 "id": "keyterm:Name",
@@ -336,20 +336,6 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "नाम"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "सदा"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
 },
 {
 "id": "keyterm:Sin",
@@ -364,6 +350,20 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "क्षमा करना"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "शरीर"
 }
 ]
 }
@@ -404,11 +404,25 @@
 "preferred_label": "अभिषिक्त"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "पवित्र"
+},
+{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "सत्य"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 },
 {
 "id": "keyterm:True",
@@ -425,11 +439,11 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Promise",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "प्रतिज्ञा"
 },
 {
 "id": "deity:HolySpirit",
@@ -439,25 +453,11 @@
 "preferred_label": "पवित्र आत्मा"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "पवित्र"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
-"id": "keyterm:Promise",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "प्रतिज्ञा"
+"preferred_label": "सदा"
 }
 ]
 }
@@ -519,13 +519,6 @@
 "preferred_label": "प्रिय"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "आशा"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -533,18 +526,25 @@
 "preferred_label": "शुद्ध"
 },
 {
-"id": "keyterm:Lawless",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "अधर्मी"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "आशा"
+},
+{
+"id": "keyterm:Lawless",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "अधर्मी"
 }
 ]
 }
@@ -606,6 +606,13 @@
 "preferred_label": "सत्य"
 },
 {
+"id": "keyterm:DailyLife",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "दैनिक जीवन"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -620,11 +627,11 @@
 "preferred_label": "स्नेह"
 },
 {
-"id": "keyterm:DailyLife",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "दैनिक जीवन"
+"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Always",
@@ -632,13 +639,6 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "सदा"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
 }
 ]
 }
@@ -665,18 +665,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.475,
-"match_method": "canonical",
-"preferred_label": "मन"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.475,
 "match_method": "canonical",
 "preferred_label": "आज्ञा"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.475,
+"match_method": "canonical",
+"preferred_label": "मन"
 },
 {
 "id": "keyterm:Condemn",
@@ -693,25 +693,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Beloved",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "प्रिय"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "सत्य"
+"preferred_label": "प्रेम"
 },
 {
 "id": "keyterm:Name",
@@ -721,11 +707,32 @@
 "preferred_label": "नाम"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Persuade",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
+"preferred_label": "समझाना-बुझाना"
+},
+{
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "प्रिय"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "सत्य"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "person:Jesus.2",
@@ -735,18 +742,11 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "समझाना-बुझाना"
+"preferred_label": "पवित्र आत्मा"
 }
 ]
 }
@@ -780,18 +780,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "आत्मा"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
 },
 {
 "id": "deity:HolySpirit",
@@ -815,20 +815,6 @@
 "preferred_label": "प्रिय"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.225,
@@ -836,11 +822,25 @@
 "preferred_label": "सत्य"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
 "id": "keyterm:Interpret",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "परखना"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "शरीर"
 }
 ]
 }
@@ -895,18 +895,11 @@
 "preferred_label": "बाध्य"
 },
 {
-"id": "keyterm:Propitiation",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "प्रायश्चित का ढकना"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
+"preferred_label": "पाप करना"
 },
 {
 "id": "keyterm:Life",
@@ -916,11 +909,18 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "पाप करना"
+"preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "प्रायश्चित का ढकना"
 }
 ]
 }
@@ -975,18 +975,11 @@
 "preferred_label": "उद्धारकर्ता"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
+"id": "person:GenericPerson",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "एक व्यक्ति"
 },
 {
 "id": "keyterm:Fear",
@@ -996,18 +989,11 @@
 "preferred_label": "भय"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "आज्ञा"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "गवाही देना"
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "person:Jesus.2",
@@ -1017,11 +1003,25 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
+"id": "keyterm:Commandment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "एक व्यक्ति"
+"preferred_label": "आज्ञा"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "गवाही देना"
 },
 {
 "id": "keyterm:CourtCase",
@@ -1031,11 +1031,11 @@
 "preferred_label": "मुकदमा"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Judgment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
+"preferred_label": "न्याय"
 }
 ]
 }
@@ -1069,18 +1069,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.52,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.52,
 "match_method": "canonical",
 "preferred_label": "प्रेम"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.52,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "keyterm:Commandment",
@@ -1149,13 +1149,6 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.3286,
@@ -1163,11 +1156,11 @@
 "preferred_label": "लहू"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2143,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "विश्वास करना"
+"preferred_label": "पवित्र आत्मा"
 },
 {
 "id": "keyterm:Truth",
@@ -1177,18 +1170,25 @@
 "preferred_label": "सत्य"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "सदा"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "यीशु"
 }
 ]
 }
@@ -1215,11 +1215,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "यहोवा"
+"preferred_label": "पाप करना"
 },
 {
 "id": "keyterm:Life",
@@ -1229,11 +1229,11 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "पाप करना"
+"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Always",
@@ -1250,6 +1250,13 @@
 "preferred_label": "अधर्म का काम"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "नाम"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
@@ -1262,20 +1269,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "बुद्धि"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "माँगना"
 },
 {
 "id": "keyterm:True",
@@ -1297,6 +1290,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "माँगना"
 },
 {
 "id": "realia:Image",

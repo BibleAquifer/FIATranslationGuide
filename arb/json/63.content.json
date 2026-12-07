@@ -35,25 +35,11 @@
 "preferred_label": "محبة"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "حظوة"
-},
-{
 "id": "keyterm:Peace",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "صُنْعُ ٱلسَّلَامِ"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "مختار"
 },
 {
 "id": "keyterm:Mercy",
@@ -63,11 +49,18 @@
 "preferred_label": "رَحْمَة"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "مختار"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
 },
 {
 "id": "deity:Lord",
@@ -77,11 +70,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "يَسوع"
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "حظوة"
 }
 ]
 }
@@ -115,18 +115,18 @@
 "preferred_label": "وَصِيَّة"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "يَحْيَا"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "محبة"
+},
+{
+"id": "keyterm:Live.3",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "يَحْيَا"
 },
 {
 "id": "keyterm:Truth",
@@ -136,18 +136,18 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "طَلَب"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "طَلَب"
 }
 ]
 }
@@ -181,39 +181,18 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Share",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "شَارَكَ"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "جَسَد"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "رَجَاء"
-},
-{
 "id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "مختار"
+},
+{
+"id": "keyterm:Share",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "شَارَكَ"
 },
 {
 "id": "deity:Lord",
@@ -230,11 +209,25 @@
 "preferred_label": "سَبَبُ فَرَحٍ"
 },
 {
-"id": "realia:Ink",
-"type": "realia",
-"confidence": 0.1829,
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "حِبْر"
+"preferred_label": "رَجَاء"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
 },
 {
 "id": "realia:Paper",
@@ -244,11 +237,11 @@
 "preferred_label": "وَرَق"
 },
 {
-"id": "realia:House",
+"id": "realia:Ink",
 "type": "realia",
-"confidence": 0.1543,
+"confidence": 0.1829,
 "match_method": "canonical",
-"preferred_label": "بَيْت"
+"preferred_label": "حِبْر"
 },
 {
 "id": "flora:Papyrus",
@@ -256,6 +249,13 @@
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "بَرْدِيّ"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "بَيْت"
 }
 ]
 }
