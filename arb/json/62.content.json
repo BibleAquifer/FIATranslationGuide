@@ -21,6 +21,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.425,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.425,
@@ -28,11 +35,25 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Fellowship",
 "type": "keyterm",
-"confidence": 0.425,
+"confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "حَيَاة"
+"preferred_label": "شَرِكَة"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "سَبَبُ فَرَحٍ"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
 },
 {
 "id": "keyterm:BearWitness",
@@ -47,27 +68,6 @@
 "confidence": 0.2625,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "سَبَبُ فَرَحٍ"
-},
-{
-"id": "keyterm:Fellowship",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "شَرِكَة"
 }
 ]
 }
@@ -101,6 +101,13 @@
 "preferred_label": "أَنْ يُخْطِئَ"
 },
 {
+"id": "keyterm:Fellowship",
+"type": "keyterm",
+"confidence": 0.3375,
+"match_method": "canonical",
+"preferred_label": "شَرِكَة"
+},
+{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.3375,
@@ -108,11 +115,11 @@
 "preferred_label": "يُطهِّر"
 },
 {
-"id": "keyterm:Fellowship",
+"id": "keyterm:Live.3",
 "type": "keyterm",
-"confidence": 0.3375,
+"confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "شَرِكَة"
+"preferred_label": "يَحْيَا"
 },
 {
 "id": "keyterm:Truth",
@@ -129,11 +136,11 @@
 "preferred_label": "التَّصَرُّفُ بِبِرّ"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "يَحْيَا"
+"preferred_label": "يَسوع"
 },
 {
 "id": "deity:Lord",
@@ -143,32 +150,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
 "id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "أمانة"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "يَغْفِرُ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
 },
 {
 "id": "keyterm:UnjustDeed",
@@ -178,18 +164,32 @@
 "preferred_label": "عَمَلٌ ظَالِم"
 },
 {
-"id": "keyterm:Propitiation",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "كرسي الرحمة"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "دم"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "يَغْفِرُ"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "كرسي الرحمة"
 }
 ]
 }
@@ -223,11 +223,11 @@
 "preferred_label": "وَصِيَّة"
 },
 {
-"id": "keyterm:True",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "حقّ"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Live.3",
@@ -237,18 +237,11 @@
 "preferred_label": "يَحْيَا"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "مُلْتَزِم"
+"preferred_label": "حقّ"
 },
 {
 "id": "keyterm:Beloved",
@@ -263,6 +256,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "حق"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "مُلْتَزِم"
 },
 {
 "id": "keyterm:StumblingBlock",
@@ -324,11 +324,11 @@
 "preferred_label": "الحياة اليومية"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "جَسَد"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Name",
@@ -336,20 +336,6 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "اسم"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Sin",
@@ -364,6 +350,20 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "يَغْفِرُ"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
 }
 ]
 }
@@ -404,11 +404,25 @@
 "preferred_label": "مَمْسوح"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "حق"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 },
 {
 "id": "keyterm:True",
@@ -425,11 +439,11 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Promise",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "وَعْد"
 },
 {
 "id": "deity:HolySpirit",
@@ -439,25 +453,11 @@
 "preferred_label": "الروح القدس"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
-"id": "keyterm:Promise",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "وَعْد"
+"preferred_label": "إِلى الأَبَد"
 }
 ]
 }
@@ -519,13 +519,6 @@
 "preferred_label": "حبيب"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "رَجَاء"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -533,18 +526,25 @@
 "preferred_label": "طَاهِر"
 },
 {
-"id": "keyterm:Lawless",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "أَثِيم"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "رَجَاء"
+},
+{
+"id": "keyterm:Lawless",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "أَثِيم"
 }
 ]
 }
@@ -606,6 +606,13 @@
 "preferred_label": "حق"
 },
 {
+"id": "keyterm:DailyLife",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "الحياة اليومية"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -620,11 +627,11 @@
 "preferred_label": "عاطِفَة"
 },
 {
-"id": "keyterm:DailyLife",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "الحياة اليومية"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Always",
@@ -632,13 +639,6 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -665,18 +665,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.475,
-"match_method": "canonical",
-"preferred_label": "قَلْب"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.475,
 "match_method": "canonical",
 "preferred_label": "وَصِيَّة"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.475,
+"match_method": "canonical",
+"preferred_label": "قَلْب"
 },
 {
 "id": "keyterm:Condemn",
@@ -693,25 +693,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Beloved",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "حبيب"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "حق"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Name",
@@ -721,11 +707,32 @@
 "preferred_label": "اسم"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Persuade",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "الروح القدس"
+"preferred_label": "إِقْنَاع"
+},
+{
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "حبيب"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 },
 {
 "id": "person:Jesus.2",
@@ -735,18 +742,11 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "إِقْنَاع"
+"preferred_label": "الروح القدس"
 }
 ]
 }
@@ -780,18 +780,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "رُوح"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "deity:HolySpirit",
@@ -815,20 +815,6 @@
 "preferred_label": "حبيب"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "جَسَد"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.225,
@@ -836,11 +822,25 @@
 "preferred_label": "حق"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
 "id": "keyterm:Interpret",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "اختبار"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
 }
 ]
 }
@@ -895,18 +895,11 @@
 "preferred_label": "مُلْتَزِم"
 },
 {
-"id": "keyterm:Propitiation",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "كرسي الرحمة"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "أَنْ يُخْطِئَ"
 },
 {
 "id": "keyterm:Life",
@@ -916,11 +909,18 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "كرسي الرحمة"
 }
 ]
 }
@@ -975,18 +975,11 @@
 "preferred_label": "مُخَلِّص"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
+"id": "person:GenericPerson",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "شخص"
 },
 {
 "id": "keyterm:Fear",
@@ -996,18 +989,11 @@
 "preferred_label": "خوف"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "وَصِيَّة"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "يؤمن"
 },
 {
 "id": "person:Jesus.2",
@@ -1017,11 +1003,25 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
+"id": "keyterm:Commandment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "شخص"
+"preferred_label": "وَصِيَّة"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "keyterm:CourtCase",
@@ -1031,11 +1031,11 @@
 "preferred_label": "دعوى قضائية"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Judgment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "الروح القدس"
+"preferred_label": "دَينونَة"
 }
 ]
 }
@@ -1069,18 +1069,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.52,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.52,
 "match_method": "canonical",
 "preferred_label": "محبة"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.52,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 },
 {
 "id": "keyterm:Commandment",
@@ -1149,13 +1149,6 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.3286,
@@ -1163,11 +1156,11 @@
 "preferred_label": "دم"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2143,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "يؤمن"
+"preferred_label": "الروح القدس"
 },
 {
 "id": "keyterm:Truth",
@@ -1177,18 +1170,25 @@
 "preferred_label": "حق"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
 }
 ]
 }
@@ -1215,11 +1215,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "أَنْ يُخْطِئَ"
 },
 {
 "id": "keyterm:Life",
@@ -1229,11 +1229,11 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Always",
@@ -1250,6 +1250,13 @@
 "preferred_label": "عَمَلٌ ظَالِم"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
@@ -1262,20 +1269,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "فكر"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "طَلَب"
 },
 {
 "id": "keyterm:True",
@@ -1297,6 +1290,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "طَلَب"
 },
 {
 "id": "realia:Image",

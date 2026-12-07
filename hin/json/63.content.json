@@ -35,25 +35,11 @@
 "preferred_label": "प्रेम"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "अनुग्रह"
-},
-{
 "id": "keyterm:Peace",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "मेल-मिलाप करना"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "चुना हुआ"
 },
 {
 "id": "keyterm:Mercy",
@@ -63,11 +49,18 @@
 "preferred_label": "दया"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "चुना हुआ"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "यीशु"
 },
 {
 "id": "deity:Lord",
@@ -77,11 +70,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "यीशु"
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "अनुग्रह"
 }
 ]
 }
@@ -115,18 +115,18 @@
 "preferred_label": "आज्ञा"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "जीवन बिताना"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "प्रेम"
+},
+{
+"id": "keyterm:Live.3",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "जीवन बिताना"
 },
 {
 "id": "keyterm:Truth",
@@ -136,18 +136,18 @@
 "preferred_label": "सत्य"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "माँगना"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "माँगना"
 }
 ]
 }
@@ -181,39 +181,18 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:Share",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "साझा करना"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "आशा"
-},
-{
 "id": "keyterm:Chosen",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "चुना हुआ"
+},
+{
+"id": "keyterm:Share",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "साझा करना"
 },
 {
 "id": "deity:Lord",
@@ -230,11 +209,25 @@
 "preferred_label": "आनन्द का कारण"
 },
 {
-"id": "realia:Ink",
-"type": "realia",
-"confidence": 0.1829,
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "स्याही"
+"preferred_label": "आशा"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "शरीर"
 },
 {
 "id": "realia:Paper",
@@ -244,11 +237,11 @@
 "preferred_label": "कागज़"
 },
 {
-"id": "realia:House",
+"id": "realia:Ink",
 "type": "realia",
-"confidence": 0.1543,
+"confidence": 0.1829,
 "match_method": "canonical",
-"preferred_label": "घर"
+"preferred_label": "स्याही"
 },
 {
 "id": "flora:Papyrus",
@@ -256,6 +249,13 @@
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "सरकंडा"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "घर"
 }
 ]
 }

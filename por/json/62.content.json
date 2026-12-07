@@ -21,6 +21,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.425,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.425,
@@ -28,11 +35,25 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Fellowship",
 "type": "keyterm",
-"confidence": 0.425,
+"confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "vida"
+"preferred_label": "comunhão"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "motivo de alegria"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "Jesus"
 },
 {
 "id": "keyterm:BearWitness",
@@ -47,27 +68,6 @@
 "confidence": 0.2625,
 "match_method": "canonical",
 "preferred_label": "para sempre"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "motivo de alegria"
-},
-{
-"id": "keyterm:Fellowship",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "comunhão"
 }
 ]
 }
@@ -101,6 +101,13 @@
 "preferred_label": "Pecar"
 },
 {
+"id": "keyterm:Fellowship",
+"type": "keyterm",
+"confidence": 0.3375,
+"match_method": "canonical",
+"preferred_label": "comunhão"
+},
+{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.3375,
@@ -108,11 +115,11 @@
 "preferred_label": "purificar"
 },
 {
-"id": "keyterm:Fellowship",
+"id": "keyterm:Live.3",
 "type": "keyterm",
-"confidence": 0.3375,
+"confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "comunhão"
+"preferred_label": "andar"
 },
 {
 "id": "keyterm:Truth",
@@ -129,11 +136,11 @@
 "preferred_label": "Ser (ou mostrar-se) justo"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "andar"
+"preferred_label": "Jesus"
 },
 {
 "id": "deity:Lord",
@@ -143,32 +150,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "Fidelidade"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "perdoar"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "habilidade"
 },
 {
 "id": "keyterm:UnjustDeed",
@@ -178,18 +164,32 @@
 "preferred_label": "injustiça"
 },
 {
-"id": "keyterm:Propitiation",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "propiciatório"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "sangue"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "perdoar"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "propiciatório"
 }
 ]
 }
@@ -223,11 +223,11 @@
 "preferred_label": "mandamento"
 },
 {
-"id": "keyterm:True",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "verdadeiro"
+"preferred_label": "amor"
 },
 {
 "id": "keyterm:Live.3",
@@ -237,18 +237,11 @@
 "preferred_label": "andar"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "obrigado"
+"preferred_label": "verdadeiro"
 },
 {
 "id": "keyterm:Beloved",
@@ -263,6 +256,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "verdade"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "obrigado"
 },
 {
 "id": "keyterm:StumblingBlock",
@@ -324,11 +324,11 @@
 "preferred_label": "vida diária"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "corpo"
+"preferred_label": "amor"
 },
 {
 "id": "keyterm:Name",
@@ -336,20 +336,6 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "nome"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "para sempre"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "amor"
 },
 {
 "id": "keyterm:Sin",
@@ -364,6 +350,20 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "perdoar"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "corpo"
 }
 ]
 }
@@ -404,11 +404,25 @@
 "preferred_label": "ungido"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "santo"
+},
+{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "verdade"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "vida"
 },
 {
 "id": "keyterm:True",
@@ -425,11 +439,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Promise",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "promessa"
 },
 {
 "id": "deity:HolySpirit",
@@ -439,25 +453,11 @@
 "preferred_label": "Espírito Santo"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "santo"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "keyterm:Promise",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "promessa"
+"preferred_label": "para sempre"
 }
 ]
 }
@@ -519,13 +519,6 @@
 "preferred_label": "amado"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "esperança"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -533,18 +526,25 @@
 "preferred_label": "puro"
 },
 {
-"id": "keyterm:Lawless",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "sem lei"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "esperança"
+},
+{
+"id": "keyterm:Lawless",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "sem lei"
 }
 ]
 }
@@ -606,6 +606,13 @@
 "preferred_label": "verdade"
 },
 {
+"id": "keyterm:DailyLife",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "vida diária"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -620,11 +627,11 @@
 "preferred_label": "afeto"
 },
 {
-"id": "keyterm:DailyLife",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "vida diária"
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Always",
@@ -632,13 +639,6 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "para sempre"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
 }
 ]
 }
@@ -665,18 +665,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.475,
-"match_method": "canonical",
-"preferred_label": "coração"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.475,
 "match_method": "canonical",
 "preferred_label": "mandamento"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.475,
+"match_method": "canonical",
+"preferred_label": "coração"
 },
 {
 "id": "keyterm:Condemn",
@@ -693,25 +693,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Beloved",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "amado"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "verdade"
+"preferred_label": "amor"
 },
 {
 "id": "keyterm:Name",
@@ -721,11 +707,32 @@
 "preferred_label": "nome"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Persuade",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Espírito Santo"
+"preferred_label": "persuadir"
+},
+{
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "amado"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "verdade"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "crer"
 },
 {
 "id": "person:Jesus.2",
@@ -735,18 +742,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "persuadir"
+"preferred_label": "Espírito Santo"
 }
 ]
 }
@@ -780,18 +780,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "espírito"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "habilidade"
 },
 {
 "id": "deity:HolySpirit",
@@ -815,20 +815,6 @@
 "preferred_label": "amado"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "corpo"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.225,
@@ -836,11 +822,25 @@
 "preferred_label": "verdade"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
 "id": "keyterm:Interpret",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "discernir"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "corpo"
 }
 ]
 }
@@ -895,18 +895,11 @@
 "preferred_label": "obrigado"
 },
 {
-"id": "keyterm:Propitiation",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "propiciatório"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "Pecar"
 },
 {
 "id": "keyterm:Life",
@@ -916,11 +909,18 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Pecar"
+"preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Propitiation",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "propiciatório"
 }
 ]
 }
@@ -975,18 +975,11 @@
 "preferred_label": "salvador"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
+"id": "person:GenericPerson",
+"type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "Uma pessoa"
 },
 {
 "id": "keyterm:Fear",
@@ -996,18 +989,11 @@
 "preferred_label": "Temor"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "mandamento"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "dar testemunho"
+"preferred_label": "crer"
 },
 {
 "id": "person:Jesus.2",
@@ -1017,11 +1003,25 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
+"id": "keyterm:Commandment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Uma pessoa"
+"preferred_label": "mandamento"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "dar testemunho"
 },
 {
 "id": "keyterm:CourtCase",
@@ -1031,11 +1031,11 @@
 "preferred_label": "processo judicial"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Judgment",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Espírito Santo"
+"preferred_label": "Juízo"
 }
 ]
 }
@@ -1069,18 +1069,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.52,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.52,
 "match_method": "canonical",
 "preferred_label": "amor"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.52,
+"match_method": "canonical",
+"preferred_label": "crer"
 },
 {
 "id": "keyterm:Commandment",
@@ -1149,13 +1149,6 @@
 "preferred_label": "vida"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.3286,
@@ -1163,11 +1156,11 @@
 "preferred_label": "sangue"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2143,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "Espírito Santo"
 },
 {
 "id": "keyterm:Truth",
@@ -1177,18 +1170,25 @@
 "preferred_label": "verdade"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Jesus"
 }
 ]
 }
@@ -1215,11 +1215,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "SENHOR"
+"preferred_label": "Pecar"
 },
 {
 "id": "keyterm:Life",
@@ -1229,11 +1229,11 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.4,
 "match_method": "canonical",
-"preferred_label": "Pecar"
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Always",
@@ -1250,6 +1250,13 @@
 "preferred_label": "injustiça"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2,
@@ -1262,20 +1269,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "mente"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "rogar"
 },
 {
 "id": "keyterm:True",
@@ -1297,6 +1290,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "habilidade"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "rogar"
 },
 {
 "id": "realia:Image",
