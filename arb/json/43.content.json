@@ -145,11 +145,18 @@
 "preferred_label": "حظوة"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "جَسَد"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "يُوحَنَّا"
 },
 {
 "id": "keyterm:Truth",
@@ -166,25 +173,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "جَسَد"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "يُوحَنَّا"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "حقّ"
+"preferred_label": "اسم"
 },
 {
 "id": "keyterm:Law",
@@ -194,11 +187,11 @@
 "preferred_label": "ناموس"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:True",
 "type": "keyterm",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "مجد"
+"preferred_label": "حقّ"
 },
 {
 "id": "keyterm:Blood",
@@ -215,18 +208,25 @@
 "preferred_label": "مُوسَى"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "سُلْطَان"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "يَسوع"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "سُلْطَان"
 }
 ]
 }
@@ -345,11 +345,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "مَعْمُودِيَّة"
+"preferred_label": "طَلَب"
 },
 {
 "id": "person:John",
@@ -359,18 +359,11 @@
 "preferred_label": "يُوحَنَّا"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "طَلَب"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "إِيلِيَّا"
+"preferred_label": "مَعْمُودِيَّة"
 },
 {
 "id": "person:Jesus.2",
@@ -380,6 +373,13 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "إِيلِيَّا"
+},
+{
 "id": "place:Bethany.2",
 "type": "place",
 "confidence": 0.215,
@@ -387,11 +387,11 @@
 "preferred_label": "بَيْت عَنْيَا"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "place:Jerusalem",
@@ -429,18 +429,18 @@
 "preferred_label": "اليَهُود"
 },
 {
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "نهر الأردن"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "شَهِدَ"
 },
 {
 "id": "person:Isaiah",
@@ -538,11 +538,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "مَعْمُودِيَّة"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "deity:HolySpirit",
@@ -552,46 +552,11 @@
 "preferred_label": "الروح القدس"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "يُوحَنَّا"
+"preferred_label": "مَعْمُودِيَّة"
 },
 {
 "id": "person:Israel",
@@ -601,11 +566,46 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "سماء"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "يُوحَنَّا"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "fauna:Lamb",
@@ -703,18 +703,18 @@
 "preferred_label": "يُوحَنَّا"
 },
 {
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "أَنْدَرَاوُس"
-},
-{
 "id": "person:John.4",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "يُوحَنَّا"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "أَنْدَرَاوُس"
 },
 {
 "id": "person:GenericDisciple",
@@ -861,20 +861,6 @@
 "preferred_label": "بَيْتُ صَيْدَا"
 },
 {
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "بنو إسرائيل"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.2,
@@ -882,60 +868,11 @@
 "preferred_label": "ناموس"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "يوسُف"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "ٱلْجَلِيل"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "مَلَاك"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "سماء"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "أَنْدَرَاوُس"
 },
 {
 "id": "deity:Lord",
@@ -952,11 +889,74 @@
 "preferred_label": "صالح"
 },
 {
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "أَنْدَرَاوُس"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "بنو إسرائيل"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "مَلَاك"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "ٱلْجَلِيل"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "بُطْرُس"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "حقّ"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "يوسُف"
 }
 ]
 }
@@ -1096,18 +1096,18 @@
 "preferred_label": "يُطهِّر"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "مجد"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
 },
 {
 "id": "place:Capernaum",
@@ -1117,11 +1117,11 @@
 "preferred_label": "كَفْرَنَاحُوم"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "يؤمن"
 },
 {
 "id": "realia:Measure",
@@ -1183,18 +1183,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "keyterm:Passover",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "فِصْح"
+"preferred_label": "رمز"
 },
 {
 "id": "keyterm:Disciple",
@@ -1204,18 +1197,25 @@
 "preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "رمز"
+"preferred_label": "فِصْح"
 },
 {
-"id": "fauna:Lamb",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "حَمَل"
+"preferred_label": "حمامة"
 },
 {
 "id": "realia:House",
@@ -1232,11 +1232,11 @@
 "preferred_label": "بَقَر"
 },
 {
-"id": "fauna:Dove",
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "حمامة"
+"preferred_label": "حَمَل"
 },
 {
 "id": "keyterm:Extremely",
@@ -1253,6 +1253,27 @@
 "preferred_label": "شَهِدَ"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "قيامة"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -1265,27 +1286,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "مَكْتُوب"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "جَسَد"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "قيامة"
 },
 {
 "id": "realia:Whip",
@@ -1369,18 +1369,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4187,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.4187,
 "match_method": "canonical",
 "preferred_label": "الروح القدس"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4187,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Surely",
@@ -1397,13 +1397,6 @@
 "preferred_label": "نِيقودِيموس"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "مَلَكوت"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3125,
@@ -1411,18 +1404,18 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "مَلَكوت"
+},
+{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "رُوح"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "اسم"
 },
 {
 "id": "group:Pharisee",
@@ -1439,6 +1432,13 @@
 "preferred_label": "رمز"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -1446,11 +1446,11 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "جَسَد"
+"preferred_label": "اسم"
 }
 ]
 }
@@ -1527,18 +1527,18 @@
 "preferred_label": "محبة"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "قضى"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "حَيَاة"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "قضى"
 },
 {
 "id": "keyterm:Heaven",
@@ -1555,11 +1555,11 @@
 "preferred_label": "سماوي"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "حق"
+"preferred_label": "دَينونَة"
 },
 {
 "id": "keyterm:BearWitness",
@@ -1574,34 +1574,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "دعوى قضائية"
-},
-{
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "نِيقودِيموس"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "حقاً!"
 },
 {
 "id": "person:Jesus.2",
@@ -1625,11 +1597,39 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "keyterm:Judgment",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "حق"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "نِيقودِيموس"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
 },
 {
 "id": "fauna:Snake",
@@ -1783,25 +1783,11 @@
 "preferred_label": "مَعْمُودِيَّة"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "اليَهُود"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "سماء"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
 "id": "person:Jesus.2",
@@ -1811,11 +1797,18 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "place:Salim",
-"type": "place",
-"confidence": 0.1933,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "سَالِيمَ"
+"preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
 "id": "place:Aenon",
@@ -1832,39 +1825,11 @@
 "preferred_label": "اليَهُودِيُّونَ"
 },
 {
-"id": "place:Jordan",
+"id": "place:Salim",
 "type": "place",
-"confidence": 0.18,
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "اليهودية"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "سَبَبُ فَرَحٍ"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
+"preferred_label": "سَالِيمَ"
 },
 {
 "id": "keyterm:Always",
@@ -1874,11 +1839,18 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "اليهودية"
+},
+{
+"id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "يؤمن"
+"preferred_label": "كَلِمَة"
 },
 {
 "id": "keyterm:Love",
@@ -1888,11 +1860,11 @@
 "preferred_label": "محبة"
 },
 {
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "يُطهِّر"
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "keyterm:Life",
@@ -1902,11 +1874,39 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "كَلِمَة"
+"preferred_label": "يُطهِّر"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "سَبَبُ فَرَحٍ"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "حقّ"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
 },
 {
 "id": "realia:Prison",
@@ -2039,6 +2039,13 @@
 "preferred_label": "السامرة"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.34,
@@ -2051,13 +2058,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "حَيَاة"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "keyterm:Baptism",
@@ -2074,13 +2074,6 @@
 "preferred_label": "امرأة"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "السامريون"
-},
-{
 "id": "place:Sychar",
 "type": "place",
 "confidence": 0.1933,
@@ -2088,18 +2081,18 @@
 "preferred_label": "سُوخَار"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.18,
+"id": "group:Samaritan",
+"type": "group",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "يُوسُف"
+"preferred_label": "السامريون"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "اليهودية"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "group:Pharisee",
@@ -2109,11 +2102,18 @@
 "preferred_label": "الفريسيون"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "اليهودية"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "يُوسُف"
 },
 {
 "id": "place:Galilee",
@@ -2123,11 +2123,11 @@
 "preferred_label": "ٱلْجَلِيل"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "اليَهُود"
 },
 {
 "id": "person:John",
@@ -2137,11 +2137,11 @@
 "preferred_label": "يُوحَنَّا"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Container",
@@ -2288,13 +2288,6 @@
 "preferred_label": "أُورُشَلِيم"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "حق"
-},
-{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -2309,18 +2302,18 @@
 "preferred_label": "رُوح"
 },
 {
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
 "id": "person:GenericFemale",
 "type": "person",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "امرأة"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
 },
 {
 "id": "keyterm:Worshiper",
@@ -2342,6 +2335,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 }
 ]
 }
@@ -2460,18 +2460,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "السامريون"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "السامرة"
+"preferred_label": "طَلَب"
 },
 {
 "id": "keyterm:True",
@@ -2488,39 +2481,18 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "السامرة"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "شخص"
-},
-{
-"id": "group:GenericDisciples",
+"id": "group:Samaritan",
 "type": "group",
-"confidence": 0.1781,
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "مجموعة تلاميذ"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
-"id": "keyterm:Savior",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "مُخَلِّص"
+"preferred_label": "السامريون"
 },
 {
 "id": "keyterm:Always",
@@ -2530,6 +2502,13 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "شَهِدَ"
+},
+{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -2537,11 +2516,32 @@
 "preferred_label": "قُدْرَة"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Savior",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "مُخَلِّص"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "مجموعة تلاميذ"
+},
+{
+"id": "person:GenericPerson",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "شخص"
 },
 {
 "id": "realia:StoneJar",
@@ -2646,18 +2646,11 @@
 "preferred_label": "الْجَلِيلِيُّونَ"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "كَفْرَنَاحُوم"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "keyterm:Portent",
@@ -2667,6 +2660,20 @@
 "preferred_label": "أعجوبة"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "طَلَب"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.1875,
@@ -2674,18 +2681,11 @@
 "preferred_label": "مسؤول رسمي"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
+"id": "place:Capernaum",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "كَفْرَنَاحُوم"
 },
 {
 "id": "realia:Wine",
@@ -2825,20 +2825,6 @@
 "preferred_label": "بَيْتُ حِسْدَا"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "يَخْدِم"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.18,
@@ -2846,11 +2832,25 @@
 "preferred_label": "طَلَب"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "يَحِلّ"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "يَخْدِم"
 },
 {
 "id": "realia:Temple",
@@ -2920,13 +2920,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -2934,11 +2927,25 @@
 "preferred_label": "ٱلسَّبْت"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "دَينونَة"
 },
 {
 "id": "keyterm:Alive",
@@ -2955,11 +2962,18 @@
 "preferred_label": "دعوى قضائية"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2313,
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "قيامة"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "صَداقَة"
 },
 {
 "id": "keyterm:Surely",
@@ -2969,25 +2983,11 @@
 "preferred_label": "حقاً!"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "قيامة"
-},
-{
 "id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "قضى"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "صَداقَة"
 }
 ]
 }
@@ -3021,18 +3021,18 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.4429,
-"match_method": "canonical",
-"preferred_label": "دعوى قضائية"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.4429,
 "match_method": "canonical",
 "preferred_label": "دَينونَة"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.4429,
+"match_method": "canonical",
+"preferred_label": "دعوى قضائية"
 },
 {
 "id": "keyterm:Surely",
@@ -3049,6 +3049,20 @@
 "preferred_label": "التَّصَرُّفُ بِبِرّ"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -3056,18 +3070,11 @@
 "preferred_label": "قيامة"
 },
 {
-"id": "keyterm:Good",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "صالح"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "قضى"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Believe",
@@ -3084,25 +3091,18 @@
 "preferred_label": "سُلْطَان"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Ability",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "قضى"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "صالح"
 },
 {
 "id": "realia:Grave",
@@ -3207,20 +3207,6 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2529,
@@ -3235,11 +3221,25 @@
 "preferred_label": "حقّ"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "يُوحَنَّا"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 },
 {
 "id": "keyterm:Letter",
@@ -3256,11 +3256,25 @@
 "preferred_label": "مَكْتُوب"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "رَجَاء"
 },
 {
 "id": "keyterm:Love",
@@ -3277,11 +3291,11 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "اسم"
 },
 {
 "id": "keyterm:Salvation",
@@ -3289,20 +3303,6 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "خَلَاص"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "رَجَاء"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
 }
 ]
 }
@@ -3463,18 +3463,18 @@
 "preferred_label": "بَحْر ٱلْجَلِيل"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "مجموعة من الناس"
+"preferred_label": "فِصْح"
 },
 {
-"id": "person:Andrew",
-"type": "person",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "أَنْدَرَاوُس"
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "person:Peter",
@@ -3491,18 +3491,11 @@
 "preferred_label": "حقّ"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "person:Andrew",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "فِصْح"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "أَنْدَرَاوُس"
 },
 {
 "id": "group:Jews",
@@ -3510,6 +3503,20 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "مجموعة من الناس"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "سَلَّة"
 },
 {
 "id": "flora:Grass",
@@ -3524,13 +3531,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "دينار"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "سَلَّة"
 }
 ]
 }
@@ -3614,18 +3614,18 @@
 "preferred_label": "سَفِينَة"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.35,
 "match_method": "canonical",
 "preferred_label": "يَسوع"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.35,
+"match_method": "canonical",
+"preferred_label": "خوف"
 },
 {
 "id": "place:Capernaum",
@@ -3786,25 +3786,11 @@
 "preferred_label": "طَبَرِيَّةُ"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "كَفْرَنَاحُوم"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "keyterm:Example",
@@ -3814,18 +3800,32 @@
 "preferred_label": "رمز"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "كَفْرَنَاحُوم"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
 }
 ]
 }
@@ -3930,13 +3930,6 @@
 "preferred_label": "سماء"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3538,
@@ -3944,11 +3937,25 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
+},
+{
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "person:Moses",
@@ -3972,18 +3979,11 @@
 "preferred_label": "حقّ"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "حقاً!"
 }
 ]
 }
@@ -4088,13 +4088,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -4102,18 +4095,11 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
+"preferred_label": "يَسوع"
 },
 {
 "id": "keyterm:Ability",
@@ -4123,11 +4109,25 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
 },
 {
 "id": "person:Joseph.4",
@@ -4137,11 +4137,11 @@
 "preferred_label": "يوسُف"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "جَسَد"
+"preferred_label": "يؤمن"
 }
 ]
 }
@@ -4218,18 +4218,18 @@
 "preferred_label": "جَسَد"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.525,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.525,
 "match_method": "canonical",
 "preferred_label": "دم"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.525,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 },
 {
 "id": "keyterm:Always",
@@ -4246,11 +4246,11 @@
 "preferred_label": "كَفْرَنَاحُوم"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
+"preferred_label": "سماء"
 },
 {
 "id": "person:Jesus.2",
@@ -4260,13 +4260,6 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -4274,11 +4267,18 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "سماء"
+"preferred_label": "حقاً!"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Synagogue",
@@ -4369,6 +4369,13 @@
 "preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.275,
@@ -4390,67 +4397,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
-},
-{
 "id": "person:Simon.7",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "سِمْعان"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "مجموعة تلاميذ"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "مختار"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "يَهُوذَا"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "بُطْرُس"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "رُوح"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
 },
 {
 "id": "keyterm:Always",
@@ -4460,11 +4411,60 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "بُطْرُس"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "جَسَد"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "مجموعة تلاميذ"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "رُوح"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "يَهُوذَا"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "مختار"
 }
 ]
 }
@@ -4569,18 +4569,18 @@
 "preferred_label": "ٱلْجَلِيل"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "قُدْرَة"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
 },
 {
 "id": "group:Jews",
@@ -4597,18 +4597,18 @@
 "preferred_label": "أقرباء"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "شَهِدَ"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
 },
 {
 "id": "keyterm:Believe",
@@ -4618,11 +4618,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "يُحقِّق"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -4734,11 +4734,11 @@
 ],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "يَسوع"
 },
 {
 "id": "group:Jews",
@@ -4748,18 +4748,11 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "مجموعة من الناس"
+"preferred_label": "مُوسَى"
 },
 {
 "id": "keyterm:Law",
@@ -4774,6 +4767,13 @@
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "خِتان"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "مجموعة من الناس"
 },
 {
 "id": "keyterm:Sabbath",
@@ -4797,18 +4797,11 @@
 "preferred_label": "التَّصَرُّفُ بِبِرّ"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "حقّ"
+"preferred_label": "دَينونَة"
 },
 {
 "id": "keyterm:CourtCase",
@@ -4818,25 +4811,11 @@
 "preferred_label": "دعوى قضائية"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "قضى"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "شَيَاطِين"
 },
 {
 "id": "keyterm:Good",
@@ -4846,6 +4825,13 @@
 "preferred_label": "صالح"
 },
 {
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "قضى"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -4853,11 +4839,25 @@
 "preferred_label": "مجد"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "خوف"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "شَيَاطِين"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "حقّ"
 },
 {
 "id": "realia:Temple",
@@ -4997,18 +4997,11 @@
 "preferred_label": "يَاوَانُ"
 },
 {
-"id": "group:GenericGroup",
+"id": "group:Pharisee",
 "type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "مجموعة من الناس"
-},
-{
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "اليونانيون"
+"preferred_label": "الفريسيون"
 },
 {
 "id": "place:Jerusalem",
@@ -5016,20 +5009,6 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
 },
 {
 "id": "keyterm:Example",
@@ -5044,6 +5023,27 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "مجموعة من الناس"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "اليونانيون"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 },
 {
 "id": "realia:Temple",
@@ -5148,6 +5148,13 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "مَكْتُوب"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.3125,
@@ -5162,39 +5169,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "مَكْتُوب"
-},
-{
 "id": "place:Bethlehem",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "بَيْتُ لَحْمٍ"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
-"id": "keyterm:Affection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "عاطِفَة"
 },
 {
 "id": "person:David",
@@ -5211,11 +5190,11 @@
 "preferred_label": "حقّ"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Affection",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "الروح القدس"
+"preferred_label": "عاطِفَة"
 },
 {
 "id": "place:Galilee",
@@ -5223,6 +5202,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "ٱلْجَلِيل"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 },
 {
 "id": "keyterm:Belly",
@@ -5313,18 +5313,18 @@
 "preferred_label": "نِيقودِيموس"
 },
 {
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "ٱلْجَلِيل"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "مسؤولون دينيون"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "قضى"
 },
 {
 "id": "keyterm:Believe",
@@ -5334,11 +5334,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "place:Galilee",
-"type": "place",
+"id": "keyterm:Decided",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "ٱلْجَلِيل"
+"preferred_label": "قضى"
 },
 {
 "id": "realia:Temple",
@@ -5450,46 +5450,11 @@
 "preferred_label": "زِنًى"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "يَأْمُرُ"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يَسْتَنْكِرُ"
-},
-{
-"id": "keyterm:WithoutSin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "بِلَا خَطِيَّةٍ"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "طَلَب"
 },
 {
 "id": "keyterm:Law",
@@ -5499,11 +5464,46 @@
 "preferred_label": "ناموس"
 },
 {
-"id": "keyterm:AskFor",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يَسْتَنْكِرُ"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يَأْمُرُ"
+},
+{
+"id": "keyterm:WithoutSin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "بِلَا خَطِيَّةٍ"
 },
 {
 "id": "realia:Temple",
@@ -5573,18 +5573,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "شَهِدَ"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "حقّ"
 },
 {
 "id": "person:Jesus.2",
@@ -5608,6 +5608,55 @@
 "preferred_label": "قضى"
 },
 {
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "دَينونَة"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "ناموس"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "جَسَد"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "دعوى قضائية"
+},
+{
 "id": "keyterm:Live.3",
 "type": "keyterm",
 "confidence": 0.2,
@@ -5620,55 +5669,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "حَيَاة"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "ناموس"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "دعوى قضائية"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "دَينونَة"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "جَسَد"
 },
 {
 "id": "realia:Treasury",
@@ -5745,18 +5745,18 @@
 ],
 "acai": [
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
 },
 {
 "id": "person:Jesus.2",
@@ -5766,25 +5766,18 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "قضى"
 },
 {
 "id": "keyterm:True",
@@ -5799,6 +5792,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "قضى"
 }
 ]
 }
@@ -5945,6 +5945,27 @@
 "preferred_label": "يُسْتَعْبَد"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "زِنًى"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1765,
@@ -5959,32 +5980,11 @@
 "preferred_label": "حقاً!"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "زِنًى"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "اليَهُود"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
 }
 ]
 }
@@ -6075,6 +6075,13 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.3625,
+"match_method": "canonical",
+"preferred_label": "شَيَاطِين"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3625,
@@ -6082,11 +6089,11 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.3625,
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "شَيَاطِين"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "keyterm:Surely",
@@ -6110,18 +6117,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "group:Samaritan",
-"type": "group",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "السامريون"
+"preferred_label": "السامرة"
 },
 {
 "id": "keyterm:Decided",
@@ -6131,11 +6131,11 @@
 "preferred_label": "قضى"
 },
 {
-"id": "place:Samaria",
-"type": "place",
+"id": "group:Samaritan",
+"type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "السامرة"
+"preferred_label": "السامريون"
 },
 {
 "id": "realia:Temple",
@@ -6219,25 +6219,11 @@
 "preferred_label": "سِلْوامُ"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "مجموعة من الناس"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "مَمْسوح"
 },
 {
 "id": "person:Jesus.2",
@@ -6247,25 +6233,25 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "مجموعة من الناس"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "مَمْسوح"
+},
+{
 "id": "person:BlindMan",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "رجل أعمى"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Ability",
@@ -6275,11 +6261,25 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "طَلَب"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Pool",
@@ -6363,13 +6363,6 @@
 ],
 "acai": [
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.3727,
@@ -6377,11 +6370,11 @@
 "preferred_label": "طَلَب"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "يَسوع"
+"preferred_label": "الفريسيون"
 },
 {
 "id": "keyterm:Sabbath",
@@ -6389,6 +6382,13 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "ٱلسَّبْت"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
 },
 {
 "id": "group:Jews",
@@ -6412,25 +6412,18 @@
 "preferred_label": "رجل أعمى"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "رمز"
+},
+{
+"id": "person:GenericFather",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "أب"
 },
 {
 "id": "deity:Lord",
@@ -6440,11 +6433,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:GenericFather",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "أب"
+"preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "خوف"
 },
 {
 "id": "realia:Synagogue",
@@ -6549,20 +6549,6 @@
 "preferred_label": "مُوسَى"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
 "id": "keyterm:GodFearing",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -6575,6 +6561,20 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "مجد"
 }
 ]
 }
@@ -6672,18 +6672,11 @@
 "preferred_label": "رجل أعمى"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
+"preferred_label": "دَينونَة"
 },
 {
 "id": "keyterm:Ability",
@@ -6693,6 +6686,13 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
+},
+{
 "id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -6700,11 +6700,11 @@
 "preferred_label": "سَجَدَ"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "أَنْ يُخْطِئَ"
 }
 ]
 }
@@ -6753,13 +6753,6 @@
 "preferred_label": "حَمَل"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.29,
@@ -6767,11 +6760,11 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Surely",
 "type": "keyterm",
-"confidence": 0.195,
+"confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "حقاً!"
 },
 {
 "id": "keyterm:Life",
@@ -6779,6 +6772,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "حَيَاة"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "اسم"
 },
 {
 "id": "keyterm:Salvation",
@@ -6795,18 +6795,18 @@
 "preferred_label": "حَظِيرَة غَنَم"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.135,
-"match_method": "canonical",
-"preferred_label": "قطيع"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.135,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.135,
+"match_method": "canonical",
+"preferred_label": "قطيع"
 }
 ]
 }
@@ -6890,18 +6890,18 @@
 "preferred_label": "حَمَل"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.4036,
-"match_method": "canonical",
-"preferred_label": "قطيع"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.4036,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.4036,
+"match_method": "canonical",
+"preferred_label": "قطيع"
 },
 {
 "id": "keyterm:Life",
@@ -6932,20 +6932,6 @@
 "preferred_label": "شَيَاطِين"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "سُلْطَان"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -6960,11 +6946,11 @@
 "preferred_label": "وَصِيَّة"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Word",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "كَلِمَة"
 },
 {
 "id": "keyterm:DemonPossessed",
@@ -6974,18 +6960,25 @@
 "preferred_label": "ممسوس بشيطان"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "كَلِمَة"
+"preferred_label": "محبة"
 },
 {
-"id": "fauna:Wolf",
-"type": "fauna",
-"confidence": 0.1309,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "ذئب"
+"preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "سُلْطَان"
 },
 {
 "id": "realia:Sheepfold",
@@ -6993,6 +6986,13 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "حَظِيرَة غَنَم"
+},
+{
+"id": "fauna:Wolf",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "ذئب"
 }
 ]
 }
@@ -7153,18 +7153,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.4571,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.4571,
 "match_method": "canonical",
 "preferred_label": "يَسوع"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.4571,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 },
 {
 "id": "group:Jews",
@@ -7195,13 +7195,6 @@
 "preferred_label": "حَمَل"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.181,
-"match_method": "canonical",
-"preferred_label": "نهر الأردن"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.181,
@@ -7209,25 +7202,11 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.1714,
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.181,
 "match_method": "canonical",
-"preferred_label": "سُلَيْمَان"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "ناموس"
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "keyterm:BearWitness",
@@ -7237,32 +7216,11 @@
 "preferred_label": "شَهِدَ"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "مَكْتُوب"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "تكريس"
+"preferred_label": "ناموس"
 },
 {
 "id": "keyterm:Example",
@@ -7279,6 +7237,20 @@
 "preferred_label": "مَعْمُودِيَّة"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "سُلَيْمَان"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.1714,
@@ -7286,11 +7258,39 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Ability",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "تكريس"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "حقّ"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "مَكْتُوب"
 },
 {
 "id": "realia:Porch",
@@ -7402,6 +7402,13 @@
 "preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2688,
+"match_method": "canonical",
+"preferred_label": "مَرْثَا"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.2688,
@@ -7416,25 +7423,11 @@
 "preferred_label": "يعثر"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2688,
-"match_method": "canonical",
-"preferred_label": "مَرْثَا"
-},
-{
 "id": "group:GenericDisciples",
 "type": "group",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "مجموعة تلاميذ"
-},
-{
-"id": "place:Bethany",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "بَيْت عَنْيَا"
 },
 {
 "id": "person:Thomas",
@@ -7444,18 +7437,18 @@
 "preferred_label": "تُومَا"
 },
 {
+"id": "place:Bethany",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "بَيْت عَنْيَا"
+},
+{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "اليهودية"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "صَداقَة"
 },
 {
 "id": "group:Jews",
@@ -7465,18 +7458,18 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "keyterm:Love",
@@ -7486,20 +7479,6 @@
 "preferred_label": "محبة"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "مَمْسوح"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -7507,11 +7486,32 @@
 "preferred_label": "خَلَاص"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "مَمْسوح"
 },
 {
 "id": "flora:Myrrh",
@@ -7644,18 +7644,18 @@
 "preferred_label": "قيامة"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "مَرْيَم"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "حَيَاة"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "مَرْيَم"
 },
 {
 "id": "place:Bethany",
@@ -7665,18 +7665,11 @@
 "preferred_label": "بَيْت عَنْيَا"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "keyterm:Ability",
@@ -7686,6 +7679,13 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
@@ -7693,11 +7693,11 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Temple",
@@ -7816,6 +7816,13 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.3294,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.3294,
@@ -7823,11 +7830,11 @@
 "preferred_label": "مَرْيَم"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.3294,
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "مَرْثَا"
 },
 {
 "id": "keyterm:Believe",
@@ -7844,13 +7851,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "مَرْثَا"
-},
-{
 "id": "realia:Grave",
 "type": "realia",
 "confidence": 0.1929,
@@ -7865,18 +7865,18 @@
 "preferred_label": "لِعَازَر"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "مجد"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -8044,13 +8044,6 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "قَيَافَا"
-},
-{
 "id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2,
@@ -8058,60 +8051,11 @@
 "preferred_label": "فِصْح"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "place:Ephraim",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "أَفْرَايِم"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "person:Mary.3",
+"id": "person:Caiaphas",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "مَرْيَم"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "رُومِيَةَ"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "يَتَنَبَّأُ"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "رمز"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "وَصِيَّة"
+"preferred_label": "قَيَافَا"
 },
 {
 "id": "keyterm:Pure",
@@ -8121,11 +8065,67 @@
 "preferred_label": "طَاهِر"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "وَصِيَّة"
+},
+{
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "رمز"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "رُومِيَةَ"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:Speak",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "يَتَنَبَّأُ"
+},
+{
+"id": "place:Ephraim",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "أَفْرَايِم"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "مَرْيَم"
 },
 {
 "id": "realia:Temple",
@@ -8251,13 +8251,6 @@
 "preferred_label": "مُرّ"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "مَرْيَم"
-},
-{
 "id": "person:Martha",
 "type": "person",
 "confidence": 0.2091,
@@ -8265,18 +8258,11 @@
 "preferred_label": "مَرْثَا"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "يَخْدِم"
-},
-{
-"id": "keyterm:Passover",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "فِصْح"
+"preferred_label": "مَرْيَم"
 },
 {
 "id": "keyterm:Pure",
@@ -8300,11 +8286,25 @@
 "preferred_label": "بَيْت عَنْيَا"
 },
 {
+"id": "keyterm:Passover",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "فِصْح"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يَخْدِم"
 },
 {
 "id": "person:Judas.2",
@@ -8321,6 +8321,13 @@
 "preferred_label": "مَمْسوح"
 },
 {
+"id": "realia:MoneyBox",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "صندوق المال"
+},
+{
 "id": "flora:Nard",
 "type": "flora",
 "confidence": 0.1491,
@@ -8335,13 +8342,6 @@
 "preferred_label": "طيب ناردين"
 },
 {
-"id": "realia:MoneyBox",
-"type": "realia",
-"confidence": 0.1491,
-"match_method": "canonical",
-"preferred_label": "صندوق المال"
-},
-{
 "id": "realia:Pound",
 "type": "realia",
 "confidence": 0.1491,
@@ -8349,18 +8349,18 @@
 "preferred_label": "مَنّ"
 },
 {
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "دينار"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "بَيْت"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "دينار"
 }
 ]
 }
@@ -8507,32 +8507,11 @@
 "preferred_label": "أُوصَنَّا"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "شَهِدَ"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
 "id": "keyterm:Example",
@@ -8549,11 +8528,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
 "id": "keyterm:Resurrection",
@@ -8563,25 +8549,18 @@
 "preferred_label": "قيامة"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "مسؤولون دينيون"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
 },
 {
 "id": "person:Lazarus.2",
@@ -8591,18 +8570,39 @@
 "preferred_label": "لِعَازَر"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "خوف"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
 },
 {
 "id": "flora:DatePalm",
@@ -8742,25 +8742,11 @@
 "preferred_label": "فيلبس"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "مجموعة من الناس"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "مجد"
 },
 {
 "id": "keyterm:Ability",
@@ -8770,25 +8756,32 @@
 "preferred_label": "قُدْرَة"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1765,
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "يَخْدِم"
+"preferred_label": "مجموعة من الناس"
 },
 {
-"id": "keyterm:Law",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1765,
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "ناموس"
+"preferred_label": "مجد"
 },
 {
-"id": "keyterm:CourtCase",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "دعوى قضائية"
+"preferred_label": "دَينونَة"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "بَيْتُ صَيْدَا"
 },
 {
 "id": "person:Javan",
@@ -8798,39 +8791,11 @@
 "preferred_label": "يَاوَانُ"
 },
 {
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "اليونانيون"
-},
-{
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "صَداقَة"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "ٱلْجَلِيل"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "سَجَدَ"
+"preferred_label": "ناموس"
 },
 {
 "id": "keyterm:Heaven",
@@ -8840,25 +8805,11 @@
 "preferred_label": "سماء"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "مَلَاك"
-},
-{
-"id": "keyterm:Surely",
+"id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
+"preferred_label": "دعوى قضائية"
 },
 {
 "id": "person:Andrew",
@@ -8868,11 +8819,11 @@
 "preferred_label": "أَنْدَرَاوُس"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "مَلَاك"
 },
 {
 "id": "keyterm:Live.3",
@@ -8880,6 +8831,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "يَحْيَا"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "اليونانيون"
 },
 {
 "id": "keyterm:Life",
@@ -8896,18 +8854,60 @@
 "preferred_label": "خَلَاص"
 },
 {
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "بَيْتُ صَيْدَا"
-},
-{
-"id": "keyterm:Judgment",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "طَلَب"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "ٱلْجَلِيل"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "سَجَدَ"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "يَخْدِم"
 },
 {
 "id": "flora:Grain",
@@ -9019,20 +9019,6 @@
 "preferred_label": "إِشَعْيَاء"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "قضى"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2643,
@@ -9054,25 +9040,25 @@
 "preferred_label": "كَلِمَة"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "محبة"
+"preferred_label": "مجد"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Decided",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "يُحقِّق"
+"preferred_label": "قضى"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "حَيَاة"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "group:Pharisee",
@@ -9082,25 +9068,11 @@
 "preferred_label": "الفريسيون"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "قَلْب"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "رمز"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "خَلَاص"
 },
 {
 "id": "person:Jesus.2",
@@ -9110,11 +9082,39 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "إِلى الأَبَد"
+"preferred_label": "قَلْب"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "خَلَاص"
 },
 {
 "id": "realia:Synagogue",
@@ -9135,7 +9135,7 @@
 "index_reference": "43013001-43013011",
 "language": "arb",
 "review_level": "None",
-"content": "<h2>1 الاستماع والفهم</h2><p>في هذه الخطوة، استمعوا إلى يوحنا ١٣: ١–١١ وضعوه في قلوبكم.</p><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ ثلاث مرات، بثلاث ترجمات مختلفة إن أمكن. ثم كمجموعة قوموا بمناقشة الأسئلة التالية:</p><ul><li>ما الذي أعجبك في هذا المقطع؟</li><li>ما الذي لم يُعجبك أو لم تفهمه في هذا المقطع؟</li><li>ماذا يخبرنا هذا المقطع عن الله أو عن يسوع؟</li><li>عمّا يُخبرنا هذا المقطع عن البشر؟</li><li>كيف يؤثر هذا المقطع على حياتنا اليومية؟</li><li>هل هناك شخص تعرفه يحتاج إلى سماع هذا المقطع؟</li></ul>\n<h2>2 تهيئة الأجواء</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في المقطع السابق، تحدّث يوحنا عن عدم إيمان كثيرين من اليهود بيسوع، رغم أنهم سمعوه ورأوا معجزاته. كثيرون منهم رفضوه كما تنبأت الأسفار اليهودية، بينما آمن آخرون لكنهم ظلّوا صامتين خوفًا من أن يُرفَضوا هم أيضًا. ثم علّم يسوع الشعب عن نفسه، عن من هو ولماذا أتى إلى العالم. وشجّع الناس أن يؤمنوا به ويقبلوا كلمته، وأكّد أنه جاء من عند الله وأنه يطيع الله في كل ما يقوله.</p><p>وهذا المقطع يروي أحداثًا تلت ذلك مباشرة. كان الوقت قد اقترب من عيد الفصح اليهودي. وكان الفصح عيدًا يحتفل به اليهود كل عام، ليتذكروا كيف أنقذ الله أجدادهم من عبودية المصريين. قبل أن يبدأ عيد الفصح، كان يسوع يعلم أن “الساعة” — أي الوقت الذي سيترك فيه هذا العالم ليذهب إلى الآب — قد جاءت. وكان ذلك هو الوقت الذي سيموت فيه لأجل الناس، وهو السبب الذي من أجله جاء إلى العالم. كان يسوع يعلم منذ البداية أن ساعته قد جاءت، فهو لم يكتشف ذلك في تلك اللحظة فقط. وكلمة “الساعة” هنا لا تعني أنه سيموت خلال ستين دقيقة، بل تشير إلى زمن مغادرته هذا العالم، عندما سيقتله الناس في اليوم التالي. وقد فهم يسوع أن وقته قد حان ليترك العالم ويعود إلى أبيه. فهو لن يعيش بعد الآن على الأرض مع تلاميذه، بل سيعود إلى الله. ويقول يوحنا البشير: &quot;إذ كانَ قد أحَبَّ خاصَّتَهُ الّذينَ في العالَمِ، أحَبَّهُمْ إلَى المُنتَهَى&quot; كان يسوع قد أحبّ تلاميذه طوال خدمته، وما زال يحبّهم. وكان لديه عاطفة قوية نحوهم، وأظهر حبه بأفعاله تجاههم. واهتمّ بهم بعمق واستمر في العمل لأجل خيرهم وبركتهم. وكان التلاميذ &quot;خاصّته&quot; لأن الله أعطاهم له، وهم أحبّوه وأطاعوه وتبعوه. وإذ كان يسوع يعلم أنه بلغ نهاية حياته على الأرض، استمر في محبة أتباعه وإظهار حبه لهم. وقد أظهر موته لهم ذلك، وكان أسمى عمل محبة قدّمه يسوع.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع. وأقنعه أن يسلّم يسوع إلى أعدائه. إن الشيطان هو رئيس الأرواح الشريرة، واسم الشيطان يعني المقاوم، أو العدو، أو المُشتكي. وقد خلق الله الشيطان في الأصل كأحد الملائكة، لكنه تمرّد على الله.</p><p>كان يسوع وتلاميذه مجتمعين يأكلون العشاء في المساء. وكانت وجبة العشاء هي الوجبة الأخيرة في اليوم، وكانت عادة وجبة كبيرة تؤكل مساءً. لم يذكر يوحنا أين حدث ذلك، لكننا نعرف من الأناجيل الأخرى أن يسوع والتلاميذ الاثني عشر كانوا في علّيةٍ في أورشليم.</p><p>كان يسوع يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء، وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية فهو لم يكتشفها في تلك اللحظة. وبكل وعيٍ لمكانته وسلطانه الحقيقي، قام يسوع عن المائدة، وخلع ثيابه الخارجية ووضعها جانبًا. كانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة. أما الثياب الداخلية فكانت قميصًا بسيطًا. وهكذا صار مظهره كمظهر عبدٍ مستعدٍّ للخدمة.</p><p>توقفوا هنا وانظروا كمجموعة إلى <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">صورة لملابس الرجال في زمن يسوع</data>. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم لفّ يسوع منشفة حول خصره ليحرّر يديه من أجل الغسل. كانت المنشفة قطعة طويلة من الكتّان، كافية ليلفّها حول خصره ويستخدم طرفها الحرّ لتجفيف أرجل التلاميذ.</p><p>ثم صبّ ماءً في مِغسَلٍ. كان المِغسَل إناءً يُستخدم لحمل الماء وصبّه، مثل جرةٍ من الفخّار. وبدأ بغسل أرجل التلاميذ وتجفيفها بالمنشفة التي كان مُتَّزِرًا بها. كان التلاميذ أتباع يسوع، وهنا يشير يوحنا إلى أقرب تلاميذه، أي الاثني عشر الذين اختارهم يسوع بنفسه. وفي تلك الأيام، كان الناس يلبسون الصنادل ويمشون في طرقٍ مغبّرة، وكان من المعتاد أن يغسل عبد أو أحد الأطفال أو زوجة المضيف أرجل الضيوف كعلامة على الضيافة عند دخولهم البيت. وكان ذلك عملاً متواضعًا وغير محبّب. وبغسله أرجل التلاميذ، شغل يسوع أدنى مكانة، أي مكانة العبد.</p><p>توقَّفوا هنا وانظروا كمجموعة إلى صورة <b>لغسل الأقدام</b>. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ولما وصل يسوع إلى سمعان بطرس، قال بطرس له: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot; وكلامه هنا يُظهر دهشته، ويحمل نوعًا من الاعتراض المهذّب. فلم يكن بطرس يظن أن يسوع ينبغي أن يغسل رجليه، ولم يرد أن يفعل يسوع ذلك. ولم يشأ أن يرى يسوع في موضع العبد الذي يقوم بهذا العمل المتواضع.</p><p>أجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. كان يسوع يعلّم تلاميذه التواضع وخدمة بعضهم بعضًا، لكن في ذلك الوقت لم يدركوا لماذا يغسل يسوع أرجلهم. ووعد يسوع أن بطرس سيفهم في وقتٍ لاحق معنى هذا العمل، وربما كان يقصد المستقبل القريب بعد موته، إذ بعد موت يسوع وقيامته فقط سيفهم بطرس وسائر التلاميذ المغزى الكامل من غسله لأرجلهم.</p><p>فاحتجَّ بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; لقد رفض بطرس الفكرة تمامًا. لكن يسوع أجابه قائلًا إن لم يغسله، فلن يكون له نصيبٌ معه. كان يسوع يقصد أن رفض المحبة التي على وشك أن يُظهرها لبطرس من خلال غسله لقدميه، سيُثبت أن بطرس لا ينتمي إلى “خاصّته الذين في العالم”، بل إلى “العالم” نفسه. كان يسوع يُشير إلى أن هذا الغسل شرط ضروري للانتماء إليه، أي للخلاص. وهذا الغسل يرمز إلى التطهير من الخطية، لا إلى غسل القدمين الجسدي.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>لكن يسوع أجابه بمثال من الحياة اليومية، قائلًا: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ&quot;. فمن اغتسل ثم سار إلى بيتٍ آخر، تتّسخ قدماه فقط دون سائر جسده. وكان كلام يسوع يشير أيضًا إلى العلاقة الصحيحة مع الله. فمن غسله يسوع وغفر له خطاياه، يكون مغفور الخطايا إلى الأبد. وإن أخطأ بعد ذلك، لا يحتاج إلى أن يخلّصه يسوع من جديد، بل فقط أن يأتي إليه ليطلب مغفرة الخطايا التي فعلها بعد خلاصه. وغسل الأقدام يرمز إلى غفران الخطايا التي يرتكبها المؤمنون بعد خلاصهم.</p><p>توقَّفوا هنا وناقشوا في مجموعة ما إذا كانت هناك قصص في ثقافتكم، توضح حقائق أعمق عن الحياة أو الحقائق الروحية مع أمثلة من الحياة اليومية. وشاركوا إحدى هذه القصص. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم استخدم يسوع هذا التشبيه بالغسل بالماء ليتحدّث ليس إلى بطرس وحده، بل إلى جميع التلاميذ في الغرفة، فقال: &quot;وأنتُمْ طاهِرونَ ولكن ليس كُلُّكُمْ&quot;. كان يعني أنه غفر لهم خطاياهم، ولذلك صاروا طاهرين. فقد نال التلاميذ هذا الغفران عندما آمنوا بكلام يسوع وآمنوا أنه هو المسيح المخلّص الموعود به. لكن لم يكن جميعهم مؤمنين حقًا بيسوع، لذلك لم يكونوا جميعًا طاهرين.</p><p>ويضيف يوحنا البشير الآن تفسيرًا لذلك، إذ كان يسوع يعلم مَن مِن تلاميذه سيخونه. وتعني كلمة “الخيانة” أن يسلّم أحد صديقه إلى أعدائه، كان يسوع يعلم أن هذا الشخص هو يهوذا. يهوذا لم يطلب من يسوع أن يغفر له ويطهره، بل خانه. ولهذا قال يسوع: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;.</p>\n<h2>3 تحديد المشاهد</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، على المجموعة تحديد المشاهد والشخصيات والأماكن التي يتضمنها هذا المقطع. ثم تقوم المجموعة بتصوّر هذا المقطع.</p><p>يحتوي هذا المقطع على تسعة مشاهد.</p><p><b>في المشهد الأول:</b> يقدّم البشير يوحنا الزمن الذي تدور فيه القصة، ويفسّر ما كان يدور في فكر يسوع. كان ذلك قبل عيد الفصح مباشرة، وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويذهب إلى الآب. وهو من أحبّ خاصته الذين في العالم، أحبّهم إلى المنتهى.</p><p><b>في المشهد الثاني:</b> يعطي إبليس يهوذا بن سمعان الإسخريوطي فكرة ورغبة في تسليم يسوع.</p><p><b>في المشهد الثالث:</b> يتناول يسوع والاثنا عشر تلميذًا العشاء معًا.</p><p><b>في المشهد الرابع:</b> إذ كان يسوع واعيًا تمامًا بمكانته كمن أرسله الله، قام من على المائدة، وخلع ثوبه الخارجي، واتّزر بمنشفة حول وسطه.</p><p><b>في المشهد الخامس:</b> صبّ يسوع ماءً في مِغسلة وبدأ يغسل أرجل التلاميذ، ثم جفّفها بالمنشفة التي كانت حول وسطه.</p><p><b>في المشهد السادس:</b> يقترب يسوع من سمعان بطرس، فيعترض بطرس ويقول إنّه لا يليق أن يغسل يسوع قدميه. فيردّ يسوع على سمعان بطرس قائلًا إنّه لا يفهم الآن ما يفعله، لكنّه سيفهم فيما بعد بعد أن تحدث بعض الأمور.</p><p><b>في المشهد السابع:</b> يعترض بطرس بشدّة قائلًا إنّه لن يسمح أبدًا ليسوع أن يغسل قدميه. فيردّ يسوع قائلًا إنه إن لم يغسل قدمي بطرس، فلن يكون له نصيب معه.</p><p><b>في المشهد الثامن:</b> يجيب سمعان بطرس بحماسة قائلًا إنه في هذه الحالة يريد من يسوع أن يغسل يديه ورأسه أيضًا. فيردّ يسوع قائلًا إنّ الذي اغتسل جسده كلّه لا يحتاج أن يغسل أي جزء آخر من جسده، سوى قدميه، لأنّ جسده كلّه نظيف. ويقول لتلاميذه إنّهم أنقياء، ولكن ليس جميعهم.</p><p><b>في المشهد التاسع:</b> يوضّح يوحنا الكاتب أن يسوع كان يعلم من الذي سيُسلّمه، ولهذا قال إنّهم ليسوا جميعًا أنقياء.</p><p>الشخصيات الواردة في هذا المقطع هي:</p><ul><li>يسوع</li><li>الله الآب</li><li>إبليس</li><li>يهوذا، ابن سمعان الإسخريوطي</li><li>تلاميذ الرب يسوع</li><li>وسمعان بطرس</li></ul><p>كمجموعة، انتبهوا إلى هذه الأفكار من سياق المقطع:</p><p>تبدأ القصة قبل عيد الفصح اليهودي مباشرة. ويُخبرنا مقطع لاحق في إنجيل يوحنا أن الأحداث وقعت في مساء يوم الخميس. وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويعود إلى الآب. ويقول يوحنا البشير إنّ يسوع أحبّ خاصته الذين في العالم، الذين أعطاهم له الله، وأحبّهم إلى المنتهى.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع.</p><p>كان يسوع والاثنا عشر تلميذًا يتناولون العشاء معًا في المساء. وكانت وجبة العشاء هي الوجبة الأخيرة في اليوم، وكانت عادة وجبة كبيرة تؤكل مساءً. لم يذكر يوحنا أين يحدث ذلك، لكننا نعرف من الأناجيل الأخرى أن يسوع والتلاميذ الاثني عشر كانوا في علّيةٍ في أورشليم.</p><p>ويشرح يوحنا الآن أن يسوع كان يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء. وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية، وبكل وعيٍ لمكانته وسلطانه الحقيقي، قام يسوع عن المائدة، وخلع ثيابه الخارجية ووضعها جانبًا. وكانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة. أما الثياب الداخلية فكانت قميصًا بسيطًا، ثم اتّزر بمنشفة حول وسطه.</p><p>توقفوا هنا وانظروا كمجموعة إلى صورة لملابس الرجال في زمن يسوع. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>كان التلاميذ مستلقين على الأرائك، يميلون على جانبهم الأيسر. وكانوا يستخدمون أذرعهم اليمنى للوصول إلى الأطعمة الموضوعة على المائدة أو الموائد التي كانت أمام الأرائك. ثم صبّ يسوع ماءً في مِغسَلٍ، وهو إناء مخصّص لغسل الأرجل. ثم بدأ يسوع يدور من خلف الأرائك، حيث كانت أرجل التلاميذ ممتدة خلفهم، وهناك صبّ الماء على أقدامهم من المِغسلة، وجفّفها بالمنشفة التي كان قد اتّزر بها.</p><p>توقَّفوا هنا وانظروا كمجموعة إلى صورة لغسل الأقدام. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ولمّا اقترب يسوع من سمعان بطرس ليغسل قدميه، قال له سمعان بطرس: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot;. وكان بطرس يؤكّد على كلمتي &quot;أنت&quot; و&quot;رِجلَيَّ&quot; ليُبرز أن هذا العمل غير لائق بيسوع. فأجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. </p><p>فاحتج بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; فأجابه يسوع قائلًا: &quot;إنْ كُنتُ لا أغسِلُكَ فليس لكَ مَعي نَصيبٌ&quot;.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>لكن يسوع أجابه بمثال من الحياة اليومية، فقال: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ&quot;. وكان كلام يسوع أيضًا ذا معنى روحي. فحين يغفر يسوع خطايا شخصٍ ما، لا يحتاج هذا الشخص إلى مغفرةٍ كاملة من جديد، بل فقط مغفرةٍ عن الخطايا التي ارتكبها بعد ذلك. ثم قال يسوع إن التلاميذ أنقياء تمامًا، ولكن ليس جميعهم.</p><p>ويضيف يوحنا البشير الآن تفسيرًا لذلك، إذ كان يسوع يعلم مَن مِن تلاميذه سيخونه. كان يسوع يعلم أن هذا الشخص هو يهوذا. ولهذا قال: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;.</p><p>الآن، على المجموعة تصوير أحداث القصة بالتسلسل، أو رسمها، أو استخدام أشياء لتجسيد المقطع وأحداثه.</p><p><b>هذه هي نهاية التسجيل.</b></p>\n<h2>4 تجسيد النص</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، على المجموعة تمثيل المقطع بشكلٍ دراميّ.</p><p>يحتوي هذا المقطع على تسعة مشاهد.</p><p>الشخصيات الواردة في هذا المقطع هي:</p><ul><li>يسوع</li><li>الله الآب</li><li>إبليس</li><li>يهوذا، ابن سمعان الإسخريوطي</li><li>تلاميذ الرب يسوع</li><li>وسمعان بطرس</li></ul><p>كمجموعة، عليكم القيام بتمثيل المقطع مرتين، وذلك بلغتكم الأم.</p><p>أولًا، مثلوا المقطع دون توقف. وانتبهوا جيدًا إلى الحوار، والحبكة، وسير الأحداث، والتسلسل الزمني للقصة. تأكدوا من عدم إهمال تمثيل الأجزاء الصعبة أو المهمة من القصة. وساعدوا بعضكم البعض على تذكر كل جزء من القصة. أوقفوا سماع هذا التسجيل الصوتي مؤقتًا هنا، ومثّلوا المقطع مرة ثانية. </p><p>يجب على المجموعة تمثيل المقطع مرة ثانية. في لحظات معينة أثناء التمثيل، توقفوا واسألوا الشخص الذي يقوم بتمثيل الشخصية: &quot;بماذا تشعر أو فيمَ تفكّر؟&quot; وعلى من يقوم بتمثيل الشخصية أن يجيب بما كان سيشعر أو يفكّر به لو كان هو تلك الشخصية. ثم واصلوا تمثيل الدراما. أوقفوا سماع هذا التسجيل الصوتي مؤقتًا هنا، ومثّلوا المقطع مرة ثانية.</p><p>فيما يلي مثال على التمثيل الدرامي والردود المحتملة.</p><p>تبدأ القصة قبل عيد الفصح اليهودي مباشرة. وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويعود إلى الآب. وقد أحبّ يسوع الذين كانوا له في العالم، أي الذين أعطاهم له الله، وأحبّهم إلى المنتهى، حتى آخر لحظة من حياته.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع. <b>أوقفوا التمثيل</b>. اسألوا يهوذا: &quot;بماذا تشعر أو تفكّر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;أرغب في أن يكون لي المزيد من المال&quot;، أو &quot;أعلم أن اليهود يبحثون عن يسوع&quot;، أو &quot;ربما سيعطونني شيئًا إذا أخبرتهم أين هو؟&quot; واصلوا تمثيل الدراما. </p><p>كان يسوع والاثنا عشر تلميذًا يتناولون العشاء معًا في المساء. </p><p>كان يسوع يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء، وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية. وبملء الوعي بمقامه الحقيقي وسلطانه الإلهي، قام يسوع عن المائدة وخلع ثيابه الخارجية ووضعها جانبًا، ثم لفّ منشفة حول وسطه. <b>أوقفوا التمثيل</b>. اسأل الشخص الذي يؤدي دور يسوع: &quot;بماذا تشعر أو تفكر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;ساعتي قد جاءت!&quot; أو &quot;قبل أن أعود إلى الآب يجب أن أعلّم التلاميذ التواضع والخدمة المتبادلة&quot;، أو &quot;يا ترى، هل سيسمحون لي أن أغسل أرجلهم؟&quot; واصلوا تمثيل الدراما. </p><p>ثم صبّ ماءً في مغسل وبدأ يغسل أرجل التلاميذ،</p><p>ولمّا اقترب يسوع من سمعان بطرس ليغسل قدميه، قال له سمعان بطرس: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot;. <b>أوقفوا التمثيل</b>. اسأل الشخص الذي يؤدي دور سمعان بطرس: &quot;بماذا تشعر أو تفكر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;يسوع يغسل قدميّ؟! هذا مستحيل!&quot; أو &quot;يسوع هو ربّي، وليس عبدي!&quot; أو &quot;أنا لست مستحقًا أن أغسل قدميه!&quot; واصلوا تمثيل الدراما. </p><p>فأجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. </p><p>فاحتج بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; فأجابه يسوع قائلًا: &quot;إنْ كُنتُ لا أغسِلُكَ فليس لكَ مَعي نَصيبٌ&quot;.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>فقال له يسوع: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ. وأنتُمْ طاهِرونَ ولكن ليس كُلُّكُمْ&quot;. <b>أوقفوا التمثيل</b>. اسألوا الأشخاص الذين يؤدون دور التلاميذ: &quot;بماذا تشعرون أو فيمَ تفكرون؟&quot; قد يجيب الناس بعبارات مثل: &quot;ما الذي يقصده يسوع؟ نحن متحيّرون&quot;، أو &quot;ما الذي جعلنا طاهرين؟&quot; أو &quot;هل يقصد يسوع أن الله قد غفر لنا خطايانا؟ ومن هو الذي ليس طاهرًا؟&quot; واصلوا تمثيل الدراما. </p><p>ثم قال يسوع: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;، لأنه كان يعلم مَن الذي سيخونه.</p><p><b>هذا هو نهاية التسجيل.</b></p>\n<h2>5 سدّ الفجوات</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، ستناقش المجموعة المصطلحات والكلمات الأساسية الواردة في هذا المقطع.</p><p>قبل عيد <b>الفصح</b>، عندما علم يسوع أن ساعته قد جاءت ليغادر هذا العالم إلى <b>الآب</b>، وقد أحب خاصته الذين في العالم، أحبهم حتى النهاية. استخدموا نفس الكلمة التي استعملتموها سابقًا لترجمته، وللمزيد من المعلومات عن &quot;عيد <b>الفصح</b>&quot; ارجعوا إلى قاموس الكلمات الرئيسيّة.</p><p>و<b>&quot;الآب&quot;</b> هو الاسم الذي استخدمه يسوع للإشارة إلى الله.</p><p>وخلال العشاء، حينما وضع <b>الشيطان</b> في قلب يهوذا الإسخريوطي، ابن سمعان، أن يخونه. إن الشيطان، أو إبليس، في العهد الجديد يُسمى أحيانًا &quot;الشرير&quot;. والشيطان يشير إلى قائد الأرواح الشريرة، المسمى &quot;<b>إبليس</b>&quot;. واسم الشيطان يعني المقاوم، أو العدو، أو المُشتكي. وقد خلق الله الشيطان في الأصل كأحد الملائكة، لكنه تمرّد على الله.</p><p>توقّفوا هنا وناقشوا كمجموعة الكلمة أو العبارة التي ستستخدمونها لترجمة كلمة <b>&quot;الشيطان&quot;</b>. انظروا كلمة <b>&quot;شيطان&quot;</b> في قاموس الكلمات الرئيسية لمزيد من المعلومات. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم وضع يسوع <b>ثيابه الخارجية جانبًا</b>، وأخذ منشفة ولفها حول وسطه. وكانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة.</p><p>توقفوا هنا وانظروا كمجموعة إلى صورة لملابس الرجال في زمن يسوع. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم سكب الماء في حوض وبدأ يغسل أرجل التلاميذ ويمسحها بالمنشفة التي كانت ملفوفة حوله. استخدموا الكلمة ذاتها التي استخدمتوها لكلمة <b>التلاميذ</b> في المقاطع السابقة. لمزيدٍ من المعلومات عن <b>التلاميذ</b>، انظر قاموس الكلمات الرئيسية.</p><p>ثم جاء إلى سمعان بطرس، الذي قال له: &quot;<b>يا سيِّدُ</b>، أنتَ تغسِلُ رِجلَيَّ!&quot; استخدِموا الكلمة أو العبارة نفسها التي استخدمتموها في المقاطع السابقة للإشارة إلى كلمة &quot;الربّ&quot;. لمزيدٍ من المعلومات عن <b>الرب</b>، انظر قاموس الكلمات الرئيسية. </p>\n<h2>6 صياغة الكلمة</h2><p>استمع إلى نسخة صوتية من النص من ترجمة سهلة ومفهومة.</p><p>في هذه الجلسة، أعيدوا سرد المقطع معًا بلغتكم.</p><p>أولًا، على المجموعة كلها أن تتدرّب على رواية المقطع بلغتها. تذكّروا أن تُدرجوا الأمور التي قررتموها في الخطوات السابقة، مثل ترتيب الأحداث، أو الكلمات، أو العبارات، أو المشاعر، أو أي شيء آخر ناقشتموه.</p><p>يبدأ أحد أعضاء المجموعة برواية بعض الجُمَل من المقطع ثم يتوقف، ويُكمل عضو آخر الجزء التالي ثم يتوقف، وهكذا استمر في ذلك إلى تنتهي المجموعة من سرد القصة بأكملها. يمكن لأعضاء المجموعة تصحيح بعضهم البعض في هذه المرحلة. (أوقفوا هذا التسجيل الآن)</p><p>بعد ذلك، ينبغي أن يروي كل عضو من أعضاء المجموعة المقطع بأكمله دون مُقاطعة مرة واحدة على الأقل. يمكن للعضو أن يستخدم أشياء عشوائية، أو إشارات، أو سبورة لمساعدته على تذكر المقطع. (أوقفوا هذا التسجيل الآن)</p><p>بعدها، يمكن للمجموعة أن تقرر أي نسخة من المقطع تُعجبهم أكثر. قد ترون أن طريقة أحد الأعضاء في المجموعة في سرد مشهد معين كانت مميّزة، بينما أعجبكم أسلوب عضو آخر في مشهد مختلف. (أوقفوا هذا التسجيل الآن)</p><p>وأخيراً، يمكن للمجموعة أن تضع نسخة نهائية من المقطع يتفق عليها الجميع. وعلى كل عضو من أعضاء المجموعة أن يتدرّب على رواية هذه النسخة النهائية من المقطع.</p>",
+"content": "<h2>1 الاستماع والفهم</h2><p>في هذه الخطوة، استمعوا إلى يوحنا ١٣: ١–١١ وضعوه في قلوبكم.</p><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ ثلاث مرات، بثلاث ترجمات مختلفة إن أمكن. ثم كمجموعة قوموا بمناقشة الأسئلة التالية:</p><ul><li>ما الذي أعجبك في هذا المقطع؟</li><li>ما الذي لم يُعجبك أو لم تفهمه في هذا المقطع؟</li><li>ماذا يخبرنا هذا المقطع عن الله أو عن يسوع؟</li><li>عمّا يُخبرنا هذا المقطع عن البشر؟</li><li>كيف يؤثر هذا المقطع على حياتنا اليومية؟</li><li>هل هناك شخص تعرفه يحتاج إلى سماع هذا المقطع؟</li></ul>\n<h2>2 تهيئة الأجواء</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في المقطع السابق، تحدّث يوحنا عن عدم إيمان كثيرين من اليهود بيسوع، رغم أنهم سمعوه ورأوا معجزاته. كثيرون منهم رفضوه كما تنبأت الأسفار اليهودية، بينما آمن آخرون لكنهم ظلّوا صامتين خوفًا من أن يُرفَضوا هم أيضًا. ثم علّم يسوع الشعب عن نفسه، عن من هو ولماذا أتى إلى العالم. وشجّع الناس أن يؤمنوا به ويقبلوا كلمته، وأكّد أنه جاء من عند الله وأنه يطيع الله في كل ما يقوله.</p><p>وهذا المقطع يروي أحداثًا تلت ذلك مباشرة. كان الوقت قد اقترب من عيد الفصح اليهودي. وكان الفصح عيدًا يحتفل به اليهود كل عام، ليتذكروا كيف أنقذ الله أجدادهم من عبودية المصريين. قبل أن يبدأ عيد الفصح، كان يسوع يعلم أن “الساعة” — أي الوقت الذي سيترك فيه هذا العالم ليذهب إلى الآب — قد جاءت. وكان ذلك هو الوقت الذي سيموت فيه لأجل الناس، وهو السبب الذي من أجله جاء إلى العالم. كان يسوع يعلم منذ البداية أن ساعته قد جاءت، فهو لم يكتشف ذلك في تلك اللحظة فقط. وكلمة “الساعة” هنا لا تعني أنه سيموت خلال ستين دقيقة، بل تشير إلى زمن مغادرته هذا العالم، عندما سيقتله الناس في اليوم التالي. وقد فهم يسوع أن وقته قد حان ليترك العالم ويعود إلى أبيه. فهو لن يعيش بعد الآن على الأرض مع تلاميذه، بل سيعود إلى الله. ويقول يوحنا البشير: &quot;إذ كانَ قد أحَبَّ خاصَّتَهُ الّذينَ في العالَمِ، أحَبَّهُمْ إلَى المُنتَهَى&quot; كان يسوع قد أحبّ تلاميذه طوال خدمته، وما زال يحبّهم. وكان لديه عاطفة قوية نحوهم، وأظهر حبه بأفعاله تجاههم. واهتمّ بهم بعمق واستمر في العمل لأجل خيرهم وبركتهم. وكان التلاميذ &quot;خاصّته&quot; لأن الله أعطاهم له، وهم أحبّوه وأطاعوه وتبعوه. وإذ كان يسوع يعلم أنه بلغ نهاية حياته على الأرض، استمر في محبة أتباعه وإظهار حبه لهم. وقد أظهر موته لهم ذلك، وكان أسمى عمل محبة قدّمه يسوع.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع. وأقنعه أن يسلّم يسوع إلى أعدائه. إن الشيطان هو رئيس الأرواح الشريرة، واسم الشيطان يعني المقاوم، أو العدو، أو المُشتكي. وقد خلق الله الشيطان في الأصل كأحد الملائكة، لكنه تمرّد على الله.</p><p>كان يسوع وتلاميذه مجتمعين يأكلون العشاء في المساء. وكانت وجبة العشاء هي الوجبة الأخيرة في اليوم، وكانت عادة وجبة كبيرة تؤكل مساءً. لم يذكر يوحنا أين حدث ذلك، لكننا نعرف من الأناجيل الأخرى أن يسوع والتلاميذ الاثني عشر كانوا في علّيةٍ في أورشليم.</p><p>كان يسوع يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء، وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية فهو لم يكتشفها في تلك اللحظة. وبكل وعيٍ لمكانته وسلطانه الحقيقي، قام يسوع عن المائدة، وخلع ثيابه الخارجية ووضعها جانبًا. كانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة. أما الثياب الداخلية فكانت قميصًا بسيطًا. وهكذا صار مظهره كمظهر عبدٍ مستعدٍّ للخدمة.</p><p>توقفوا هنا وانظروا كمجموعة إلى <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">صورة لملابس الرجال في زمن يسوع</data>. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم لفّ يسوع منشفة حول خصره ليحرّر يديه من أجل الغسل. كانت المنشفة قطعة طويلة من الكتّان، كافية ليلفّها حول خصره ويستخدم طرفها الحرّ لتجفيف أرجل التلاميذ.</p><p>ثم صبّ ماءً في مِغسَلٍ. كان المِغسَل إناءً يُستخدم لحمل الماء وصبّه، مثل جرةٍ من الفخّار. وبدأ بغسل أرجل التلاميذ وتجفيفها بالمنشفة التي كان مُتَّزِرًا بها. كان التلاميذ أتباع يسوع، وهنا يشير يوحنا إلى أقرب تلاميذه، أي الاثني عشر الذين اختارهم يسوع بنفسه. وفي تلك الأيام، كان الناس يلبسون الصنادل ويمشون في طرقٍ مغبّرة، وكان من المعتاد أن يغسل عبد أو أحد الأطفال أو زوجة المضيف أرجل الضيوف كعلامة على الضيافة عند دخولهم البيت. وكان ذلك عملاً متواضعًا وغير محبّب. وبغسله أرجل التلاميذ، شغل يسوع أدنى مكانة، أي مكانة العبد.</p><p>توقَّفوا هنا وانظروا كمجموعة إلى صورة <data class=\"resource-ref\" data-content-id=\"a2759\" data-resource-code=\"FIAImages\">لغسل الأقدام</data>. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ولما وصل يسوع إلى سمعان بطرس، قال بطرس له: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot; وكلامه هنا يُظهر دهشته، ويحمل نوعًا من الاعتراض المهذّب. فلم يكن بطرس يظن أن يسوع ينبغي أن يغسل رجليه، ولم يرد أن يفعل يسوع ذلك. ولم يشأ أن يرى يسوع في موضع العبد الذي يقوم بهذا العمل المتواضع.</p><p>أجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. كان يسوع يعلّم تلاميذه التواضع وخدمة بعضهم بعضًا، لكن في ذلك الوقت لم يدركوا لماذا يغسل يسوع أرجلهم. ووعد يسوع أن بطرس سيفهم في وقتٍ لاحق معنى هذا العمل، وربما كان يقصد المستقبل القريب بعد موته، إذ بعد موت يسوع وقيامته فقط سيفهم بطرس وسائر التلاميذ المغزى الكامل من غسله لأرجلهم.</p><p>فاحتجَّ بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; لقد رفض بطرس الفكرة تمامًا. لكن يسوع أجابه قائلًا إن لم يغسله، فلن يكون له نصيبٌ معه. كان يسوع يقصد أن رفض المحبة التي على وشك أن يُظهرها لبطرس من خلال غسله لقدميه، سيُثبت أن بطرس لا ينتمي إلى “خاصّته الذين في العالم”، بل إلى “العالم” نفسه. كان يسوع يُشير إلى أن هذا الغسل شرط ضروري للانتماء إليه، أي للخلاص. وهذا الغسل يرمز إلى التطهير من الخطية، لا إلى غسل القدمين الجسدي.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>لكن يسوع أجابه بمثال من الحياة اليومية، قائلًا: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ&quot;. فمن اغتسل ثم سار إلى بيتٍ آخر، تتّسخ قدماه فقط دون سائر جسده. وكان كلام يسوع يشير أيضًا إلى العلاقة الصحيحة مع الله. فمن غسله يسوع وغفر له خطاياه، يكون مغفور الخطايا إلى الأبد. وإن أخطأ بعد ذلك، لا يحتاج إلى أن يخلّصه يسوع من جديد، بل فقط أن يأتي إليه ليطلب مغفرة الخطايا التي فعلها بعد خلاصه. وغسل الأقدام يرمز إلى غفران الخطايا التي يرتكبها المؤمنون بعد خلاصهم.</p><p>توقَّفوا هنا وناقشوا في مجموعة ما إذا كانت هناك قصص في ثقافتكم، توضح حقائق أعمق عن الحياة أو الحقائق الروحية مع أمثلة من الحياة اليومية. وشاركوا إحدى هذه القصص. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم استخدم يسوع هذا التشبيه بالغسل بالماء ليتحدّث ليس إلى بطرس وحده، بل إلى جميع التلاميذ في الغرفة، فقال: &quot;وأنتُمْ طاهِرونَ ولكن ليس كُلُّكُمْ&quot;. كان يعني أنه غفر لهم خطاياهم، ولذلك صاروا طاهرين. فقد نال التلاميذ هذا الغفران عندما آمنوا بكلام يسوع وآمنوا أنه هو المسيح المخلّص الموعود به. لكن لم يكن جميعهم مؤمنين حقًا بيسوع، لذلك لم يكونوا جميعًا طاهرين.</p><p>ويضيف يوحنا البشير الآن تفسيرًا لذلك، إذ كان يسوع يعلم مَن مِن تلاميذه سيخونه. وتعني كلمة “الخيانة” أن يسلّم أحد صديقه إلى أعدائه، كان يسوع يعلم أن هذا الشخص هو يهوذا. يهوذا لم يطلب من يسوع أن يغفر له ويطهره، بل خانه. ولهذا قال يسوع: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;.</p>\n<h2>3 تحديد المشاهد</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، على المجموعة تحديد المشاهد والشخصيات والأماكن التي يتضمنها هذا المقطع. ثم تقوم المجموعة بتصوّر هذا المقطع.</p><p>يحتوي هذا المقطع على تسعة مشاهد.</p><p><b>في المشهد الأول:</b> يقدّم البشير يوحنا الزمن الذي تدور فيه القصة، ويفسّر ما كان يدور في فكر يسوع. كان ذلك قبل عيد الفصح مباشرة، وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويذهب إلى الآب. وهو من أحبّ خاصته الذين في العالم، أحبّهم إلى المنتهى.</p><p><b>في المشهد الثاني:</b> يعطي إبليس يهوذا بن سمعان الإسخريوطي فكرة ورغبة في تسليم يسوع.</p><p><b>في المشهد الثالث:</b> يتناول يسوع والاثنا عشر تلميذًا العشاء معًا.</p><p><b>في المشهد الرابع:</b> إذ كان يسوع واعيًا تمامًا بمكانته كمن أرسله الله، قام من على المائدة، وخلع ثوبه الخارجي، واتّزر بمنشفة حول وسطه.</p><p><b>في المشهد الخامس:</b> صبّ يسوع ماءً في مِغسلة وبدأ يغسل أرجل التلاميذ، ثم جفّفها بالمنشفة التي كانت حول وسطه.</p><p><b>في المشهد السادس:</b> يقترب يسوع من سمعان بطرس، فيعترض بطرس ويقول إنّه لا يليق أن يغسل يسوع قدميه. فيردّ يسوع على سمعان بطرس قائلًا إنّه لا يفهم الآن ما يفعله، لكنّه سيفهم فيما بعد بعد أن تحدث بعض الأمور.</p><p><b>في المشهد السابع:</b> يعترض بطرس بشدّة قائلًا إنّه لن يسمح أبدًا ليسوع أن يغسل قدميه. فيردّ يسوع قائلًا إنه إن لم يغسل قدمي بطرس، فلن يكون له نصيب معه.</p><p><b>في المشهد الثامن:</b> يجيب سمعان بطرس بحماسة قائلًا إنه في هذه الحالة يريد من يسوع أن يغسل يديه ورأسه أيضًا. فيردّ يسوع قائلًا إنّ الذي اغتسل جسده كلّه لا يحتاج أن يغسل أي جزء آخر من جسده، سوى قدميه، لأنّ جسده كلّه نظيف. ويقول لتلاميذه إنّهم أنقياء، ولكن ليس جميعهم.</p><p><b>في المشهد التاسع:</b> يوضّح يوحنا الكاتب أن يسوع كان يعلم من الذي سيُسلّمه، ولهذا قال إنّهم ليسوا جميعًا أنقياء.</p><p>الشخصيات الواردة في هذا المقطع هي:</p><ul><li>يسوع</li><li>الله الآب</li><li>إبليس</li><li>يهوذا، ابن سمعان الإسخريوطي</li><li>تلاميذ الرب يسوع</li><li>وسمعان بطرس</li></ul><p>كمجموعة، انتبهوا إلى هذه الأفكار من سياق المقطع:</p><p>تبدأ القصة قبل عيد الفصح اليهودي مباشرة. ويُخبرنا مقطع لاحق في إنجيل يوحنا أن الأحداث وقعت في مساء يوم الخميس. وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويعود إلى الآب. ويقول يوحنا البشير إنّ يسوع أحبّ خاصته الذين في العالم، الذين أعطاهم له الله، وأحبّهم إلى المنتهى.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع.</p><p>كان يسوع والاثنا عشر تلميذًا يتناولون العشاء معًا في المساء. وكانت وجبة العشاء هي الوجبة الأخيرة في اليوم، وكانت عادة وجبة كبيرة تؤكل مساءً. لم يذكر يوحنا أين يحدث ذلك، لكننا نعرف من الأناجيل الأخرى أن يسوع والتلاميذ الاثني عشر كانوا في علّيةٍ في أورشليم.</p><p>ويشرح يوحنا الآن أن يسوع كان يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء. وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية، وبكل وعيٍ لمكانته وسلطانه الحقيقي، قام يسوع عن المائدة، وخلع ثيابه الخارجية ووضعها جانبًا. وكانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة. أما الثياب الداخلية فكانت قميصًا بسيطًا، ثم اتّزر بمنشفة حول وسطه.</p><p>توقفوا هنا وانظروا كمجموعة إلى صورة لملابس الرجال في زمن يسوع. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>كان التلاميذ مستلقين على الأرائك، يميلون على جانبهم الأيسر. وكانوا يستخدمون أذرعهم اليمنى للوصول إلى الأطعمة الموضوعة على المائدة أو الموائد التي كانت أمام الأرائك. ثم صبّ يسوع ماءً في مِغسَلٍ، وهو إناء مخصّص لغسل الأرجل. ثم بدأ يسوع يدور من خلف الأرائك، حيث كانت أرجل التلاميذ ممتدة خلفهم، وهناك صبّ الماء على أقدامهم من المِغسلة، وجفّفها بالمنشفة التي كان قد اتّزر بها.</p><p>توقَّفوا هنا وانظروا كمجموعة إلى صورة لغسل الأقدام. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ولمّا اقترب يسوع من سمعان بطرس ليغسل قدميه، قال له سمعان بطرس: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot;. وكان بطرس يؤكّد على كلمتي &quot;أنت&quot; و&quot;رِجلَيَّ&quot; ليُبرز أن هذا العمل غير لائق بيسوع. فأجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. </p><p>فاحتج بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; فأجابه يسوع قائلًا: &quot;إنْ كُنتُ لا أغسِلُكَ فليس لكَ مَعي نَصيبٌ&quot;.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>لكن يسوع أجابه بمثال من الحياة اليومية، فقال: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ&quot;. وكان كلام يسوع أيضًا ذا معنى روحي. فحين يغفر يسوع خطايا شخصٍ ما، لا يحتاج هذا الشخص إلى مغفرةٍ كاملة من جديد، بل فقط مغفرةٍ عن الخطايا التي ارتكبها بعد ذلك. ثم قال يسوع إن التلاميذ أنقياء تمامًا، ولكن ليس جميعهم.</p><p>ويضيف يوحنا البشير الآن تفسيرًا لذلك، إذ كان يسوع يعلم مَن مِن تلاميذه سيخونه. كان يسوع يعلم أن هذا الشخص هو يهوذا. ولهذا قال: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;.</p><p>الآن، على المجموعة تصوير أحداث القصة بالتسلسل، أو رسمها، أو استخدام أشياء لتجسيد المقطع وأحداثه.</p><p><b>هذه هي نهاية التسجيل.</b></p>\n<h2>4 تجسيد النص</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، على المجموعة تمثيل المقطع بشكلٍ دراميّ.</p><p>يحتوي هذا المقطع على تسعة مشاهد.</p><p>الشخصيات الواردة في هذا المقطع هي:</p><ul><li>يسوع</li><li>الله الآب</li><li>إبليس</li><li>يهوذا، ابن سمعان الإسخريوطي</li><li>تلاميذ الرب يسوع</li><li>وسمعان بطرس</li></ul><p>كمجموعة، عليكم القيام بتمثيل المقطع مرتين، وذلك بلغتكم الأم.</p><p>أولًا، مثلوا المقطع دون توقف. وانتبهوا جيدًا إلى الحوار، والحبكة، وسير الأحداث، والتسلسل الزمني للقصة. تأكدوا من عدم إهمال تمثيل الأجزاء الصعبة أو المهمة من القصة. وساعدوا بعضكم البعض على تذكر كل جزء من القصة. أوقفوا سماع هذا التسجيل الصوتي مؤقتًا هنا، ومثّلوا المقطع مرة ثانية. </p><p>يجب على المجموعة تمثيل المقطع مرة ثانية. في لحظات معينة أثناء التمثيل، توقفوا واسألوا الشخص الذي يقوم بتمثيل الشخصية: &quot;بماذا تشعر أو فيمَ تفكّر؟&quot; وعلى من يقوم بتمثيل الشخصية أن يجيب بما كان سيشعر أو يفكّر به لو كان هو تلك الشخصية. ثم واصلوا تمثيل الدراما. أوقفوا سماع هذا التسجيل الصوتي مؤقتًا هنا، ومثّلوا المقطع مرة ثانية.</p><p>فيما يلي مثال على التمثيل الدرامي والردود المحتملة.</p><p>تبدأ القصة قبل عيد الفصح اليهودي مباشرة. وكان يسوع يعلم أن ساعته قد جاءت ليترك هذا العالم ويعود إلى الآب. وقد أحبّ يسوع الذين كانوا له في العالم، أي الذين أعطاهم له الله، وأحبّهم إلى المنتهى، حتى آخر لحظة من حياته.</p><p>وقبل العشاء الذي كان يسوع على وشك أن يتناوله مع تلاميذه، كان إبليس قد أعطى يهوذا بن سمعان الإسخريوطي فكرة ورغبة في خيانة يسوع. <b>أوقفوا التمثيل</b>. اسألوا يهوذا: &quot;بماذا تشعر أو تفكّر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;أرغب في أن يكون لي المزيد من المال&quot;، أو &quot;أعلم أن اليهود يبحثون عن يسوع&quot;، أو &quot;ربما سيعطونني شيئًا إذا أخبرتهم أين هو؟&quot; واصلوا تمثيل الدراما. </p><p>كان يسوع والاثنا عشر تلميذًا يتناولون العشاء معًا في المساء. </p><p>كان يسوع يعلم أن الله الآب قد أعطاه سلطانًا على كل شيء، وكان يعلم أيضًا أن الله أرسله إلى الأرض، وأنه سيغادرها قريبًا ليعود إلى الله في السماء. كان يسوع يعرف كل هذه الأمور منذ البداية. وبملء الوعي بمقامه الحقيقي وسلطانه الإلهي، قام يسوع عن المائدة وخلع ثيابه الخارجية ووضعها جانبًا، ثم لفّ منشفة حول وسطه. <b>أوقفوا التمثيل</b>. اسأل الشخص الذي يؤدي دور يسوع: &quot;بماذا تشعر أو تفكر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;ساعتي قد جاءت!&quot; أو &quot;قبل أن أعود إلى الآب يجب أن أعلّم التلاميذ التواضع والخدمة المتبادلة&quot;، أو &quot;يا ترى، هل سيسمحون لي أن أغسل أرجلهم؟&quot; واصلوا تمثيل الدراما. </p><p>ثم صبّ ماءً في مغسل وبدأ يغسل أرجل التلاميذ،</p><p>ولمّا اقترب يسوع من سمعان بطرس ليغسل قدميه، قال له سمعان بطرس: &quot;يا سيِّدُ، أنتَ تغسِلُ رِجلَيَّ!&quot;. <b>أوقفوا التمثيل</b>. اسأل الشخص الذي يؤدي دور سمعان بطرس: &quot;بماذا تشعر أو تفكر؟&quot; قد يجيب الشخص بعبارات مثل: &quot;يسوع يغسل قدميّ؟! هذا مستحيل!&quot; أو &quot;يسوع هو ربّي، وليس عبدي!&quot; أو &quot;أنا لست مستحقًا أن أغسل قدميه!&quot; واصلوا تمثيل الدراما. </p><p>فأجاب يسوع وقال: &quot;لَستَ تعلَمُ أنتَ الآنَ ما أنا أصنَعُ، ولكنكَ ستَفهَمُ فيما بَعدُ&quot;. </p><p>فاحتج بطرس بشدّة وقال: &quot;لن تغسِلَ رِجلَيَّ أبدًا!&quot; فأجابه يسوع قائلًا: &quot;إنْ كُنتُ لا أغسِلُكَ فليس لكَ مَعي نَصيبٌ&quot;.</p><p>فأجاب بطرس بحماسة، مظهرًا رغبته في أن يكون للرب، وقال: &quot;يا سيِّدُ، ليس رِجلَيَّ فقط بل أيضًا يَدَيَّ ورأسي&quot;.</p><p>فقال له يسوع: &quot;الّذي قد اغتَسَلَ ليس لهُ حاجَةٌ إلّا إلَى غَسلِ رِجلَيهِ، بل هو طاهِرٌ كُلُّهُ. وأنتُمْ طاهِرونَ ولكن ليس كُلُّكُمْ&quot;. <b>أوقفوا التمثيل</b>. اسألوا الأشخاص الذين يؤدون دور التلاميذ: &quot;بماذا تشعرون أو فيمَ تفكرون؟&quot; قد يجيب الناس بعبارات مثل: &quot;ما الذي يقصده يسوع؟ نحن متحيّرون&quot;، أو &quot;ما الذي جعلنا طاهرين؟&quot; أو &quot;هل يقصد يسوع أن الله قد غفر لنا خطايانا؟ ومن هو الذي ليس طاهرًا؟&quot; واصلوا تمثيل الدراما. </p><p>ثم قال يسوع: &quot;لَستُمْ كُلُّكُمْ طاهِرينَ&quot;، لأنه كان يعلم مَن الذي سيخونه.</p><p><b>هذا هو نهاية التسجيل.</b></p>\n<h2>5 سدّ الفجوات</h2><p>استمعوا إلى النسخة الصوتية من يوحنا ١٣: ١–١١ من الترجمة الأسهل فهمًا.</p><p>في هذه الخطوة، ستناقش المجموعة المصطلحات والكلمات الأساسية الواردة في هذا المقطع.</p><p>قبل عيد <b>الفصح</b>، عندما علم يسوع أن ساعته قد جاءت ليغادر هذا العالم إلى <b>الآب</b>، وقد أحب خاصته الذين في العالم، أحبهم حتى النهاية. استخدموا نفس الكلمة التي استعملتموها سابقًا لترجمته، وللمزيد من المعلومات عن &quot;عيد <b>الفصح</b>&quot; ارجعوا إلى قاموس الكلمات الرئيسيّة.</p><p>و<b>&quot;الآب&quot;</b> هو الاسم الذي استخدمه يسوع للإشارة إلى الله.</p><p>وخلال العشاء، حينما وضع <b>الشيطان</b> في قلب يهوذا الإسخريوطي، ابن سمعان، أن يخونه. إن الشيطان، أو إبليس، في العهد الجديد يُسمى أحيانًا &quot;الشرير&quot;. والشيطان يشير إلى قائد الأرواح الشريرة، المسمى &quot;<b>إبليس</b>&quot;. واسم الشيطان يعني المقاوم، أو العدو، أو المُشتكي. وقد خلق الله الشيطان في الأصل كأحد الملائكة، لكنه تمرّد على الله.</p><p>توقّفوا هنا وناقشوا كمجموعة الكلمة أو العبارة التي ستستخدمونها لترجمة كلمة <b>&quot;الشيطان&quot;</b>. انظروا كلمة <b>&quot;شيطان&quot;</b> في قاموس الكلمات الرئيسية لمزيد من المعلومات. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم وضع يسوع <b>ثيابه الخارجية جانبًا</b>، وأخذ منشفة ولفها حول وسطه. وكانت الثياب الخارجية عبارة عن عباءة لها أطراف، وكان يستخدمها كعباءة.</p><p>توقفوا هنا وانظروا كمجموعة إلى صورة لملابس الرجال في زمن يسوع. (توقَّفوا هنا عن سماع التسجيل الصوتي)</p><p>ثم سكب الماء في حوض وبدأ يغسل أرجل التلاميذ ويمسحها بالمنشفة التي كانت ملفوفة حوله. استخدموا الكلمة ذاتها التي استخدمتوها لكلمة <b>التلاميذ</b> في المقاطع السابقة. لمزيدٍ من المعلومات عن <b>التلاميذ</b>، انظر قاموس الكلمات الرئيسية.</p><p>ثم جاء إلى سمعان بطرس، الذي قال له: &quot;<b>يا سيِّدُ</b>، أنتَ تغسِلُ رِجلَيَّ!&quot; استخدِموا الكلمة أو العبارة نفسها التي استخدمتموها في المقاطع السابقة للإشارة إلى كلمة &quot;الربّ&quot;. لمزيدٍ من المعلومات عن <b>الرب</b>، انظر قاموس الكلمات الرئيسية. </p>\n<h2>6 صياغة الكلمة</h2><p>استمع إلى نسخة صوتية من النص من ترجمة سهلة ومفهومة.</p><p>في هذه الجلسة، أعيدوا سرد المقطع معًا بلغتكم.</p><p>أولًا، على المجموعة كلها أن تتدرّب على رواية المقطع بلغتها. تذكّروا أن تُدرجوا الأمور التي قررتموها في الخطوات السابقة، مثل ترتيب الأحداث، أو الكلمات، أو العبارات، أو المشاعر، أو أي شيء آخر ناقشتموه.</p><p>يبدأ أحد أعضاء المجموعة برواية بعض الجُمَل من المقطع ثم يتوقف، ويُكمل عضو آخر الجزء التالي ثم يتوقف، وهكذا استمر في ذلك إلى تنتهي المجموعة من سرد القصة بأكملها. يمكن لأعضاء المجموعة تصحيح بعضهم البعض في هذه المرحلة. (أوقفوا هذا التسجيل الآن)</p><p>بعد ذلك، ينبغي أن يروي كل عضو من أعضاء المجموعة المقطع بأكمله دون مُقاطعة مرة واحدة على الأقل. يمكن للعضو أن يستخدم أشياء عشوائية، أو إشارات، أو سبورة لمساعدته على تذكر المقطع. (أوقفوا هذا التسجيل الآن)</p><p>بعدها، يمكن للمجموعة أن تقرر أي نسخة من المقطع تُعجبهم أكثر. قد ترون أن طريقة أحد الأعضاء في المجموعة في سرد مشهد معين كانت مميّزة، بينما أعجبكم أسلوب عضو آخر في مشهد مختلف. (أوقفوا هذا التسجيل الآن)</p><p>وأخيراً، يمكن للمجموعة أن تضع نسخة نهائية من المقطع يتفق عليها الجميع. وعلى كل عضو من أعضاء المجموعة أن يتدرّب على رواية هذه النسخة النهائية من المقطع.</p>",
 "associations": {
 "passage": [
 {
@@ -9151,6 +9151,13 @@
 "content_id": "a134",
 "resource_code": "FIAImages",
 "label": "صورة لملابس الرجال في زمن يسوع",
+"language": "arb"
+},
+{
+"reference_id": 0,
+"content_id": "a2759",
+"resource_code": "FIAImages",
+"label": "لغسل الأقدام",
 "language": "arb"
 }
 ],
@@ -9191,39 +9198,11 @@
 "preferred_label": "مِنْشَفَة"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "person:Simon.7",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "سِمْعان"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "يَهُوذَا"
 },
 {
 "id": "keyterm:Ability",
@@ -9240,11 +9219,39 @@
 "preferred_label": "فِصْح"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
+"id": "person:Simon.7",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "سِمْعان"
+},
+{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "قَلْب"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "يَهُوذَا"
 },
 {
 "id": "realia:Bowl",
@@ -9377,67 +9384,11 @@
 "preferred_label": "سِمْعان"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "مُلْتَزِم"
-},
-{
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "ٱلشَّيْطَان"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "مختار"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "بُطْرُس"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "رُوح"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "مَكْتُوب"
+"preferred_label": "سعيد"
 },
 {
 "id": "keyterm:BearWitness",
@@ -9447,11 +9398,67 @@
 "preferred_label": "شَهِدَ"
 },
 {
-"id": "keyterm:Happy",
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "بُطْرُس"
+},
+{
+"id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "سعيد"
+"preferred_label": "مَكْتُوب"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "رُوح"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "ٱلشَّيْطَان"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "مُلْتَزِم"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "مختار"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
 },
 {
 "id": "realia:MoneyBox",
@@ -9549,6 +9556,13 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "بُطْرُس"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -9570,13 +9584,6 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "بُطْرُس"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3125,
@@ -9584,11 +9591,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
+"preferred_label": "وَصِيَّة"
 },
 {
 "id": "keyterm:Disciple",
@@ -9598,11 +9605,11 @@
 "preferred_label": "يَكُونُ تِلْمِيذًا"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "وَصِيَّة"
+"preferred_label": "حقاً!"
 },
 {
 "id": "group:Jews",
@@ -9686,18 +9693,18 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2786,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
 "id": "person:Philip",
 "type": "person",
 "confidence": 0.2786,
 "match_method": "canonical",
 "preferred_label": "فيلبس"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2786,
+"match_method": "canonical",
+"preferred_label": "اسم"
 },
 {
 "id": "person:Jesus.2",
@@ -9714,32 +9721,18 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
 "id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "تُومَا"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
 },
 {
 "id": "keyterm:Heart",
@@ -9749,11 +9742,25 @@
 "preferred_label": "قَلْب"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "كَلِمَة"
+"preferred_label": "حقاً!"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 },
 {
 "id": "realia:House",
@@ -9809,13 +9816,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3571,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.3571,
@@ -9823,11 +9823,11 @@
 "preferred_label": "وَصِيَّة"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3286,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3571,
 "match_method": "canonical",
-"preferred_label": "محبة"
+"preferred_label": "الروح القدس"
 },
 {
 "id": "keyterm:Ability",
@@ -9837,18 +9837,11 @@
 "preferred_label": "قُدْرَة"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Love",
 "type": "keyterm",
-"confidence": 0.2143,
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "حق"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "حَيَاة"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Always",
@@ -9863,6 +9856,20 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "طَلَب"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "حَيَاة"
 }
 ]
 }
@@ -9925,18 +9932,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.48,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.48,
 "match_method": "canonical",
 "preferred_label": "قُدْرَة"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.48,
+"match_method": "canonical",
+"preferred_label": "محبة"
 },
 {
 "id": "person:Judas",
@@ -9946,18 +9953,32 @@
 "preferred_label": "يَهُوذَا"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "يَأْمُرُ"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "يَسوع"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "قَلْب"
 },
 {
 "id": "keyterm:Peace",
@@ -9981,25 +10002,11 @@
 "preferred_label": "يَهُوذَا"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "يَسوع"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
-},
-{
-"id": "keyterm:Heart",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "قَلْب"
+"preferred_label": "اسم"
 }
 ]
 }
@@ -10097,11 +10104,25 @@
 "preferred_label": "مختار"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Clean",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "طاهر"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "سَبَبُ فَرَحٍ"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
 },
 {
 "id": "keyterm:Disciple",
@@ -10109,6 +10130,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "حقّ"
 },
 {
 "id": "keyterm:Glory",
@@ -10125,32 +10153,11 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Clean",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "طاهر"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "سَبَبُ فَرَحٍ"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
+"preferred_label": "اسم"
 }
 ]
 }
@@ -10206,13 +10213,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
@@ -10227,39 +10227,18 @@
 "preferred_label": "شَهِدَ"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "صَداقَة"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "حق"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "مختار"
 },
 {
 "id": "keyterm:Law",
@@ -10269,11 +10248,39 @@
 "preferred_label": "ناموس"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "مختار"
 }
 ]
 }
@@ -10329,32 +10336,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "حق"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "التَّصَرُّفُ بِبِرّ"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
+"preferred_label": "دَينونَة"
 },
 {
 "id": "keyterm:Ability",
@@ -10364,6 +10350,13 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
 "id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.26,
@@ -10371,11 +10364,32 @@
 "preferred_label": "دعوى قضائية"
 },
 {
-"id": "keyterm:Judgment",
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
+},
+{
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "دَينونَة"
+"preferred_label": "التَّصَرُّفُ بِبِرّ"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "طَلَب"
 },
 {
 "id": "keyterm:Priesthood",
@@ -10383,6 +10397,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "كهنوت"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "قَلْب"
 },
 {
 "id": "keyterm:Glory",
@@ -10399,13 +10420,6 @@
 "preferred_label": "يَخْدِم"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "قضى"
-},
-{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.18,
@@ -10413,18 +10427,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "قَلْب"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "قضى"
 },
 {
 "id": "realia:Synagogue",
@@ -10472,11 +10479,11 @@
 "preferred_label": "طَلَب"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "keyterm:Surely",
@@ -10493,11 +10500,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "اسم"
 },
 {
 "id": "keyterm:Disciple",
@@ -10505,13 +10512,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "مجموعة تلاميذ"
 },
 {
 "id": "person:Jesus.2",
@@ -10526,6 +10526,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "قَلْب"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "مجموعة تلاميذ"
 }
 ]
 }
@@ -10595,25 +10602,11 @@
 "preferred_label": "تشجّع"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "صُنْعُ ٱلسَّلَامِ"
 },
 {
 "id": "group:GenericDisciples",
@@ -10635,6 +10628,20 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "صُنْعُ ٱلسَّلَامِ"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "اسم"
 }
 ]
 }
@@ -10781,25 +10788,11 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "حقّ"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "إِلى الأَبَد"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "تكريس"
 },
 {
 "id": "person:Jesus.2",
@@ -10809,13 +10802,6 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "طَلَب"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -10823,11 +10809,25 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Destroy",
+"id": "keyterm:AskFor",
 "type": "keyterm",
-"confidence": 0.1842,
+"confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "يُهْلِك"
+"preferred_label": "طَلَب"
+},
+{
+"id": "keyterm:Consecration.2",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "تكريس"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "حقّ"
 },
 {
 "id": "keyterm:Authority.2",
@@ -10837,11 +10837,32 @@
 "preferred_label": "سُلْطَان"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Destroy",
+"type": "keyterm",
+"confidence": 0.1842,
+"match_method": "canonical",
+"preferred_label": "يُهْلِك"
+},
+{
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "يُحقِّق"
+"preferred_label": "جَسَد"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "سماء"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "كَلِمَة"
 },
 {
 "id": "keyterm:Holy",
@@ -10849,6 +10870,20 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "مقدس"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -10863,34 +10898,6 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "مَكْتُوب"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "سماء"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "جَسَد"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "كَلِمَة"
 }
 ]
 }
@@ -10981,11 +10988,11 @@
 "preferred_label": "يؤمن"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "طَلَب"
 },
 {
 "id": "keyterm:Just",
@@ -10995,11 +11002,11 @@
 "preferred_label": "التَّصَرُّفُ بِبِرّ"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "طَلَب"
+"preferred_label": "اسم"
 }
 ]
 }
@@ -11139,18 +11146,18 @@
 "preferred_label": "قَيَافَا"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "اليَهُود"
-},
-{
 "id": "place:Nazareth",
 "type": "place",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "ٱلنَّاصِرَة"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
 },
 {
 "id": "keyterm:Disciple",
@@ -11167,11 +11174,11 @@
 "preferred_label": "بُطْرُس"
 },
 {
-"id": "person:Malchus",
-"type": "person",
+"id": "group:MilitaryMembers",
+"type": "group",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "مَلْخُس"
+"preferred_label": "عسكريون"
 },
 {
 "id": "person:Annas",
@@ -11181,18 +11188,11 @@
 "preferred_label": "حَنَّان"
 },
 {
-"id": "group:MilitaryMembers",
-"type": "group",
+"id": "person:Malchus",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "عسكريون"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
+"preferred_label": "مَلْخُس"
 },
 {
 "id": "group:GenericOfficials",
@@ -11202,25 +11202,25 @@
 "preferred_label": "مسؤولون رسميون"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "قَدْرونَ"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "اسم"
 },
 {
 "id": "group:Pharisee",
@@ -11230,11 +11230,11 @@
 "preferred_label": "الفريسيون"
 },
 {
-"id": "realia:Torch",
-"type": "realia",
-"confidence": 0.1364,
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "مَشْعَل"
+"preferred_label": "قَدْرونَ"
 },
 {
 "id": "realia:Lantern",
@@ -11249,6 +11249,13 @@
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "غِمْد"
+},
+{
+"id": "realia:Torch",
+"type": "realia",
+"confidence": 0.1364,
+"match_method": "canonical",
+"preferred_label": "مَشْعَل"
 }
 ]
 }
@@ -11353,13 +11360,6 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "person:GenericServant",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "خادم"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -11367,18 +11367,11 @@
 "preferred_label": "طَلَب"
 },
 {
-"id": "person:Annas",
+"id": "person:GenericServant",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "حَنَّان"
-},
-{
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "قَيَافَا"
+"preferred_label": "خادم"
 },
 {
 "id": "keyterm:Ability",
@@ -11388,11 +11381,11 @@
 "preferred_label": "قُدْرَة"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Annas",
+"type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "حَنَّان"
 },
 {
 "id": "keyterm:BearWitness",
@@ -11402,18 +11395,25 @@
 "preferred_label": "شَهِدَ"
 },
 {
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "قَيَافَا"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "الهيكل"
-},
-{
-"id": "realia:Courtyard",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "دار"
 },
 {
 "id": "realia:Door",
@@ -11428,6 +11428,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "ديك"
+},
+{
+"id": "realia:Courtyard",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "دار"
 },
 {
 "id": "realia:Synagogue",
@@ -11532,11 +11539,11 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "حق"
+"preferred_label": "فِصْح"
 },
 {
 "id": "keyterm:Ability",
@@ -11546,11 +11553,11 @@
 "preferred_label": "قُدْرَة"
 },
 {
-"id": "keyterm:Passover",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "فِصْح"
+"preferred_label": "حق"
 },
 {
 "id": "realia:Palace",
@@ -11567,25 +11574,18 @@
 "preferred_label": "يَحِلّ"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "مَلَكوت"
-},
-{
-"id": "person:Caiaphas",
+"id": "person:Barabbas",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "قَيَافَا"
+"preferred_label": "بَارَابَاس"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "keyterm:Defilement",
@@ -11595,20 +11595,6 @@
 "preferred_label": "تنجيس"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "قضى"
-},
-{
-"id": "person:Barabbas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "بَارَابَاس"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -11616,11 +11602,32 @@
 "preferred_label": "ناموس"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "قَيَافَا"
+},
+{
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "مَلَكوت"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "قضى"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
 }
 ]
 }
@@ -11774,13 +11781,6 @@
 "preferred_label": "طِيبَارِيُوس"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "سُلْطَان"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2562,
@@ -11788,11 +11788,39 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "سُلْطَان"
+},
+{
 "id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.1963,
 "match_method": "canonical",
 "preferred_label": "عَوْسَج"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "رِدَاء"
+},
+{
+"id": "realia:Crown.2",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "إِكْليل"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "شَوْك"
 },
 {
 "id": "realia:Crown",
@@ -11809,27 +11837,6 @@
 "preferred_label": "سنط"
 },
 {
-"id": "realia:Crown.2",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "إِكْليل"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "رِدَاء"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "شَوْك"
-},
-{
 "id": "place:Gabbatha",
 "type": "place",
 "confidence": 0.1906,
@@ -11837,25 +11844,18 @@
 "preferred_label": "جَبَّاثَا"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "ناموس"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
 },
 {
 "id": "keyterm:Ought",
@@ -11870,6 +11870,13 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "فِصْح"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "خوف"
 },
 {
 "id": "realia:Palace",
@@ -12051,18 +12058,18 @@
 "preferred_label": "بِيلَاطُس"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "مَكْتُوب"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "مَكْتُوب"
 },
 {
 "id": "realia:SourWine",
@@ -12100,13 +12107,6 @@
 "preferred_label": "كِلْيُوبَاس"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "يُحقِّق"
-},
-{
 "id": "place:Golgotha",
 "type": "place",
 "confidence": 0.1821,
@@ -12114,18 +12114,18 @@
 "preferred_label": "جُلْجُثَة"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "رُوح"
-},
-{
 "id": "person:Marymagdalene",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "مريم المجدلية"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "رُوح"
 },
 {
 "id": "keyterm:Love",
@@ -12142,6 +12142,13 @@
 "preferred_label": "كهنة"
 },
 {
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "يُحقِّق"
+},
+{
 "id": "flora:Hyssop",
 "type": "flora",
 "confidence": 0.1364,
@@ -12149,18 +12156,18 @@
 "preferred_label": "زُوفَا"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "قَمِيص مُلَوَّن"
-},
-{
 "id": "realia:Lot",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "قرعة"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "قَمِيص مُلَوَّن"
 }
 ]
 }
@@ -12286,18 +12293,18 @@
 ],
 "acai": [
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.45,
-"match_method": "canonical",
-"preferred_label": "اليَهُود"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.45,
 "match_method": "canonical",
 "preferred_label": "يَسوع"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.45,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
 },
 {
 "id": "keyterm:Body.3",
@@ -12314,13 +12321,6 @@
 "preferred_label": "صَليب"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "مَكْتُوب"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.275,
@@ -12333,6 +12333,13 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "بِيلَاطُس"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "مَكْتُوب"
 },
 {
 "id": "realia:Aloes",
@@ -12370,11 +12377,32 @@
 "preferred_label": "ٱلرَّامَةُ"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "شَهِدَ"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "يُحقِّق"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "دم"
 },
 {
 "id": "keyterm:Fear",
@@ -12391,13 +12419,6 @@
 "preferred_label": "حقّ"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "شَهِدَ"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1875,
@@ -12405,18 +12426,11 @@
 "preferred_label": "ٱلسَّبْت"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "flora:Aloes",
+"type": "flora",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "دم"
+"preferred_label": "عود"
 },
 {
 "id": "realia:Myrrh",
@@ -12424,13 +12438,6 @@
 "confidence": 0.1442,
 "match_method": "canonical",
 "preferred_label": "مُرّ"
-},
-{
-"id": "flora:Aloes",
-"type": "flora",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "عود"
 },
 {
 "id": "realia:Spear",
@@ -12605,25 +12612,11 @@
 "preferred_label": "كتان"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
 "id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "أُسْبوع"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "صَداقَة"
 },
 {
 "id": "keyterm:Body.3",
@@ -12633,11 +12626,11 @@
 "preferred_label": "جَسَد"
 },
 {
-"id": "deity:Lord",
+"id": "deity:Angel",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "مَلَاك"
 },
 {
 "id": "keyterm:Scripture",
@@ -12647,11 +12640,25 @@
 "preferred_label": "مَكْتُوب"
 },
 {
-"id": "deity:Angel",
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "deity:Lord",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "مَلَاك"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:BandOfCloth",
@@ -12833,32 +12840,11 @@
 "preferred_label": "أَنْ يُخْطِئَ"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "خوف"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "الروح القدس"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "سعيد"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "رمز"
 },
 {
 "id": "group:Jews",
@@ -12868,25 +12854,18 @@
 "preferred_label": "اليَهُود"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "مجموعة تلاميذ"
-},
-{
-"id": "keyterm:Example",
+"id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "رمز"
+"preferred_label": "أُسْبوع"
 },
 {
-"id": "keyterm:Faithfulness",
+"id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "أمانة"
+"preferred_label": "خَانَ"
 },
 {
 "id": "keyterm:Life",
@@ -12896,11 +12875,46 @@
 "preferred_label": "حَيَاة"
 },
 {
-"id": "keyterm:Week",
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "مجموعة تلاميذ"
+},
+{
+"id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "أُسْبوع"
+"preferred_label": "أمانة"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "خوف"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "سعيد"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "الروح القدس"
 },
 {
 "id": "keyterm:Forgive",
@@ -12908,13 +12922,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "يَغْفِرُ"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "خَانَ"
 },
 {
 "id": "realia:Nail",
@@ -13068,18 +13075,18 @@
 "preferred_label": "شَبَكَةُ طَرْحٍ"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.2864,
-"match_method": "canonical",
-"preferred_label": "شَبَكَة صيد"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.2864,
 "match_method": "canonical",
 "preferred_label": "سَفِينَة"
+},
+{
+"id": "realia:Fishnet",
+"type": "realia",
+"confidence": 0.2864,
+"match_method": "canonical",
+"preferred_label": "شَبَكَة صيد"
 },
 {
 "id": "person:Nathanael",
@@ -13089,25 +13096,11 @@
 "preferred_label": "نَثَنَائِيل"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "قيامة"
-},
-{
-"id": "person:Zebedee",
+"id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "زَبْدِي"
+"preferred_label": "تُومَا"
 },
 {
 "id": "place:Cana",
@@ -13117,11 +13110,18 @@
 "preferred_label": "قَانَا"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "بَحْر ٱلْجَلِيل"
+},
+{
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "سُلْطَان"
+"preferred_label": "قيامة"
 },
 {
 "id": "place:Galilee",
@@ -13131,18 +13131,25 @@
 "preferred_label": "ٱلْجَلِيل"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Love",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "بَحْر ٱلْجَلِيل"
+"preferred_label": "محبة"
 },
 {
-"id": "person:Thomas",
+"id": "person:Zebedee",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "تُومَا"
+"preferred_label": "زَبْدِي"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "سُلْطَان"
 },
 {
 "id": "realia:Cubit.2",
@@ -13254,18 +13261,18 @@
 "preferred_label": "صَداقَة"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3727,
 "match_method": "canonical",
 "preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "محبة"
 },
 {
 "id": "fauna:Lamb",
@@ -13275,25 +13282,11 @@
 "preferred_label": "حَمَل"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "حقّ"
+"preferred_label": "شَهِدَ"
 },
 {
 "id": "keyterm:Ability",
@@ -13303,6 +13296,27 @@
 "preferred_label": "قُدْرَة"
 },
 {
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "حقّ"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "حقاً!"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1909,
@@ -13310,11 +13324,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "شَهِدَ"
+"preferred_label": "مَاعِز"
 },
 {
 "id": "fauna:Flock",
@@ -13329,13 +13343,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "دَرْج"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
 }
 ]
 }

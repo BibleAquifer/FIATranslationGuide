@@ -189,11 +189,18 @@
 "preferred_label": "faveur"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "corps"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Jean"
 },
 {
 "id": "keyterm:Truth",
@@ -210,25 +217,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "corps"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Jean"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "vrai"
+"preferred_label": "nom"
 },
 {
 "id": "keyterm:Law",
@@ -238,11 +231,11 @@
 "preferred_label": "loi"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:True",
 "type": "keyterm",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "vrai"
 },
 {
 "id": "keyterm:Blood",
@@ -259,18 +252,25 @@
 "preferred_label": "Moïse"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "autorité"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "autorité"
 }
 ]
 }
@@ -426,11 +426,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "baptême"
+"preferred_label": "demander"
 },
 {
 "id": "person:John",
@@ -440,18 +440,11 @@
 "preferred_label": "Jean"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "demander"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Élie"
+"preferred_label": "baptême"
 },
 {
 "id": "person:Jesus.2",
@@ -461,6 +454,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Élie"
+},
+{
 "id": "place:Bethany.2",
 "type": "place",
 "confidence": 0.215,
@@ -468,11 +468,11 @@
 "preferred_label": "Béthanie"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Jourdain"
+"preferred_label": "rendre témoignage"
 },
 {
 "id": "place:Jerusalem",
@@ -510,18 +510,18 @@
 "preferred_label": "Juifs"
 },
 {
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jourdain"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Éternel"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "rendre témoignage"
 },
 {
 "id": "person:Isaiah",
@@ -656,11 +656,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "baptême"
+"preferred_label": "rendre témoignage"
 },
 {
 "id": "deity:HolySpirit",
@@ -670,46 +670,11 @@
 "preferred_label": "Saint-Esprit"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jean"
+"preferred_label": "baptême"
 },
 {
 "id": "person:Israel",
@@ -719,11 +684,46 @@
 "preferred_label": "Israël"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "ciel"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jean"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "fauna:Lamb",
@@ -851,18 +851,18 @@
 "preferred_label": "Jean"
 },
 {
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "André"
-},
-{
 "id": "person:John.4",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "Jean"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "André"
 },
 {
 "id": "person:GenericDisciple",
@@ -1016,20 +1016,6 @@
 "preferred_label": "Bethsaïda"
 },
 {
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Israélites"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.2,
@@ -1037,60 +1023,11 @@
 "preferred_label": "loi"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Joseph"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Moïse"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Galilée"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Un ange"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "ciel"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "André"
 },
 {
 "id": "deity:Lord",
@@ -1107,11 +1044,74 @@
 "preferred_label": "bon"
 },
 {
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "André"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Israélites"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Un ange"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Moïse"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Galilée"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Pierre"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "vrai"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "certainement !"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Joseph"
 }
 ]
 }
@@ -1288,18 +1288,18 @@
 "preferred_label": "purifier"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Juifs"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "gloire"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "croire"
 },
 {
 "id": "place:Capernaum",
@@ -1309,11 +1309,11 @@
 "preferred_label": "Capernaüm"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Juifs"
+"preferred_label": "croire"
 },
 {
 "id": "realia:Measure",
@@ -1405,18 +1405,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
-"id": "keyterm:Passover",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "sacrifice de la Pâque"
+"preferred_label": "symbole"
 },
 {
 "id": "keyterm:Disciple",
@@ -1426,18 +1419,25 @@
 "preferred_label": "être un disciple"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "symbole"
+"preferred_label": "sacrifice de la Pâque"
 },
 {
-"id": "fauna:Lamb",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
+},
+{
+"id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "colombe"
 },
 {
 "id": "realia:House",
@@ -1454,11 +1454,11 @@
 "preferred_label": "gros bétail"
 },
 {
-"id": "fauna:Dove",
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "colombe"
+"preferred_label": "agneau"
 },
 {
 "id": "keyterm:Extremely",
@@ -1475,6 +1475,27 @@
 "preferred_label": "rendre témoignage"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "résurrection"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -1487,27 +1508,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Écritures"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "corps"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "résurrection"
 },
 {
 "id": "realia:Whip",
@@ -1598,18 +1598,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4187,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.4187,
 "match_method": "canonical",
 "preferred_label": "Saint-Esprit"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4187,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Surely",
@@ -1626,13 +1626,6 @@
 "preferred_label": "Nicodème"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "royaume"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3125,
@@ -1640,18 +1633,18 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "royaume"
+},
+{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "esprit"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "nom"
 },
 {
 "id": "group:Pharisee",
@@ -1668,6 +1661,13 @@
 "preferred_label": "symbole"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -1675,11 +1675,11 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "nom"
 }
 ]
 }
@@ -1793,18 +1793,18 @@
 "preferred_label": "amour"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "vie"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "décider"
 },
 {
 "id": "keyterm:Heaven",
@@ -1821,11 +1821,11 @@
 "preferred_label": "céleste"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "vérité"
+"preferred_label": "jugement"
 },
 {
 "id": "keyterm:BearWitness",
@@ -1840,34 +1840,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "procès"
-},
-{
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Nicodème"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Moïse"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "certainement !"
 },
 {
 "id": "person:Jesus.2",
@@ -1891,11 +1863,39 @@
 "preferred_label": "Israël"
 },
 {
-"id": "keyterm:Judgment",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Moïse"
+},
+{
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "vérité"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Nicodème"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "certainement !"
 },
 {
 "id": "fauna:Snake",
@@ -2086,25 +2086,11 @@
 "preferred_label": "baptême"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Juifs"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "ciel"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
 },
 {
 "id": "person:Jesus.2",
@@ -2114,11 +2100,18 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "place:Salim",
-"type": "place",
-"confidence": 0.1933,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "Salim"
+"preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "place:Aenon",
@@ -2135,39 +2128,11 @@
 "preferred_label": "Judéens"
 },
 {
-"id": "place:Jordan",
+"id": "place:Salim",
 "type": "place",
-"confidence": 0.18,
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Jourdain"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Judée"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "sujet de joie"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
+"preferred_label": "Salim"
 },
 {
 "id": "keyterm:Always",
@@ -2177,11 +2142,18 @@
 "preferred_label": "toujours"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Judée"
+},
+{
+"id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "croire"
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Love",
@@ -2191,11 +2163,11 @@
 "preferred_label": "amour"
 },
 {
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "purifier"
+"preferred_label": "Jourdain"
 },
 {
 "id": "keyterm:Life",
@@ -2205,11 +2177,39 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "purifier"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "sujet de joie"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "vrai"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
 },
 {
 "id": "realia:Prison",
@@ -2379,6 +2379,13 @@
 "preferred_label": "Samarie"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Israël"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.34,
@@ -2391,13 +2398,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "vie"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Israël"
 },
 {
 "id": "keyterm:Baptism",
@@ -2414,13 +2414,6 @@
 "preferred_label": "Une femme"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Samaritains"
-},
-{
 "id": "place:Sychar",
 "type": "place",
 "confidence": 0.1933,
@@ -2428,18 +2421,18 @@
 "preferred_label": "Sychar"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.18,
+"id": "group:Samaritan",
+"type": "group",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Joseph"
+"preferred_label": "Samaritains"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Judée"
+"preferred_label": "toujours"
 },
 {
 "id": "group:Pharisee",
@@ -2449,11 +2442,18 @@
 "preferred_label": "Pharisiens"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Juifs"
+"preferred_label": "Judée"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Joseph"
 },
 {
 "id": "place:Galilee",
@@ -2463,11 +2463,11 @@
 "preferred_label": "Galilée"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Éternel"
+"preferred_label": "Juifs"
 },
 {
 "id": "person:John",
@@ -2477,11 +2477,11 @@
 "preferred_label": "Jean"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:Container",
@@ -2658,13 +2658,6 @@
 "preferred_label": "Jérusalem"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "vérité"
-},
-{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -2679,18 +2672,18 @@
 "preferred_label": "esprit"
 },
 {
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "vérité"
+},
+{
 "id": "person:GenericFemale",
 "type": "person",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "Une femme"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "croire"
 },
 {
 "id": "keyterm:Worshiper",
@@ -2712,6 +2705,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "croire"
 }
 ]
 }
@@ -2837,18 +2837,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "Samaritains"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Samarie"
+"preferred_label": "demander"
 },
 {
 "id": "keyterm:True",
@@ -2865,39 +2858,18 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "Samarie"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Une personne"
-},
-{
-"id": "group:GenericDisciples",
+"id": "group:Samaritan",
 "type": "group",
-"confidence": 0.1781,
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
-"id": "keyterm:Savior",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Sauveur"
+"preferred_label": "Samaritains"
 },
 {
 "id": "keyterm:Always",
@@ -2907,6 +2879,13 @@
 "preferred_label": "toujours"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
+},
+{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -2914,11 +2893,32 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Savior",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
+"preferred_label": "Sauveur"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "groupe de disciples"
+},
+{
+"id": "person:GenericPerson",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Une personne"
 },
 {
 "id": "realia:StoneJar",
@@ -3053,18 +3053,11 @@
 "preferred_label": "Galiléens"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Capernaüm"
+"preferred_label": "rendre témoignage"
 },
 {
 "id": "keyterm:Portent",
@@ -3074,6 +3067,20 @@
 "preferred_label": "prodige"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "demander"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
+},
+{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.1875,
@@ -3081,18 +3088,11 @@
 "preferred_label": "Officiel"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
+"id": "place:Capernaum",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "Capernaüm"
 },
 {
 "id": "realia:Wine",
@@ -3239,20 +3239,6 @@
 "preferred_label": "Béthesda"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "servir"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.18,
@@ -3260,11 +3246,25 @@
 "preferred_label": "demander"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "être permis"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "realia:Temple",
@@ -3371,13 +3371,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -3385,11 +3378,25 @@
 "preferred_label": "sabbat"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "jugement"
 },
 {
 "id": "keyterm:Alive",
@@ -3406,11 +3413,18 @@
 "preferred_label": "procès"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2313,
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "résurrection"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "amitié"
 },
 {
 "id": "keyterm:Surely",
@@ -3420,25 +3434,11 @@
 "preferred_label": "certainement !"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
 "id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "décider"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "amitié"
 }
 ]
 }
@@ -3510,18 +3510,18 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.4429,
-"match_method": "canonical",
-"preferred_label": "procès"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.4429,
 "match_method": "canonical",
 "preferred_label": "jugement"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.4429,
+"match_method": "canonical",
+"preferred_label": "procès"
 },
 {
 "id": "keyterm:Surely",
@@ -3538,6 +3538,20 @@
 "preferred_label": "être juste"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -3545,18 +3559,11 @@
 "preferred_label": "résurrection"
 },
 {
-"id": "keyterm:Good",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "bon"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "décider"
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Believe",
@@ -3573,25 +3580,18 @@
 "preferred_label": "autorité"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Ability",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "décider"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "bon"
 },
 {
 "id": "realia:Grave",
@@ -3733,20 +3733,6 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2529,
@@ -3761,11 +3747,25 @@
 "preferred_label": "vrai"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "Jean"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "vie"
 },
 {
 "id": "keyterm:Letter",
@@ -3782,11 +3782,25 @@
 "preferred_label": "Écritures"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "parole"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "espérance"
 },
 {
 "id": "keyterm:Love",
@@ -3803,11 +3817,11 @@
 "preferred_label": "vérité"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "nom"
 },
 {
 "id": "keyterm:Salvation",
@@ -3815,20 +3829,6 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "salut"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "espérance"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "parole"
 }
 ]
 }
@@ -4026,18 +4026,18 @@
 "preferred_label": "mer de Galilée"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
+"preferred_label": "sacrifice de la Pâque"
 },
 {
-"id": "person:Andrew",
-"type": "person",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "André"
+"preferred_label": "capacité"
 },
 {
 "id": "person:Peter",
@@ -4054,18 +4054,11 @@
 "preferred_label": "vrai"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "person:Andrew",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "sacrifice de la Pâque"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "André"
 },
 {
 "id": "group:Jews",
@@ -4073,6 +4066,20 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "panier"
 },
 {
 "id": "flora:Grass",
@@ -4087,13 +4094,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "denier"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "panier"
 }
 ]
 }
@@ -4214,18 +4214,18 @@
 "preferred_label": "navire"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.35,
 "match_method": "canonical",
 "preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.35,
+"match_method": "canonical",
+"preferred_label": "crainte"
 },
 {
 "id": "place:Capernaum",
@@ -4423,25 +4423,11 @@
 "preferred_label": "Tibériade"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Capernaüm"
+"preferred_label": "toujours"
 },
 {
 "id": "keyterm:Example",
@@ -4451,18 +4437,32 @@
 "preferred_label": "symbole"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "certainement !"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Capernaüm"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "toujours"
 }
 ]
 }
@@ -4604,13 +4604,6 @@
 "preferred_label": "ciel"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3538,
@@ -4618,11 +4611,25 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "certainement !"
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "capacité"
 },
 {
 "id": "person:Moses",
@@ -4646,18 +4653,11 @@
 "preferred_label": "vrai"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "certainement !"
 }
 ]
 }
@@ -4799,13 +4799,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -4813,18 +4806,11 @@
 "preferred_label": "toujours"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
 "match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "croire"
+"preferred_label": "Jésus"
 },
 {
 "id": "keyterm:Ability",
@@ -4834,11 +4820,25 @@
 "preferred_label": "capacité"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "certainement !"
 },
 {
 "id": "person:Joseph.4",
@@ -4848,11 +4848,11 @@
 "preferred_label": "Joseph"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "croire"
 }
 ]
 }
@@ -4966,18 +4966,18 @@
 "preferred_label": "corps"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.525,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.525,
 "match_method": "canonical",
 "preferred_label": "sang"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.525,
+"match_method": "canonical",
+"preferred_label": "vie"
 },
 {
 "id": "keyterm:Always",
@@ -4994,11 +4994,11 @@
 "preferred_label": "Capernaüm"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "certainement !"
+"preferred_label": "ciel"
 },
 {
 "id": "person:Jesus.2",
@@ -5008,13 +5008,6 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -5022,11 +5015,18 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "ciel"
+"preferred_label": "certainement !"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:Synagogue",
@@ -5154,6 +5154,13 @@
 "preferred_label": "être un disciple"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "parole"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.275,
@@ -5175,67 +5182,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "parole"
-},
-{
 "id": "person:Simon.7",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "Simon"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "saint"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "groupe de disciples"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "choisi"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Pierre"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
 },
 {
 "id": "keyterm:Always",
@@ -5245,11 +5196,60 @@
 "preferred_label": "toujours"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Pierre"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "corps"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "groupe de disciples"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "saint"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "esprit"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Judas"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "choisi"
 }
 ]
 }
@@ -5391,18 +5391,18 @@
 "preferred_label": "Galilée"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "capacité"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Jésus"
 },
 {
 "id": "group:Jews",
@@ -5419,18 +5419,18 @@
 "preferred_label": "parents"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
 },
 {
 "id": "keyterm:Believe",
@@ -5440,11 +5440,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
+"preferred_label": "faire arriver"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -5593,11 +5593,11 @@
 ],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "Moïse"
+"preferred_label": "Jésus"
 },
 {
 "id": "group:Jews",
@@ -5607,18 +5607,11 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
+"preferred_label": "Moïse"
 },
 {
 "id": "keyterm:Law",
@@ -5633,6 +5626,13 @@
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "circoncision"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
 },
 {
 "id": "keyterm:Sabbath",
@@ -5656,18 +5656,11 @@
 "preferred_label": "être juste"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "vrai"
+"preferred_label": "jugement"
 },
 {
 "id": "keyterm:CourtCase",
@@ -5677,25 +5670,11 @@
 "preferred_label": "procès"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Éternel"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Démons"
 },
 {
 "id": "keyterm:Good",
@@ -5705,6 +5684,13 @@
 "preferred_label": "bon"
 },
 {
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "décider"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -5712,11 +5698,25 @@
 "preferred_label": "gloire"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "crainte"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Démons"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vrai"
 },
 {
 "id": "realia:Temple",
@@ -5893,18 +5893,11 @@
 "preferred_label": "Javan"
 },
 {
-"id": "group:GenericGroup",
+"id": "group:Pharisee",
 "type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
-},
-{
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Grecs"
+"preferred_label": "Pharisiens"
 },
 {
 "id": "place:Jerusalem",
@@ -5912,20 +5905,6 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Jérusalem"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
 },
 {
 "id": "keyterm:Example",
@@ -5940,6 +5919,27 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Grecs"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "croire"
 },
 {
 "id": "realia:Temple",
@@ -6081,6 +6081,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Écritures"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.3125,
@@ -6095,39 +6102,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Écritures"
-},
-{
 "id": "place:Bethlehem",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "Bethléhem"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
-"id": "keyterm:Affection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "affection"
 },
 {
 "id": "person:David",
@@ -6144,11 +6123,11 @@
 "preferred_label": "vrai"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Affection",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Saint-Esprit"
+"preferred_label": "affection"
 },
 {
 "id": "place:Galilee",
@@ -6156,6 +6135,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Galilée"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "vie"
 },
 {
 "id": "keyterm:Belly",
@@ -6283,18 +6283,18 @@
 "preferred_label": "Nicodème"
 },
 {
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Galilée"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "responsables religieux"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "décider"
 },
 {
 "id": "keyterm:Believe",
@@ -6304,11 +6304,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "place:Galilee",
-"type": "place",
+"id": "keyterm:Decided",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Galilée"
+"preferred_label": "décider"
 },
 {
 "id": "realia:Temple",
@@ -6457,46 +6457,11 @@
 "preferred_label": "fornication"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "ordonner"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "condamner"
-},
-{
-"id": "keyterm:WithoutSin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "sans péché"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Moïse"
+"preferred_label": "demander"
 },
 {
 "id": "keyterm:Law",
@@ -6506,11 +6471,46 @@
 "preferred_label": "loi"
 },
 {
-"id": "keyterm:AskFor",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Moïse"
+},
+{
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "pécher"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "condamner"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "ordonner"
+},
+{
+"id": "keyterm:WithoutSin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "sans péché"
 },
 {
 "id": "realia:Temple",
@@ -6610,18 +6610,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "rendre témoignage"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "vrai"
 },
 {
 "id": "person:Jesus.2",
@@ -6645,6 +6645,55 @@
 "preferred_label": "décider"
 },
 {
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "jugement"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "parole"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "loi"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "procès"
+},
+{
 "id": "keyterm:Live.3",
 "type": "keyterm",
 "confidence": 0.2,
@@ -6657,55 +6706,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "vie"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "procès"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "jugement"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "parole"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "corps"
 },
 {
 "id": "realia:Treasury",
@@ -6789,18 +6789,18 @@
 ],
 "acai": [
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "pécher"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "croire"
 },
 {
 "id": "person:Jesus.2",
@@ -6810,25 +6810,18 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "décider"
 },
 {
 "id": "keyterm:True",
@@ -6843,6 +6836,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "décider"
 }
 ]
 }
@@ -7026,6 +7026,27 @@
 "preferred_label": "être asservi"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "fornication"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "parole"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1765,
@@ -7040,32 +7061,11 @@
 "preferred_label": "certainement !"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "fornication"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Juifs"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "toujours"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "parole"
 }
 ]
 }
@@ -7193,6 +7193,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.3625,
+"match_method": "canonical",
+"preferred_label": "Démons"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3625,
@@ -7200,11 +7207,11 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.3625,
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Démons"
+"preferred_label": "toujours"
 },
 {
 "id": "keyterm:Surely",
@@ -7228,18 +7235,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "toujours"
-},
-{
-"id": "group:Samaritan",
-"type": "group",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Samaritains"
+"preferred_label": "Samarie"
 },
 {
 "id": "keyterm:Decided",
@@ -7249,11 +7249,11 @@
 "preferred_label": "décider"
 },
 {
-"id": "place:Samaria",
-"type": "place",
+"id": "group:Samaritan",
+"type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Samarie"
+"preferred_label": "Samaritains"
 },
 {
 "id": "realia:Temple",
@@ -7374,25 +7374,11 @@
 "preferred_label": "Siloé"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "pécher"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "oint"
 },
 {
 "id": "person:Jesus.2",
@@ -7402,25 +7388,25 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "oint"
+},
+{
 "id": "person:BlindMan",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "Un aveugle"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Ability",
@@ -7430,11 +7416,25 @@
 "preferred_label": "capacité"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "demander"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:Pool",
@@ -7555,13 +7555,6 @@
 ],
 "acai": [
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.3727,
@@ -7569,11 +7562,11 @@
 "preferred_label": "demander"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "Jésus"
+"preferred_label": "Pharisiens"
 },
 {
 "id": "keyterm:Sabbath",
@@ -7581,6 +7574,13 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "sabbat"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Jésus"
 },
 {
 "id": "group:Jews",
@@ -7604,25 +7604,18 @@
 "preferred_label": "Un aveugle"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "symbole"
+},
+{
+"id": "person:GenericFather",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Un père"
 },
 {
 "id": "deity:Lord",
@@ -7632,11 +7625,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:GenericFather",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Un père"
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "crainte"
 },
 {
 "id": "realia:Synagogue",
@@ -7778,20 +7778,6 @@
 "preferred_label": "Moïse"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
 "id": "keyterm:GodFearing",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -7804,6 +7790,20 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "toujours"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "gloire"
 }
 ]
 }
@@ -7938,18 +7938,11 @@
 "preferred_label": "Un aveugle"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
+"preferred_label": "jugement"
 },
 {
 "id": "keyterm:Ability",
@@ -7959,6 +7952,13 @@
 "preferred_label": "capacité"
 },
 {
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
+},
+{
 "id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -7966,11 +7966,11 @@
 "preferred_label": "se prosterner"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "pécher"
 }
 ]
 }
@@ -8056,13 +8056,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.29,
@@ -8070,11 +8063,11 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Surely",
 "type": "keyterm",
-"confidence": 0.195,
+"confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "certainement !"
 },
 {
 "id": "keyterm:Life",
@@ -8082,6 +8075,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "vie"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "nom"
 },
 {
 "id": "keyterm:Salvation",
@@ -8098,18 +8098,18 @@
 "preferred_label": "bergerie"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.135,
-"match_method": "canonical",
-"preferred_label": "troupeau"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.135,
 "match_method": "canonical",
 "preferred_label": "chèvre"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.135,
+"match_method": "canonical",
+"preferred_label": "troupeau"
 }
 ]
 }
@@ -8230,18 +8230,18 @@
 "preferred_label": "agneau"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.4036,
-"match_method": "canonical",
-"preferred_label": "troupeau"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.4036,
 "match_method": "canonical",
 "preferred_label": "chèvre"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.4036,
+"match_method": "canonical",
+"preferred_label": "troupeau"
 },
 {
 "id": "keyterm:Life",
@@ -8272,20 +8272,6 @@
 "preferred_label": "Démons"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "autorité"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -8300,11 +8286,11 @@
 "preferred_label": "commandement"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Word",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Juifs"
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:DemonPossessed",
@@ -8314,18 +8300,25 @@
 "preferred_label": "être possédé par un démon"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "amour"
 },
 {
-"id": "fauna:Wolf",
-"type": "fauna",
-"confidence": 0.1309,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "loup"
+"preferred_label": "Juifs"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "autorité"
 },
 {
 "id": "realia:Sheepfold",
@@ -8333,6 +8326,13 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "bergerie"
+},
+{
+"id": "fauna:Wolf",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "loup"
 }
 ]
 }
@@ -8530,18 +8530,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.4571,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.4571,
 "match_method": "canonical",
 "preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.4571,
+"match_method": "canonical",
+"preferred_label": "croire"
 },
 {
 "id": "group:Jews",
@@ -8572,13 +8572,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.181,
-"match_method": "canonical",
-"preferred_label": "Jourdain"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.181,
@@ -8586,25 +8579,11 @@
 "preferred_label": "toujours"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.1714,
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.181,
 "match_method": "canonical",
-"preferred_label": "Salomon"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "loi"
+"preferred_label": "Jourdain"
 },
 {
 "id": "keyterm:BearWitness",
@@ -8614,32 +8593,11 @@
 "preferred_label": "rendre témoignage"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Écritures"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "consécration"
+"preferred_label": "loi"
 },
 {
 "id": "keyterm:Example",
@@ -8656,6 +8614,20 @@
 "preferred_label": "baptême"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Salomon"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.1714,
@@ -8663,11 +8635,39 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Ability",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
+},
+{
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "consécration"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "vrai"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Écritures"
 },
 {
 "id": "realia:Porch",
@@ -8816,6 +8816,13 @@
 "preferred_label": "être un disciple"
 },
 {
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2688,
+"match_method": "canonical",
+"preferred_label": "Marthe"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.2688,
@@ -8830,25 +8837,11 @@
 "preferred_label": "trébucher"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2688,
-"match_method": "canonical",
-"preferred_label": "Marthe"
-},
-{
 "id": "group:GenericDisciples",
 "type": "group",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "groupe de disciples"
-},
-{
-"id": "place:Bethany",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Béthanie"
 },
 {
 "id": "person:Thomas",
@@ -8858,18 +8851,18 @@
 "preferred_label": "Thomas"
 },
 {
+"id": "place:Bethany",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Béthanie"
+},
+{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Judée"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "amitié"
 },
 {
 "id": "group:Jews",
@@ -8879,18 +8872,18 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:Love",
@@ -8900,20 +8893,6 @@
 "preferred_label": "amour"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "oint"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -8921,11 +8900,32 @@
 "preferred_label": "salut"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "amitié"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "oint"
 },
 {
 "id": "flora:Myrrh",
@@ -9095,18 +9095,18 @@
 "preferred_label": "résurrection"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Marie"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "vie"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Marie"
 },
 {
 "id": "place:Bethany",
@@ -9116,18 +9116,11 @@
 "preferred_label": "Béthanie"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Éternel"
+"preferred_label": "toujours"
 },
 {
 "id": "keyterm:Ability",
@@ -9137,6 +9130,13 @@
 "preferred_label": "capacité"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
@@ -9144,11 +9144,11 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:Temple",
@@ -9304,6 +9304,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.3294,
+"match_method": "canonical",
+"preferred_label": "Juifs"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.3294,
@@ -9311,11 +9318,11 @@
 "preferred_label": "Marie"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.3294,
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "Juifs"
+"preferred_label": "Marthe"
 },
 {
 "id": "keyterm:Believe",
@@ -9332,13 +9339,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Marthe"
-},
-{
 "id": "realia:Grave",
 "type": "realia",
 "confidence": 0.1929,
@@ -9353,18 +9353,18 @@
 "preferred_label": "Lazare"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "amitié"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -9569,13 +9569,6 @@
 "preferred_label": "croire"
 },
 {
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Caïphe"
-},
-{
 "id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2,
@@ -9583,60 +9576,11 @@
 "preferred_label": "sacrifice de la Pâque"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
-"id": "place:Ephraim",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Éphraïm"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
-"id": "person:Mary.3",
+"id": "person:Caiaphas",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Marie"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Rome"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "parler en prophète"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "symbole"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "commandement"
+"preferred_label": "Caïphe"
 },
 {
 "id": "keyterm:Pure",
@@ -9646,11 +9590,67 @@
 "preferred_label": "pur"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "commandement"
+},
+{
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "symbole"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Rome"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Speak",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "parler en prophète"
+},
+{
+"id": "place:Ephraim",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Éphraïm"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Marie"
 },
 {
 "id": "realia:Temple",
@@ -9813,13 +9813,6 @@
 "preferred_label": "myrrhe"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Marie"
-},
-{
 "id": "person:Martha",
 "type": "person",
 "confidence": 0.2091,
@@ -9827,18 +9820,11 @@
 "preferred_label": "Marthe"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "servir"
-},
-{
-"id": "keyterm:Passover",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "sacrifice de la Pâque"
+"preferred_label": "Marie"
 },
 {
 "id": "keyterm:Pure",
@@ -9862,11 +9848,25 @@
 "preferred_label": "Béthanie"
 },
 {
+"id": "keyterm:Passover",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "sacrifice de la Pâque"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "croire"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "person:Judas.2",
@@ -9883,6 +9883,13 @@
 "preferred_label": "oint"
 },
 {
+"id": "realia:MoneyBox",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "boîte à argent"
+},
+{
 "id": "flora:Nard",
 "type": "flora",
 "confidence": 0.1491,
@@ -9897,13 +9904,6 @@
 "preferred_label": "huile de nard"
 },
 {
-"id": "realia:MoneyBox",
-"type": "realia",
-"confidence": 0.1491,
-"match_method": "canonical",
-"preferred_label": "boîte à argent"
-},
-{
 "id": "realia:Pound",
 "type": "realia",
 "confidence": 0.1491,
@@ -9911,18 +9911,18 @@
 "preferred_label": "livre"
 },
 {
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "denier"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "maison"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "denier"
 }
 ]
 }
@@ -10106,32 +10106,11 @@
 "preferred_label": "hosanna"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "rendre témoignage"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
 },
 {
 "id": "keyterm:Example",
@@ -10148,11 +10127,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "bénir"
+"preferred_label": "capacité"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "keyterm:Resurrection",
@@ -10162,25 +10148,18 @@
 "preferred_label": "résurrection"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "bénir"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "responsables religieux"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
 },
 {
 "id": "person:Lazarus.2",
@@ -10190,18 +10169,39 @@
 "preferred_label": "Lazare"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Israël"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "crainte"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "flora:DatePalm",
@@ -10371,25 +10371,11 @@
 "preferred_label": "Philippe"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "toujours"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Ability",
@@ -10399,25 +10385,32 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1765,
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "servir"
+"preferred_label": "Un groupe de personnes"
 },
 {
-"id": "keyterm:Law",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1765,
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "loi"
+"preferred_label": "gloire"
 },
 {
-"id": "keyterm:CourtCase",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "procès"
+"preferred_label": "jugement"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Bethsaïda"
 },
 {
 "id": "person:Javan",
@@ -10427,39 +10420,11 @@
 "preferred_label": "Javan"
 },
 {
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Grecs"
-},
-{
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "amitié"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Galilée"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "se prosterner"
+"preferred_label": "loi"
 },
 {
 "id": "keyterm:Heaven",
@@ -10469,25 +10434,11 @@
 "preferred_label": "ciel"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Un ange"
-},
-{
-"id": "keyterm:Surely",
+"id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "croire"
+"preferred_label": "procès"
 },
 {
 "id": "person:Andrew",
@@ -10497,11 +10448,11 @@
 "preferred_label": "André"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "Un ange"
 },
 {
 "id": "keyterm:Live.3",
@@ -10509,6 +10460,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "marcher"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Grecs"
 },
 {
 "id": "keyterm:Life",
@@ -10525,18 +10483,60 @@
 "preferred_label": "salut"
 },
 {
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Bethsaïda"
-},
-{
-"id": "keyterm:Judgment",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "demander"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Galilée"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "se prosterner"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "amitié"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "certainement !"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "flora:Grain",
@@ -10648,20 +10648,6 @@
 "preferred_label": "Ésaïe"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2643,
@@ -10683,25 +10669,25 @@
 "preferred_label": "parole"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "amour"
+"preferred_label": "gloire"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Decided",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "faire arriver"
+"preferred_label": "décider"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "toujours"
 },
 {
 "id": "group:Pharisee",
@@ -10711,25 +10697,11 @@
 "preferred_label": "Pharisiens"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "cœur"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "symbole"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "salut"
 },
 {
 "id": "person:Jesus.2",
@@ -10739,11 +10711,39 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "cœur"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "salut"
 },
 {
 "id": "realia:Synagogue",
@@ -10764,7 +10764,7 @@
 "index_reference": "43013001-43013011",
 "language": "fra",
 "review_level": "None",
-"content": "<h2>1 Écouter et Cœur</h2><p>Dans cette étape, vous aller écoutez un enregistrement de Jean 13.1–11. Laissez entrer la parole de Dieu dans vos cœurs.</p><p>Écoutez l&#x27;enregistrement de Jean 13.1–11 trois fois. Si c&#x27;est possible, écoutez-le dans trois traductions différentes. Ensuite, parlez des questions suivantes en groupe :</p><ul><li>Qu&#x27;est-ce qui vous plaît dans ce passage ?</li><li>Qu&#x27;est-ce qui ne vous plaît pas ou qu&#x27;est-ce que vous ne comprenez pas dans ce passage ?</li><li>Qu&#x27;est-ce que ce passage nous dit à propos de Dieu ou de Jésus ?</li><li>Qu&#x27;est-ce que ce passage nous dit à propos des gens ?</li><li>Comment pouvez-vous mettre ce passage en pratique dans votre vie quotidienne ?</li><li>Est-ce que vous connaissez quelqu&#x27;un que cela aiderait d&#x27;écouter ce passage ?</li></ul>\n<h2>2 Planter le Décor</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans le passage précédent, Jean discute du manque de croyance en Jésus de la part de beaucoup de Juifs qui ont entendu Jésus et vu ses miracles. Beaucoup d&#x27;entre eux l&#x27;ont rejeté, comme l&#x27;avaient prophétisé les Écritures juives. D&#x27;autres ont cru, mais sont restés silencieux, ayant peur d&#x27;être eux-mêmes rejetés. Jésus enseigne ensuite aux gens à son propre propos : qui il était et pourquoi il était venu dans le monde. Il encourage les gens à croire en lui et à recevoir sa parole. Il souligne le fait qu&#x27;il est venu de Dieu et était obéissant à Dieu dans tout ce qu&#x27;il a dit.</p><p>Ce passage est un récit qui décrit les événements qui ont suivi. Il était presque temps pour la fête de la Pâque juive. La Pâque était une fête que le peuple juif célébrait chaque année. Ils se souvenaient comment Dieu avait sauvé leurs ancêtres de l&#x27;esclavage en Égypte. Avant que la Pâque ne commence, Jésus savait que c&#x27;était maintenant l&#x27;heure, c&#x27;est-à-dire le moment pour lui de quitter ce monde et d&#x27;aller vers le Père. C&#x27;était le moment pour lui de mourir pour les gens, comme il était venu dans le monde. Jésus avait déjà senti que son heure était venue : il ne l&#x27;a pas seulement réalisé à ce moment-là. Le mot « heure » ne signifiait pas que Jésus mourrait dans les soixante minutes suivantes. Ici le mot « heure » fait référence au moment où Jésus quitterait le monde quand les gens le tueraient le jour suivant. Jésus comprenait qu&#x27;il était temps pour lui de quitter ce monde et de retourner vers son Père. Jésus ne vivrait plus sur la terre avec ses disciples, mais retournerait pour être avec Dieu. Jean l&#x27;auteur dit qu&#x27;« ayant aimé les siens qui étaient dans le monde, Jésus les a aimés jusqu&#x27;à la fin ». Jésus avait aimé ses disciples pendant son ministère et il les aimait encore. Il avait toujours eu une affection forte et avait montré de l&#x27;amour dans ses actions pour ceux qui le suivaient sur la terre. Il se souciait profondément d&#x27;eux et a continué d&#x27;agir pour leur bien-être et leur bénédiction. Les disciples appartenaient à Jésus dans le sens que Dieu les lui avait donné, et ils l&#x27;aimaient, lui obéissaient et le suivaient. Jésus comprenait qu&#x27;il avait atteint la fin de sa vie sur terre. Sachant cela, il a continué d&#x27;aimer et de montrer de l&#x27;amour à ses disciples. Sa mort pour eux l&#x27;a démontré et était l&#x27;acte ultime de l&#x27;amour de Jésus.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. Le diable l&#x27;a persuadé de livrer Jésus entre les mains de ses ennemis. Le diable est le chef des esprits mauvais, nommé Satan. Son nom signifie l&#x27;adversaire, l&#x27;ennemi ou l&#x27;accusateur. Dieu a créé Satan à l&#x27;origine encomme l&#x27;un des anges, mais il a décidé de se rebeller contre Dieu.</p><p>Jésus et ses disciples mangeaient le souper ensemble le soir. Le souper était le dernier repas de la journée. C&#x27;était généralement un grand repas qui avait lieu le soir. Jean ne dit pas où cela s&#x27;est déroulé, mais nous savons d&#x27;après d&#x27;autres Évangiles que Jésus et les douze disciples étaient dans une chambre haute quelque part à Jérusalem.</p><p>Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Ce n&#x27;était pas quelque chose qu&#x27;il avait réalisé à ce moment-là. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève et met de côté ses vêtements extérieurs. Les vêtements extérieurs étaient un drap avec des franges, qu&#x27;il utilisait comme manteau. Il avait encore ses vêtements intérieurs, qui étaient une tunique. Il était maintenant habillé comme un esclave prêt à servir.</p><p>Arrêtez-vous ici et en groupe, regardez une <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">image de vêtements d&#x27;hommes de l&#x27;époque de Jésus</data>. Mettez cet enregistrement en pause ici.</p><p>Jésus enveloppe ensuite une serviette autour de sa taille pour libérer ses mains pour qu&#x27;il s&#x27;en serve pour laver. Une serviette était un long morceau de tissu en lin. Il était suffisamment long pour que Jésus puisse l&#x27;envelopper autour de sa taille et utiliser l&#x27;extrémité desserrée pour sécher les pieds de ses disciples.</p><p>Il verse ensuite de l&#x27;eau dans un bassin. Un bassin était un contenant pour porter de l&#x27;eau et verser de l&#x27;eau. C&#x27;était comme un pot d&#x27;argile. Il commence à laver les pieds des disciples et à les essuyer avec la serviette qu&#x27;il portait pour les sécher. Les disciples étaient des suiveurs de Jésus. Ici Jean fait référence à ses disciples les plus proches, les douze disciples que Jésus avait choisis. À cette époque, les gens portaient des sandales et marchaient sur des routes poussiéreuses. C&#x27;était une pratique courante selon laquelle un esclave, des enfants ou la femme de l&#x27;hôte laveraient les pieds des invités en tant qu&#x27;acte d&#x27;hospitalité quand ils entraient dans la maison. C&#x27;était un travail humble et désagréable. En lavant les pieds des disciples, Jésus a pris la position la plus basse d&#x27;un serviteur.</p><p>Arrêtez-vous ici et en groupe, regardez une image du <b>lavage des pieds</b>. Mettez cet enregistrement en pause ici.</p><p>Quand Jésus atteint Simon Pierre, Simon Pierre lui pose une question : « Seigneur, vas-tu me laver les pieds ? » La question de Pierre montre sa surprise et exprime une réprimande polie. Pierre ne pensait pas que Jésus devrait laver ses pieds. Pierre ne voulait pas que Jésus lave ses pieds. Il ne voulait pas que Jésus agisse comme un esclave et fasse cette tâche humble.</p><p>Jésus répond : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». Jésus enseignait aux disciples à être humbles et à se servir les uns les autres. Mais à ce moment-là, les disciples ne comprenaient pas pourquoi Jésus leur lavait les pieds. Jésus promet qu&#x27;à un moment donné dans le futur Pierre comprendrait la signification du fait que Jésus se lave les pieds. Il faisait probablement référence à un avenir proche, après sa mort. C&#x27;est-à-dire que ce n&#x27;est qu&#x27;après la mort et la résurrection de Jésus que Pierre et les autres disciples réaliseraient la signification complète du fait que Jésus leur ait lavé les pieds.</p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Pierre rejette l&#x27;idée qu&#x27;il ne laisserait jamais Jésus laver ses pieds. Jésus répond en disant qu&#x27;à moins qu&#x27;il ne le lave, Pierre ne lui appartiendrait pas. Jésus disait à Pierre que refuser l&#x27;amour que Jésus était sur le point de montrer en lavant les pieds de Pierre prouverait simplement qu&#x27;il n&#x27;était pas l&#x27;un des « membres du propre groupe de Jésus qui étaient dans le monde », mais qu&#x27;il appartenait au « monde » lui-même. Jésus dit que le lavage était une condition nécessaire pour appartenir à Jésus ou être sauvé. Cela fait référence au lavage qui nettoie les gens de leurs péchés, et non au lavage de ses pieds.</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Mais Jésus répond à Pierre avec une illustration de la vie quotidienne. Il dit que la personne qui a littéralement baigné son corps tout entier n&#x27;a pas besoin de laver de nouveau une partie de son corps, sauf ses pieds, parce que leur corps tout entier est propre. Si quelqu&#x27;un se baignait et marchait ensuite vers une autre maison, ses pieds seraient sales, mais rien d&#x27;autre. La déclaration de Jésus fait aussi référence à l&#x27;état de bonne relation avec Dieu d&#x27;une personne. Une fois que Jésus a lavé ou pardonné à quelqu&#x27;un, Jésus a pardonné le péché de cette personne pour toujours. Quand la personne pèche après cela, elle n&#x27;a pas besoin de Jésus pour la sauver de nouveau. Il doit simplement venir à Jésus pour demander son pardon pour le péché qu&#x27;il a commis après que Jésus l&#x27;ait sauvé. Le lavage des pieds représente le pardon des péchés que font les gens après que Jésus les ait sauvés.</p><p>Arrêtez-vous ici et en groupe discutez de s&#x27;il y a des histoires dans votre culture, qui illustrent des vérités plus profondes au sujet de la vie ou des vérités spirituelles avec des exemples de la vie quotidienne. Partagez l&#x27;une de ces histoires ici. Mettez cet enregistrement en pause ici.</p><p>Jésus utilise ensuite cette comparaison avec le lavage à l&#x27;eau pour s&#x27;adresser non seulement à Simon, mais aussi aux autres disciples présents dans la pièce. Il dit : « Et vous êtes propres, mais pas tous ». Il disait qu&#x27;il leur pardonnait leurs péchés et qu&#x27;à cause de cela, ils étaient « propres ». Jésus a pardonné leur péché quand les disciples ont cru ses paroles et ont cru que Jésus était le Christ, le Sauveur promis. Cependant, ils ne faisaient pas tous confiance à Jésus et ils n&#x27;étaient donc pas tous propres.</p><p>Jean ajoute maintenant une explication. Jésus savait lequel de ses disciples le trahirait. Trahir quelqu&#x27;un signifie donner un ami entre les mains de ses ennemis. Il savait que c&#x27;était Judas. Judas n&#x27;a pas demandé à Jésus de le pardonner ni de le laver, mais il l&#x27;a trahi. La raison pour laquelle Jésus dit : « Vous n&#x27;êtes pas tous purs » est qu&#x27;il savait qui le trahirait.</p>\n<h2>3 Définir les Scènes</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans cette étape, le groupe définira les scènes, les personnages et le cadre de ce passage. Ensuite, le groupe visualisera le passage.</p><p>Ce passage comporte neuf parties.</p><p><b>Dans la première partie :</b> Jean introduit la scène en indiquant le moment où se déroule l&#x27;histoire et une compréhension des pensées de Jésus. C&#x27;était juste avant la fête de la Pâque et Jésus sait que le moment pour lui de quitter ce monde et de retourner vers son Père est venu. Jésus, qui a toujours aimé ceux qui ont cru en lui, les aimerait jusqu&#x27;à la fin.</p><p><b>Dans la deuxième partie :</b> le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus.</p><p><b>Dans la troisième partie :</b> Jésus et les douze disciples mangent le souper ensemble.</p><p><b>Dans la quatrième partie :</b> étant pleinement conscient de son statut comme celui que Dieu a envoyé, Jésus se lève de la table à manger, pose son vêtement extérieur et noue une serviette autour de sa taille.</p><p><b>Dans la cinquième partie :</b> Jésus verse de l&#x27;eau dans un bassin et commence à laver les pieds des disciples. Il les essuie avec la serviette attachée autour de sa taille.</p><p><b>Dans la sixième partie :</b> Jésus s&#x27;approche de Simon Pierre, qui proteste et dit à Jésus qu&#x27;il ne devrait pas laver ses pieds. Jésus répond à Simon Pierre en lui disant qu&#x27;il ne comprend pas les actions de Jésus maintenant, mais qu&#x27;il les comprendra après que certains événements auront eu lieu.</p><p><b>Dans la septième partie :</b> Pierre proteste fortement en disant à Jésus qu&#x27;il ne permettra jamais à Jésus de laver ses pieds. Jésus répond en disant qu&#x27;à moins qu&#x27;il ne lave les pieds de Pierre, Pierre ne lui appartiendra pas.</p><p><b>Dans la huitième partie :</b> Simon Pierre répond avec enthousiasme en disant que dans ce cas-là il veut aussi que Jésus lui lave les mains et la tête. Jésus répond en disant que celui qui a eu un bain n&#x27;a pas besoin de laver de nouveau son corps tout entier, sauf ses pieds, parce que son corps tout entier est propre. Il dit aux disciples qu&#x27;ils sont propres, mais pas tous.</p><p><b>Dans la neuvième partie :</b> Jean l&#x27;auteur explique que Jésus sait qui le trahirait et c&#x27;est pourquoi il a dit que tous les disciples n&#x27;étaient pas propres.</p><p>Les personnages dans ce passage sont :</p><ul><li>Jésus</li><li>Dieu le Père</li><li>Le diable</li><li>Judas, fils de Simon Iscariot</li><li>Les disciples de Jésus</li><li>Et Simon Pierre</li></ul><p>En groupe, prêtez attention à ces parties du cadre du passage :</p><p>L&#x27;histoire commence juste avant la fête de la Pâque juive. Un passage ultérieur dans Jean nous dit que les événements ont lieu jeudi soir. Jésus savait que le moment était venu pour lui de quitter ce monde et de retourner vers le Père. Jean l&#x27;auteur dit que Jésus avait toujours aimé ceux qui étaient les siens dans le monde, ceux que Dieu lui a donnés. Et Jésus les a aimés jusqu&#x27;à la fin.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. </p><p>Jésus et ses douze disciples mangeaient le souper ensemble le soir. Le souper était le dernier repas de la journée. C&#x27;était généralement un grand repas qui avait lieu le soir. Jean ne dit pas où cela s&#x27;est déroulé, mais nous savons d&#x27;après d&#x27;autres Évangiles que Jésus et les douze disciples étaient dans une chambre haute quelque part à Jérusalem.</p><p>Jean explique désormais que Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève et met de côté ses vêtements extérieurs. Les vêtements extérieurs étaient un drap avec des franges, que l&#x27;on utilisait comme manteau. Il avait encore ses vêtements intérieurs, qui étaient une tunique. Il enveloppe une serviette autour de sa taille. </p><p>Arrêtez-vous ici et en groupe, regardez une image de vêtements d&#x27;hommes de l&#x27;époque de Jésus. Mettez cet enregistrement en pause ici.</p><p>Les disciples étaient sur des couches, couchés sur leur côté gauche. Ils utilisaient leurs bras droits pour atteindre l&#x27;intérieur des plats qui étaient sur la table, ou les tables, qui se tenaient devant les couches. Jésus verse de l&#x27;eau dans un bassin qui était un récipient particulier pour le lavage des pieds. Il se rend ensuite derrière les canapés, là où les pieds des disciples ont été étirés derrière eux. Il y a versé de l&#x27;eau du bassin sur leurs pieds et les a séchés avec la serviette, qu&#x27;il avait nouée autour de sa taille.</p><p>Arrêtez-vous ici et en groupe, regardez une image du lavage des pieds. Mettez cet enregistrement en pause ici.</p><p>Quand Jésus s&#x27;approche de Simon Pierre pour laver ses pieds, Simon Pierre lui dit : « Seigneur, TU ne devrais pas laver MES pieds ». Simon souligne les mots « TU » et « MES » pour bien indiquer le fait qu&#x27;il n&#x27;était pas correct pour Jésus de lui laver les pieds. Jésus répond en disant : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». </p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Jésus répond à Pierre en disant : « Si je ne te lave pas les pieds, tu n&#x27;es pas l&#x27;un de mon peuple ».</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Mais Jésus répond à Pierre avec une illustration de la vie quotidienne. Il dit que la personne qui a baigné son corps tout entier n&#x27;a pas besoin de laver de nouveau une partie de son corps, sauf ses pieds, parce que son corps tout entier est propre. La déclaration de Jésus a aussi une signification spirituelle. Quand Jésus a pardonné son péché à quelqu&#x27;un, cette personne n&#x27;a pas besoin de recevoir de nouveau un pardon complet, mais simplement le pardon pour les péchés qu&#x27;elle a commis après cela. Jésus dit ensuite que les disciples étaient complètement propres, mais pas tous.</p><p>Jean ajoute maintenant une explication. Jésus savait lequel de ses disciples le trahirait. Il savait que c&#x27;était Judas. C&#x27;est pourquoi il dit : « Vous n&#x27;êtes pas tous propres ».</p><p>Maintenant, le groupe devrait créer un scénario, dessiner ou utiliser des objets pour visualiser le passage et l&#x27;action qu&#x27;il contient.</p><p><b>C&#x27;est la fin de l&#x27;enregistrement.</b></p>\n<h2>4 Intégration du Texte</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans cette étape, le groupe va représenter, c&#x27;est-à-dire jouer le passage.</p><p>Ce passage comporte neuf parties.</p><p>Les personnages dans ce passage sont :</p><ul><li>Jésus</li><li>Dieu le Père</li><li>Le diable</li><li>Judas, fils de Simon Iscariot</li><li>Les disciples de Jésus</li><li>Et Simon Pierre</li></ul><p>Vous allez travailler en groupe et représenter le passage deux fois. Vous allez devoir le représenter dans votre propre langue.</p><p>Tout d&#x27;abord, jouez le passage sans vous arrêter. Prêtez attention au dialogue, à la fluidité, à l&#x27;intrigue et à la chronologie du passage. Assurez-vous de ne pas omettre de jouer les parties difficiles ou importantes du passage. Aidez-vous les uns les autres à vous rappeler chaque partie du passage. Mettez cet enregistrement en pause ici et jouez le passage.</p><p>Le groupe devrait jouer ce passage une deuxième fois. Pendant la représentation, arrêtez-vous de temps à autre. Demandez alors à la personne qui joue le personnage : « Que ressentez-vous ? » ou « À quoi pensez-vous ? » La personne qui joue le personnage doit répondre en disant ce qu&#x27;elle ressent ou pense en jouant ce rôle. Puis continuez la représentation. Mettez cet audio en pause ici et jouez le passage une deuxième fois.</p><p>Ce qui suit est un exemple de la représentation et des réponses possibles.</p><p>L&#x27;histoire commence juste avant la fête de la Pâque juive. Jésus savait que le moment était venu pour lui de quitter ce monde et de retourner vers le Père. Jésus avait toujours aimé ceux qui étaient les siens dans le monde, ceux que Dieu lui avait donnés. Et Jésus les a aimés jusqu&#x27;à la fin de sa vie.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Judas : « Que ressentez-vous ou que pensez-vous ? » La personne pourrait répondre des choses comme « J&#x27;aimerais vraiment avoir plus d&#x27;argent », ou « Je sais que les Juifs cherchent Jésus », ou « Peut-être me paieront-ils quelque chose si je leur dis où il se trouve ? » Continuez la représentation.</p><p>Jésus et ses douze disciples mangeaient le souper ensemble le soir. </p><p>Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève ses vêtements extérieurs, les met de côté et enveloppe une serviette autour de sa taille. <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Jésus : « Que ressentez-vous ou à quoi pensez-vous ? » La personne pourrait répondre des choses comme « Mon heure est venue ! » ou « Avant de retourner vers le Père, je dois enseigner aux disciples à être humbles et à se servir les uns les autres », ou « Me permettront-ils de leur laver les pieds ? » Continuez la représentation.</p><p>Il verse ensuite de l&#x27;eau dans un bassin et commence à laver les pieds des disciples et les séche avec la serviette, qu&#x27;il avait enveloppée autour de sa taille.</p><p>Quand Jésus s&#x27;approche de Simon Pierre pour laver ses pieds, Simon Pierre lui dit : « Seigneur, tu ne devrais pas laver mes pieds ». <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Simon Pierre : « Que ressentez-vous ou à quoi pensez-vous ? » La personne pourrait répondre des choses comme « JÉSUS qui lave MES pieds ? Jamais de la vie ! » ou « Jésus est mon Seigneur, et non mon esclave ! » ou « Je ne suis même pas digne de laver ses pieds ! » Continuez la représentation.</p><p>Jésus répond en disant : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». </p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Jésus répond à Pierre en disant : « Si je ne te lave pas les pieds, tu n&#x27;es pas l&#x27;un de mon peuple ».</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Jésus dit : « Une personne qui a baigné son corps tout entier n&#x27;a pas besoin de se laver, sauf ses pieds, pour être entièrement propre. Et vous, mes disciples, vous êtes purs, mais pas tous. » <b>Arrêtez la représentation</b>. Demandez aux personnes qui jouent les disciples : « Que ressentez-vous ou à quoi pensez-vous ? » Les gens pourraient répondre des choses comme « Que veut dire Jésus ? Nous sommes confus », ou « Qu&#x27;est-ce qui nous a rendus purs ? » ou « Jésus veut-il dire que Dieu nous a pardonné notre péché ? Qui est celui qui n&#x27;est pas propre parmi nous ? » Continuez la représentation.</p><p>Jésus dit : « Vous n&#x27;êtes pas tous purs », parce qu&#x27;il savait qui le trahirait.</p><p><b>C&#x27;est la fin de l&#x27;enregistrement.</b></p>\n<h2>5 Combler les Lacunes</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>À cette étape, le groupe va discuter des termes et des mots clés de ce passage.</p><p>Or avant la fête de la <b>Pâque</b>, quand Jésus savait que son heure était venue de partir de ce monde vers le <b>Père</b>, après avoir aimé les siens qui étaient dans le monde, il les aima jusqu&#x27;à la fin. Utilisez le même mot ou la même expression pour Pâque que vous avez utilisé dans les passages précédents. Pour plus d&#x27;informations sur la <b>Pâque</b>, référez-vous au glossaire principal.</p><p><b>Père</b> est une façon dont Jésus fait référence à Dieu.</p><p>Pendant le souper, quand le <b>diable</b> l&#x27;avait déjà mis dans le cœur de Judas Iscariot, le fils de Simon, pour le trahir. Le diable, ou Satan, dans le Nouveau Testament est aussi parfois appelé le malin. Le diable fait référence au chef des esprits mauvais, nommé <b>Satan</b>. Son nom signifie l&#x27;adversaire, l&#x27;ennemi ou l&#x27;accusateur. Dieu a créé Satan à l&#x27;origine encomme l&#x27;un des anges, mais il a décidé de se rebeller contre Dieu.</p><p>Arrêtez-vous ici et discutez en groupe du mot ou de l&#x27;expression que vous utiliserez pour <b>diable</b>. Cherchez <b>diable</b> dans le glossaire principal pour plus d&#x27;informations. Mettez cet enregistrement en pause ici.</p><p>Il met de côté ses <b>vêtements extérieurs</b>, et, prenant une serviette, l&#x27;attache autour de sa taille. Les vêtements extérieurs étaient un drap avec des franges, que Jésus utilisait comme manteau. </p><p>Arrêtez-vous ici et en groupe, regardez une image de vêtements d&#x27;hommes de l&#x27;époque de Jésus. Mettez cet enregistrement en pause ici.</p><p>Il verse ensuite de l&#x27;eau dans un bassin et commence à laver les pieds des disciples et à les essuyer avec la serviette qui était enveloppée autour de lui. Utilisez le même mot pour <b>disciples</b> que dans les passages précédents. Pour plus d&#x27;informations sur le mot <b>disciples</b>, consultez le glossaire principal.</p><p>Il est venu vers Simon Pierre, qui lui dit : « <b>Seigneur</b>, laves-tu mes pieds ? » Utilisez le même mot ou la même expression pour Seigneur que vous avez utilisé dans les passages précédents. Pour plus d&#x27;informations sur le mot <b>Seigneur</b>, consultez le glossaire principal.</p>\n<h2>6 Prêcher la Parole</h2><p>Écoutez de nouveau un enregistrement du passage dans la traduction la plus facile à comprendre.</p><p>Au cours de cette étape, vous allez reformuler le passage en groupe, dans votre propre langue.</p><p>Tout d&#x27;abord, le groupe entier devrait s&#x27;entraîner à reformuler le passage dans votre langue. N&#x27;oubliez pas d&#x27;inclure les choses dont vous avez parlé lors des étapes précédentes, comme la chronologie, les mots, les phrases, les émotions ou toute autre chose dont vous avez parlé.</p><p>Un membre du groupe devrait reformuler quelques phrases du passage et s&#x27;arrêter. Un autre membre du groupe devrait reformuler la partie suivante du passage et s&#x27;arrêter. Continuez jusqu&#x27;à la fin de tout le passage. Les membres du groupe peuvent se corriger les uns les autres à cette étape. Mettez cet enregistrement en pause ici.</p><p>Chaque membre du groupe va maintenant reformuler tout le passage, en entier, sans s&#x27;arrêter. Chaque membre du groupe doit le faire au moins une fois. Un membre du groupe peut utiliser des objets aléatoires, des mouvements ou son scénario en images pour l&#x27;aider à se souvenir du passage. Mettez cet enregistrement en pause ici.</p><p>Le groupe peut maintenant décider de la meilleure formulation du passage. Il se peut que vous ayez aimé la façon dont un membre du groupe a raconté une scène, mais préféré la manière dont un autre membre en a raconté une autre. Mettez cet enregistrement en pause ici.</p><p>Maintenant, le groupe peut se mettre d&#x27;accord sur une version finale du passage. Chaque membre du groupe doit s&#x27;entraîner à dire cette dernière version du passage.</p>",
+"content": "<h2>1 Écouter et Cœur</h2><p>Dans cette étape, vous aller écoutez un enregistrement de Jean 13.1–11. Laissez entrer la parole de Dieu dans vos cœurs.</p><p>Écoutez l&#x27;enregistrement de Jean 13.1–11 trois fois. Si c&#x27;est possible, écoutez-le dans trois traductions différentes. Ensuite, parlez des questions suivantes en groupe :</p><ul><li>Qu&#x27;est-ce qui vous plaît dans ce passage ?</li><li>Qu&#x27;est-ce qui ne vous plaît pas ou qu&#x27;est-ce que vous ne comprenez pas dans ce passage ?</li><li>Qu&#x27;est-ce que ce passage nous dit à propos de Dieu ou de Jésus ?</li><li>Qu&#x27;est-ce que ce passage nous dit à propos des gens ?</li><li>Comment pouvez-vous mettre ce passage en pratique dans votre vie quotidienne ?</li><li>Est-ce que vous connaissez quelqu&#x27;un que cela aiderait d&#x27;écouter ce passage ?</li></ul>\n<h2>2 Planter le Décor</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans le passage précédent, Jean discute du manque de croyance en Jésus de la part de beaucoup de Juifs qui ont entendu Jésus et vu ses miracles. Beaucoup d&#x27;entre eux l&#x27;ont rejeté, comme l&#x27;avaient prophétisé les Écritures juives. D&#x27;autres ont cru, mais sont restés silencieux, ayant peur d&#x27;être eux-mêmes rejetés. Jésus enseigne ensuite aux gens à son propre propos : qui il était et pourquoi il était venu dans le monde. Il encourage les gens à croire en lui et à recevoir sa parole. Il souligne le fait qu&#x27;il est venu de Dieu et était obéissant à Dieu dans tout ce qu&#x27;il a dit.</p><p>Ce passage est un récit qui décrit les événements qui ont suivi. Il était presque temps pour la fête de la Pâque juive. La Pâque était une fête que le peuple juif célébrait chaque année. Ils se souvenaient comment Dieu avait sauvé leurs ancêtres de l&#x27;esclavage en Égypte. Avant que la Pâque ne commence, Jésus savait que c&#x27;était maintenant l&#x27;heure, c&#x27;est-à-dire le moment pour lui de quitter ce monde et d&#x27;aller vers le Père. C&#x27;était le moment pour lui de mourir pour les gens, comme il était venu dans le monde. Jésus avait déjà senti que son heure était venue : il ne l&#x27;a pas seulement réalisé à ce moment-là. Le mot « heure » ne signifiait pas que Jésus mourrait dans les soixante minutes suivantes. Ici le mot « heure » fait référence au moment où Jésus quitterait le monde quand les gens le tueraient le jour suivant. Jésus comprenait qu&#x27;il était temps pour lui de quitter ce monde et de retourner vers son Père. Jésus ne vivrait plus sur la terre avec ses disciples, mais retournerait pour être avec Dieu. Jean l&#x27;auteur dit qu&#x27;« ayant aimé les siens qui étaient dans le monde, Jésus les a aimés jusqu&#x27;à la fin ». Jésus avait aimé ses disciples pendant son ministère et il les aimait encore. Il avait toujours eu une affection forte et avait montré de l&#x27;amour dans ses actions pour ceux qui le suivaient sur la terre. Il se souciait profondément d&#x27;eux et a continué d&#x27;agir pour leur bien-être et leur bénédiction. Les disciples appartenaient à Jésus dans le sens que Dieu les lui avait donné, et ils l&#x27;aimaient, lui obéissaient et le suivaient. Jésus comprenait qu&#x27;il avait atteint la fin de sa vie sur terre. Sachant cela, il a continué d&#x27;aimer et de montrer de l&#x27;amour à ses disciples. Sa mort pour eux l&#x27;a démontré et était l&#x27;acte ultime de l&#x27;amour de Jésus.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. Le diable l&#x27;a persuadé de livrer Jésus entre les mains de ses ennemis. Le diable est le chef des esprits mauvais, nommé Satan. Son nom signifie l&#x27;adversaire, l&#x27;ennemi ou l&#x27;accusateur. Dieu a créé Satan à l&#x27;origine encomme l&#x27;un des anges, mais il a décidé de se rebeller contre Dieu.</p><p>Jésus et ses disciples mangeaient le souper ensemble le soir. Le souper était le dernier repas de la journée. C&#x27;était généralement un grand repas qui avait lieu le soir. Jean ne dit pas où cela s&#x27;est déroulé, mais nous savons d&#x27;après d&#x27;autres Évangiles que Jésus et les douze disciples étaient dans une chambre haute quelque part à Jérusalem.</p><p>Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Ce n&#x27;était pas quelque chose qu&#x27;il avait réalisé à ce moment-là. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève et met de côté ses vêtements extérieurs. Les vêtements extérieurs étaient un drap avec des franges, qu&#x27;il utilisait comme manteau. Il avait encore ses vêtements intérieurs, qui étaient une tunique. Il était maintenant habillé comme un esclave prêt à servir.</p><p>Arrêtez-vous ici et en groupe, regardez une <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">image de vêtements d&#x27;hommes de l&#x27;époque de Jésus</data>. Mettez cet enregistrement en pause ici.</p><p>Jésus enveloppe ensuite une serviette autour de sa taille pour libérer ses mains pour qu&#x27;il s&#x27;en serve pour laver. Une serviette était un long morceau de tissu en lin. Il était suffisamment long pour que Jésus puisse l&#x27;envelopper autour de sa taille et utiliser l&#x27;extrémité desserrée pour sécher les pieds de ses disciples.</p><p>Il verse ensuite de l&#x27;eau dans un bassin. Un bassin était un contenant pour porter de l&#x27;eau et verser de l&#x27;eau. C&#x27;était comme un pot d&#x27;argile. Il commence à laver les pieds des disciples et à les essuyer avec la serviette qu&#x27;il portait pour les sécher. Les disciples étaient des suiveurs de Jésus. Ici Jean fait référence à ses disciples les plus proches, les douze disciples que Jésus avait choisis. À cette époque, les gens portaient des sandales et marchaient sur des routes poussiéreuses. C&#x27;était une pratique courante selon laquelle un esclave, des enfants ou la femme de l&#x27;hôte laveraient les pieds des invités en tant qu&#x27;acte d&#x27;hospitalité quand ils entraient dans la maison. C&#x27;était un travail humble et désagréable. En lavant les pieds des disciples, Jésus a pris la position la plus basse d&#x27;un serviteur.</p><p>Arrêtez-vous ici et en groupe, regardez une image du <data class=\"resource-ref\" data-content-id=\"a2759\" data-resource-code=\"FIAImages\">lavage des pieds</data>. Mettez cet enregistrement en pause ici.</p><p>Quand Jésus atteint Simon Pierre, Simon Pierre lui pose une question : « Seigneur, vas-tu me laver les pieds ? » La question de Pierre montre sa surprise et exprime une réprimande polie. Pierre ne pensait pas que Jésus devrait laver ses pieds. Pierre ne voulait pas que Jésus lave ses pieds. Il ne voulait pas que Jésus agisse comme un esclave et fasse cette tâche humble.</p><p>Jésus répond : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». Jésus enseignait aux disciples à être humbles et à se servir les uns les autres. Mais à ce moment-là, les disciples ne comprenaient pas pourquoi Jésus leur lavait les pieds. Jésus promet qu&#x27;à un moment donné dans le futur Pierre comprendrait la signification du fait que Jésus se lave les pieds. Il faisait probablement référence à un avenir proche, après sa mort. C&#x27;est-à-dire que ce n&#x27;est qu&#x27;après la mort et la résurrection de Jésus que Pierre et les autres disciples réaliseraient la signification complète du fait que Jésus leur ait lavé les pieds.</p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Pierre rejette l&#x27;idée qu&#x27;il ne laisserait jamais Jésus laver ses pieds. Jésus répond en disant qu&#x27;à moins qu&#x27;il ne le lave, Pierre ne lui appartiendrait pas. Jésus disait à Pierre que refuser l&#x27;amour que Jésus était sur le point de montrer en lavant les pieds de Pierre prouverait simplement qu&#x27;il n&#x27;était pas l&#x27;un des « membres du propre groupe de Jésus qui étaient dans le monde », mais qu&#x27;il appartenait au « monde » lui-même. Jésus dit que le lavage était une condition nécessaire pour appartenir à Jésus ou être sauvé. Cela fait référence au lavage qui nettoie les gens de leurs péchés, et non au lavage de ses pieds.</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Mais Jésus répond à Pierre avec une illustration de la vie quotidienne. Il dit que la personne qui a littéralement baigné son corps tout entier n&#x27;a pas besoin de laver de nouveau une partie de son corps, sauf ses pieds, parce que leur corps tout entier est propre. Si quelqu&#x27;un se baignait et marchait ensuite vers une autre maison, ses pieds seraient sales, mais rien d&#x27;autre. La déclaration de Jésus fait aussi référence à l&#x27;état de bonne relation avec Dieu d&#x27;une personne. Une fois que Jésus a lavé ou pardonné à quelqu&#x27;un, Jésus a pardonné le péché de cette personne pour toujours. Quand la personne pèche après cela, elle n&#x27;a pas besoin de Jésus pour la sauver de nouveau. Il doit simplement venir à Jésus pour demander son pardon pour le péché qu&#x27;il a commis après que Jésus l&#x27;ait sauvé. Le lavage des pieds représente le pardon des péchés que font les gens après que Jésus les ait sauvés.</p><p>Arrêtez-vous ici et en groupe discutez de s&#x27;il y a des histoires dans votre culture, qui illustrent des vérités plus profondes au sujet de la vie ou des vérités spirituelles avec des exemples de la vie quotidienne. Partagez l&#x27;une de ces histoires ici. Mettez cet enregistrement en pause ici.</p><p>Jésus utilise ensuite cette comparaison avec le lavage à l&#x27;eau pour s&#x27;adresser non seulement à Simon, mais aussi aux autres disciples présents dans la pièce. Il dit : « Et vous êtes propres, mais pas tous ». Il disait qu&#x27;il leur pardonnait leurs péchés et qu&#x27;à cause de cela, ils étaient « propres ». Jésus a pardonné leur péché quand les disciples ont cru ses paroles et ont cru que Jésus était le Christ, le Sauveur promis. Cependant, ils ne faisaient pas tous confiance à Jésus et ils n&#x27;étaient donc pas tous propres.</p><p>Jean ajoute maintenant une explication. Jésus savait lequel de ses disciples le trahirait. Trahir quelqu&#x27;un signifie donner un ami entre les mains de ses ennemis. Il savait que c&#x27;était Judas. Judas n&#x27;a pas demandé à Jésus de le pardonner ni de le laver, mais il l&#x27;a trahi. La raison pour laquelle Jésus dit : « Vous n&#x27;êtes pas tous purs » est qu&#x27;il savait qui le trahirait.</p>\n<h2>3 Définir les Scènes</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans cette étape, le groupe définira les scènes, les personnages et le cadre de ce passage. Ensuite, le groupe visualisera le passage.</p><p>Ce passage comporte neuf parties.</p><p><b>Dans la première partie :</b> Jean introduit la scène en indiquant le moment où se déroule l&#x27;histoire et une compréhension des pensées de Jésus. C&#x27;était juste avant la fête de la Pâque et Jésus sait que le moment pour lui de quitter ce monde et de retourner vers son Père est venu. Jésus, qui a toujours aimé ceux qui ont cru en lui, les aimerait jusqu&#x27;à la fin.</p><p><b>Dans la deuxième partie :</b> le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus.</p><p><b>Dans la troisième partie :</b> Jésus et les douze disciples mangent le souper ensemble.</p><p><b>Dans la quatrième partie :</b> étant pleinement conscient de son statut comme celui que Dieu a envoyé, Jésus se lève de la table à manger, pose son vêtement extérieur et noue une serviette autour de sa taille.</p><p><b>Dans la cinquième partie :</b> Jésus verse de l&#x27;eau dans un bassin et commence à laver les pieds des disciples. Il les essuie avec la serviette attachée autour de sa taille.</p><p><b>Dans la sixième partie :</b> Jésus s&#x27;approche de Simon Pierre, qui proteste et dit à Jésus qu&#x27;il ne devrait pas laver ses pieds. Jésus répond à Simon Pierre en lui disant qu&#x27;il ne comprend pas les actions de Jésus maintenant, mais qu&#x27;il les comprendra après que certains événements auront eu lieu.</p><p><b>Dans la septième partie :</b> Pierre proteste fortement en disant à Jésus qu&#x27;il ne permettra jamais à Jésus de laver ses pieds. Jésus répond en disant qu&#x27;à moins qu&#x27;il ne lave les pieds de Pierre, Pierre ne lui appartiendra pas.</p><p><b>Dans la huitième partie :</b> Simon Pierre répond avec enthousiasme en disant que dans ce cas-là il veut aussi que Jésus lui lave les mains et la tête. Jésus répond en disant que celui qui a eu un bain n&#x27;a pas besoin de laver de nouveau son corps tout entier, sauf ses pieds, parce que son corps tout entier est propre. Il dit aux disciples qu&#x27;ils sont propres, mais pas tous.</p><p><b>Dans la neuvième partie :</b> Jean l&#x27;auteur explique que Jésus sait qui le trahirait et c&#x27;est pourquoi il a dit que tous les disciples n&#x27;étaient pas propres.</p><p>Les personnages dans ce passage sont :</p><ul><li>Jésus</li><li>Dieu le Père</li><li>Le diable</li><li>Judas, fils de Simon Iscariot</li><li>Les disciples de Jésus</li><li>Et Simon Pierre</li></ul><p>En groupe, prêtez attention à ces parties du cadre du passage :</p><p>L&#x27;histoire commence juste avant la fête de la Pâque juive. Un passage ultérieur dans Jean nous dit que les événements ont lieu jeudi soir. Jésus savait que le moment était venu pour lui de quitter ce monde et de retourner vers le Père. Jean l&#x27;auteur dit que Jésus avait toujours aimé ceux qui étaient les siens dans le monde, ceux que Dieu lui a donnés. Et Jésus les a aimés jusqu&#x27;à la fin.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. </p><p>Jésus et ses douze disciples mangeaient le souper ensemble le soir. Le souper était le dernier repas de la journée. C&#x27;était généralement un grand repas qui avait lieu le soir. Jean ne dit pas où cela s&#x27;est déroulé, mais nous savons d&#x27;après d&#x27;autres Évangiles que Jésus et les douze disciples étaient dans une chambre haute quelque part à Jérusalem.</p><p>Jean explique désormais que Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève et met de côté ses vêtements extérieurs. Les vêtements extérieurs étaient un drap avec des franges, que l&#x27;on utilisait comme manteau. Il avait encore ses vêtements intérieurs, qui étaient une tunique. Il enveloppe une serviette autour de sa taille. </p><p>Arrêtez-vous ici et en groupe, regardez une image de vêtements d&#x27;hommes de l&#x27;époque de Jésus. Mettez cet enregistrement en pause ici.</p><p>Les disciples étaient sur des couches, couchés sur leur côté gauche. Ils utilisaient leurs bras droits pour atteindre l&#x27;intérieur des plats qui étaient sur la table, ou les tables, qui se tenaient devant les couches. Jésus verse de l&#x27;eau dans un bassin qui était un récipient particulier pour le lavage des pieds. Il se rend ensuite derrière les canapés, là où les pieds des disciples ont été étirés derrière eux. Il y a versé de l&#x27;eau du bassin sur leurs pieds et les a séchés avec la serviette, qu&#x27;il avait nouée autour de sa taille.</p><p>Arrêtez-vous ici et en groupe, regardez une image du lavage des pieds. Mettez cet enregistrement en pause ici.</p><p>Quand Jésus s&#x27;approche de Simon Pierre pour laver ses pieds, Simon Pierre lui dit : « Seigneur, TU ne devrais pas laver MES pieds ». Simon souligne les mots « TU » et « MES » pour bien indiquer le fait qu&#x27;il n&#x27;était pas correct pour Jésus de lui laver les pieds. Jésus répond en disant : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». </p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Jésus répond à Pierre en disant : « Si je ne te lave pas les pieds, tu n&#x27;es pas l&#x27;un de mon peuple ».</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Mais Jésus répond à Pierre avec une illustration de la vie quotidienne. Il dit que la personne qui a baigné son corps tout entier n&#x27;a pas besoin de laver de nouveau une partie de son corps, sauf ses pieds, parce que son corps tout entier est propre. La déclaration de Jésus a aussi une signification spirituelle. Quand Jésus a pardonné son péché à quelqu&#x27;un, cette personne n&#x27;a pas besoin de recevoir de nouveau un pardon complet, mais simplement le pardon pour les péchés qu&#x27;elle a commis après cela. Jésus dit ensuite que les disciples étaient complètement propres, mais pas tous.</p><p>Jean ajoute maintenant une explication. Jésus savait lequel de ses disciples le trahirait. Il savait que c&#x27;était Judas. C&#x27;est pourquoi il dit : « Vous n&#x27;êtes pas tous propres ».</p><p>Maintenant, le groupe devrait créer un scénario, dessiner ou utiliser des objets pour visualiser le passage et l&#x27;action qu&#x27;il contient.</p><p><b>C&#x27;est la fin de l&#x27;enregistrement.</b></p>\n<h2>4 Intégration du Texte</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>Dans cette étape, le groupe va représenter, c&#x27;est-à-dire jouer le passage.</p><p>Ce passage comporte neuf parties.</p><p>Les personnages dans ce passage sont :</p><ul><li>Jésus</li><li>Dieu le Père</li><li>Le diable</li><li>Judas, fils de Simon Iscariot</li><li>Les disciples de Jésus</li><li>Et Simon Pierre</li></ul><p>Vous allez travailler en groupe et représenter le passage deux fois. Vous allez devoir le représenter dans votre propre langue.</p><p>Tout d&#x27;abord, jouez le passage sans vous arrêter. Prêtez attention au dialogue, à la fluidité, à l&#x27;intrigue et à la chronologie du passage. Assurez-vous de ne pas omettre de jouer les parties difficiles ou importantes du passage. Aidez-vous les uns les autres à vous rappeler chaque partie du passage. Mettez cet enregistrement en pause ici et jouez le passage.</p><p>Le groupe devrait jouer ce passage une deuxième fois. Pendant la représentation, arrêtez-vous de temps à autre. Demandez alors à la personne qui joue le personnage : « Que ressentez-vous ? » ou « À quoi pensez-vous ? » La personne qui joue le personnage doit répondre en disant ce qu&#x27;elle ressent ou pense en jouant ce rôle. Puis continuez la représentation. Mettez cet audio en pause ici et jouez le passage une deuxième fois.</p><p>Ce qui suit est un exemple de la représentation et des réponses possibles.</p><p>L&#x27;histoire commence juste avant la fête de la Pâque juive. Jésus savait que le moment était venu pour lui de quitter ce monde et de retourner vers le Père. Jésus avait toujours aimé ceux qui étaient les siens dans le monde, ceux que Dieu lui avait donnés. Et Jésus les a aimés jusqu&#x27;à la fin de sa vie.</p><p>Un certain temps avant le repas que Jésus était sur le point de manger avec ses disciples, le diable donne à Judas, le fils de Simon Iscariot, l&#x27;idée et le désir de trahir Jésus. <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Judas : « Que ressentez-vous ou que pensez-vous ? » La personne pourrait répondre des choses comme « J&#x27;aimerais vraiment avoir plus d&#x27;argent », ou « Je sais que les Juifs cherchent Jésus », ou « Peut-être me paieront-ils quelque chose si je leur dis où il se trouve ? » Continuez la représentation.</p><p>Jésus et ses douze disciples mangeaient le souper ensemble le soir. </p><p>Jésus savait que Dieu le Père lui avait donné le pouvoir sur toute chose. Jésus savait aussi que Dieu l&#x27;avait envoyé sur la terre et qu&#x27;il quitterait bientôt la terre et retournerait vers Dieu dans les cieux. Jésus avait toujours su ces choses. Et avec la pleine connaissance de son vrai statut et de sa vraie position, Jésus se lève de la table et enlève ses vêtements extérieurs, les met de côté et enveloppe une serviette autour de sa taille. <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Jésus : « Que ressentez-vous ou à quoi pensez-vous ? » La personne pourrait répondre des choses comme « Mon heure est venue ! » ou « Avant de retourner vers le Père, je dois enseigner aux disciples à être humbles et à se servir les uns les autres », ou « Me permettront-ils de leur laver les pieds ? » Continuez la représentation.</p><p>Il verse ensuite de l&#x27;eau dans un bassin et commence à laver les pieds des disciples et les séche avec la serviette, qu&#x27;il avait enveloppée autour de sa taille.</p><p>Quand Jésus s&#x27;approche de Simon Pierre pour laver ses pieds, Simon Pierre lui dit : « Seigneur, tu ne devrais pas laver mes pieds ». <b>Arrêtez la représentation</b>. Demandez à la personne qui joue Simon Pierre : « Que ressentez-vous ou à quoi pensez-vous ? » La personne pourrait répondre des choses comme « JÉSUS qui lave MES pieds ? Jamais de la vie ! » ou « Jésus est mon Seigneur, et non mon esclave ! » ou « Je ne suis même pas digne de laver ses pieds ! » Continuez la représentation.</p><p>Jésus répond en disant : « Tu ne comprends pas encore pourquoi je te lave les pieds, mais tu le comprendras après ». </p><p>Pierre proteste fortement : « Tu ne me laveras jamais mes pieds ». Jésus répond à Pierre en disant : « Si je ne te lave pas les pieds, tu n&#x27;es pas l&#x27;un de mon peuple ».</p><p>Pierre répond avec enthousiasme, indiquant son désir d&#x27;appartenir à Jésus. Il dit : « Lave donc mes mains et ma tête, Seigneur, et pas seulement mes pieds ! »</p><p>Jésus dit : « Une personne qui a baigné son corps tout entier n&#x27;a pas besoin de se laver, sauf ses pieds, pour être entièrement propre. Et vous, mes disciples, vous êtes purs, mais pas tous. » <b>Arrêtez la représentation</b>. Demandez aux personnes qui jouent les disciples : « Que ressentez-vous ou à quoi pensez-vous ? » Les gens pourraient répondre des choses comme « Que veut dire Jésus ? Nous sommes confus », ou « Qu&#x27;est-ce qui nous a rendus purs ? » ou « Jésus veut-il dire que Dieu nous a pardonné notre péché ? Qui est celui qui n&#x27;est pas propre parmi nous ? » Continuez la représentation.</p><p>Jésus dit : « Vous n&#x27;êtes pas tous purs », parce qu&#x27;il savait qui le trahirait.</p><p><b>C&#x27;est la fin de l&#x27;enregistrement.</b></p>\n<h2>5 Combler les Lacunes</h2><p>Écoutez la version audio de Jean 13.1–11 dans la traduction la plus facile à comprendre.</p><p>À cette étape, le groupe va discuter des termes et des mots clés de ce passage.</p><p>Or avant la fête de la <b>Pâque</b>, quand Jésus savait que son heure était venue de partir de ce monde vers le <b>Père</b>, après avoir aimé les siens qui étaient dans le monde, il les aima jusqu&#x27;à la fin. Utilisez le même mot ou la même expression pour Pâque que vous avez utilisé dans les passages précédents. Pour plus d&#x27;informations sur la <b>Pâque</b>, référez-vous au glossaire principal.</p><p><b>Père</b> est une façon dont Jésus fait référence à Dieu.</p><p>Pendant le souper, quand le <b>diable</b> l&#x27;avait déjà mis dans le cœur de Judas Iscariot, le fils de Simon, pour le trahir. Le diable, ou Satan, dans le Nouveau Testament est aussi parfois appelé le malin. Le diable fait référence au chef des esprits mauvais, nommé <b>Satan</b>. Son nom signifie l&#x27;adversaire, l&#x27;ennemi ou l&#x27;accusateur. Dieu a créé Satan à l&#x27;origine encomme l&#x27;un des anges, mais il a décidé de se rebeller contre Dieu.</p><p>Arrêtez-vous ici et discutez en groupe du mot ou de l&#x27;expression que vous utiliserez pour <b>diable</b>. Cherchez <b>diable</b> dans le glossaire principal pour plus d&#x27;informations. Mettez cet enregistrement en pause ici.</p><p>Il met de côté ses <b>vêtements extérieurs</b>, et, prenant une serviette, l&#x27;attache autour de sa taille. Les vêtements extérieurs étaient un drap avec des franges, que Jésus utilisait comme manteau. </p><p>Arrêtez-vous ici et en groupe, regardez une image de vêtements d&#x27;hommes de l&#x27;époque de Jésus. Mettez cet enregistrement en pause ici.</p><p>Il verse ensuite de l&#x27;eau dans un bassin et commence à laver les pieds des disciples et à les essuyer avec la serviette qui était enveloppée autour de lui. Utilisez le même mot pour <b>disciples</b> que dans les passages précédents. Pour plus d&#x27;informations sur le mot <b>disciples</b>, consultez le glossaire principal.</p><p>Il est venu vers Simon Pierre, qui lui dit : « <b>Seigneur</b>, laves-tu mes pieds ? » Utilisez le même mot ou la même expression pour Seigneur que vous avez utilisé dans les passages précédents. Pour plus d&#x27;informations sur le mot <b>Seigneur</b>, consultez le glossaire principal.</p>\n<h2>6 Prêcher la Parole</h2><p>Écoutez de nouveau un enregistrement du passage dans la traduction la plus facile à comprendre.</p><p>Au cours de cette étape, vous allez reformuler le passage en groupe, dans votre propre langue.</p><p>Tout d&#x27;abord, le groupe entier devrait s&#x27;entraîner à reformuler le passage dans votre langue. N&#x27;oubliez pas d&#x27;inclure les choses dont vous avez parlé lors des étapes précédentes, comme la chronologie, les mots, les phrases, les émotions ou toute autre chose dont vous avez parlé.</p><p>Un membre du groupe devrait reformuler quelques phrases du passage et s&#x27;arrêter. Un autre membre du groupe devrait reformuler la partie suivante du passage et s&#x27;arrêter. Continuez jusqu&#x27;à la fin de tout le passage. Les membres du groupe peuvent se corriger les uns les autres à cette étape. Mettez cet enregistrement en pause ici.</p><p>Chaque membre du groupe va maintenant reformuler tout le passage, en entier, sans s&#x27;arrêter. Chaque membre du groupe doit le faire au moins une fois. Un membre du groupe peut utiliser des objets aléatoires, des mouvements ou son scénario en images pour l&#x27;aider à se souvenir du passage. Mettez cet enregistrement en pause ici.</p><p>Le groupe peut maintenant décider de la meilleure formulation du passage. Il se peut que vous ayez aimé la façon dont un membre du groupe a raconté une scène, mais préféré la manière dont un autre membre en a raconté une autre. Mettez cet enregistrement en pause ici.</p><p>Maintenant, le groupe peut se mettre d&#x27;accord sur une version finale du passage. Chaque membre du groupe doit s&#x27;entraîner à dire cette dernière version du passage.</p>",
 "associations": {
 "passage": [
 {
@@ -10780,6 +10780,13 @@
 "content_id": "a134",
 "resource_code": "FIAImages",
 "label": "image de vêtements d'hommes de l'époque de Jésus",
+"language": "fra"
+},
+{
+"reference_id": 0,
+"content_id": "a2759",
+"resource_code": "FIAImages",
+"label": "lavage des pieds",
 "language": "fra"
 }
 ],
@@ -10820,39 +10827,11 @@
 "preferred_label": "linge"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
-"id": "person:Simon.7",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Simon"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "toujours"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Judas"
 },
 {
 "id": "keyterm:Ability",
@@ -10869,11 +10848,39 @@
 "preferred_label": "sacrifice de la Pâque"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
+"id": "person:Simon.7",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Simon"
+},
+{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "cœur"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Judas"
 },
 {
 "id": "realia:Bowl",
@@ -11006,67 +11013,11 @@
 "preferred_label": "Simon"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "être obligé"
-},
-{
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Satan"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "choisi"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Pierre"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Écritures"
+"preferred_label": "heureux"
 },
 {
 "id": "keyterm:BearWitness",
@@ -11076,11 +11027,67 @@
 "preferred_label": "rendre témoignage"
 },
 {
-"id": "keyterm:Happy",
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Pierre"
+},
+{
+"id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "heureux"
+"preferred_label": "Écritures"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "esprit"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Satan"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "être obligé"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "choisi"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 },
 {
 "id": "realia:MoneyBox",
@@ -11178,6 +11185,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Pierre"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -11199,13 +11213,6 @@
 "preferred_label": "vie"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Pierre"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3125,
@@ -11213,11 +11220,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "certainement !"
+"preferred_label": "commandement"
 },
 {
 "id": "keyterm:Disciple",
@@ -11227,11 +11234,11 @@
 "preferred_label": "être un disciple"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "commandement"
+"preferred_label": "certainement !"
 },
 {
 "id": "group:Jews",
@@ -11315,18 +11322,18 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2786,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
 "id": "person:Philip",
 "type": "person",
 "confidence": 0.2786,
 "match_method": "canonical",
 "preferred_label": "Philippe"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2786,
+"match_method": "canonical",
+"preferred_label": "nom"
 },
 {
 "id": "person:Jesus.2",
@@ -11343,32 +11350,18 @@
 "preferred_label": "vérité"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
 "id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Thomas"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Heart",
@@ -11378,11 +11371,25 @@
 "preferred_label": "cœur"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "certainement !"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vie"
 },
 {
 "id": "realia:House",
@@ -11438,13 +11445,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3571,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.3571,
@@ -11452,11 +11452,11 @@
 "preferred_label": "commandement"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3286,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3571,
 "match_method": "canonical",
-"preferred_label": "amour"
+"preferred_label": "Saint-Esprit"
 },
 {
 "id": "keyterm:Ability",
@@ -11466,18 +11466,11 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Love",
 "type": "keyterm",
-"confidence": 0.2143,
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "vérité"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "amour"
 },
 {
 "id": "keyterm:Always",
@@ -11492,6 +11485,20 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "demander"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "vérité"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "vie"
 }
 ]
 }
@@ -11554,18 +11561,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.48,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.48,
 "match_method": "canonical",
 "preferred_label": "capacité"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.48,
+"match_method": "canonical",
+"preferred_label": "amour"
 },
 {
 "id": "person:Judas",
@@ -11575,18 +11582,32 @@
 "preferred_label": "Jude"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "ordonner"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Peace",
@@ -11610,25 +11631,11 @@
 "preferred_label": "Judas"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
-},
-{
-"id": "keyterm:Heart",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "nom"
 }
 ]
 }
@@ -11726,11 +11733,25 @@
 "preferred_label": "choisi"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Clean",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "pur"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "sujet de joie"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Disciple",
@@ -11738,6 +11759,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "vrai"
 },
 {
 "id": "keyterm:Glory",
@@ -11754,32 +11782,11 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Clean",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "pur"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "sujet de joie"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "nom"
 }
 ]
 }
@@ -11835,13 +11842,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
@@ -11856,39 +11856,18 @@
 "preferred_label": "rendre témoignage"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "amitié"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "vérité"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "choisi"
 },
 {
 "id": "keyterm:Law",
@@ -11898,11 +11877,39 @@
 "preferred_label": "loi"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "vérité"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "choisi"
 }
 ]
 }
@@ -11958,32 +11965,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "vérité"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
+"preferred_label": "jugement"
 },
 {
 "id": "keyterm:Ability",
@@ -11993,6 +11979,13 @@
 "preferred_label": "capacité"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
 "id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.26,
@@ -12000,11 +11993,32 @@
 "preferred_label": "procès"
 },
 {
-"id": "keyterm:Judgment",
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "être juste"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "vérité"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "demander"
 },
 {
 "id": "keyterm:Priesthood",
@@ -12012,6 +12026,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "sacerdoce"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Glory",
@@ -12028,13 +12049,6 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.18,
@@ -12042,18 +12056,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "cœur"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "décider"
 },
 {
 "id": "realia:Synagogue",
@@ -12101,11 +12108,11 @@
 "preferred_label": "demander"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:Surely",
@@ -12122,11 +12129,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "nom"
 },
 {
 "id": "keyterm:Disciple",
@@ -12134,13 +12141,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "groupe de disciples"
 },
 {
 "id": "person:Jesus.2",
@@ -12155,6 +12155,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "cœur"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "groupe de disciples"
 }
 ]
 }
@@ -12224,25 +12231,11 @@
 "preferred_label": "prendre courage"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "faire la paix"
 },
 {
 "id": "group:GenericDisciples",
@@ -12264,6 +12257,20 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "amitié"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "faire la paix"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "nom"
 }
 ]
 }
@@ -12410,25 +12417,11 @@
 "preferred_label": "vérité"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "toujours"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "consécration"
 },
 {
 "id": "person:Jesus.2",
@@ -12438,13 +12431,6 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "demander"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -12452,11 +12438,25 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Destroy",
+"id": "keyterm:AskFor",
 "type": "keyterm",
-"confidence": 0.1842,
+"confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "détruire"
+"preferred_label": "demander"
+},
+{
+"id": "keyterm:Consecration.2",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "consécration"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "vrai"
 },
 {
 "id": "keyterm:Authority.2",
@@ -12466,11 +12466,32 @@
 "preferred_label": "autorité"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Destroy",
+"type": "keyterm",
+"confidence": 0.1842,
+"match_method": "canonical",
+"preferred_label": "détruire"
+},
+{
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "faire arriver"
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "ciel"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Holy",
@@ -12478,6 +12499,20 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "saint"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "croire"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -12492,34 +12527,6 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Écritures"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "ciel"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "corps"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "parole"
 }
 ]
 }
@@ -12610,11 +12617,11 @@
 "preferred_label": "croire"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "demander"
 },
 {
 "id": "keyterm:Just",
@@ -12624,11 +12631,11 @@
 "preferred_label": "être juste"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "demander"
+"preferred_label": "nom"
 }
 ]
 }
@@ -12768,18 +12775,18 @@
 "preferred_label": "Caïphe"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Juifs"
-},
-{
 "id": "place:Nazareth",
 "type": "place",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "Nazareth"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Juifs"
 },
 {
 "id": "keyterm:Disciple",
@@ -12796,11 +12803,11 @@
 "preferred_label": "Pierre"
 },
 {
-"id": "person:Malchus",
-"type": "person",
+"id": "group:MilitaryMembers",
+"type": "group",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Malchus"
+"preferred_label": "militaires"
 },
 {
 "id": "person:Annas",
@@ -12810,18 +12817,11 @@
 "preferred_label": "Anne"
 },
 {
-"id": "group:MilitaryMembers",
-"type": "group",
+"id": "person:Malchus",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "militaires"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
+"preferred_label": "Malchus"
 },
 {
 "id": "group:GenericOfficials",
@@ -12831,25 +12831,25 @@
 "preferred_label": "Fonctionnaires"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Cédron"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "nom"
 },
 {
 "id": "group:Pharisee",
@@ -12859,11 +12859,11 @@
 "preferred_label": "Pharisiens"
 },
 {
-"id": "realia:Torch",
-"type": "realia",
-"confidence": 0.1364,
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "flambeau"
+"preferred_label": "Cédron"
 },
 {
 "id": "realia:Lantern",
@@ -12878,6 +12878,13 @@
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "fourreau"
+},
+{
+"id": "realia:Torch",
+"type": "realia",
+"confidence": 0.1364,
+"match_method": "canonical",
+"preferred_label": "flambeau"
 }
 ]
 }
@@ -12982,13 +12989,6 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "person:GenericServant",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "un serviteur"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -12996,18 +12996,11 @@
 "preferred_label": "demander"
 },
 {
-"id": "person:Annas",
+"id": "person:GenericServant",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Anne"
-},
-{
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Caïphe"
+"preferred_label": "un serviteur"
 },
 {
 "id": "keyterm:Ability",
@@ -13017,11 +13010,11 @@
 "preferred_label": "capacité"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Annas",
+"type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Juifs"
+"preferred_label": "Anne"
 },
 {
 "id": "keyterm:BearWitness",
@@ -13031,18 +13024,25 @@
 "preferred_label": "rendre témoignage"
 },
 {
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Caïphe"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Juifs"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "Temple"
-},
-{
-"id": "realia:Courtyard",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "parvis"
 },
 {
 "id": "realia:Door",
@@ -13057,6 +13057,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "coq"
+},
+{
+"id": "realia:Courtyard",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "parvis"
 },
 {
 "id": "realia:Synagogue",
@@ -13161,11 +13168,11 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "vérité"
+"preferred_label": "sacrifice de la Pâque"
 },
 {
 "id": "keyterm:Ability",
@@ -13175,11 +13182,11 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:Passover",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "sacrifice de la Pâque"
+"preferred_label": "vérité"
 },
 {
 "id": "realia:Palace",
@@ -13196,25 +13203,18 @@
 "preferred_label": "être permis"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "royaume"
-},
-{
-"id": "person:Caiaphas",
+"id": "person:Barabbas",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Caïphe"
+"preferred_label": "Barabbas"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
 },
 {
 "id": "keyterm:Defilement",
@@ -13224,20 +13224,6 @@
 "preferred_label": "souillure"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
-"id": "person:Barabbas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Barabbas"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -13245,11 +13231,32 @@
 "preferred_label": "loi"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Caïphe"
+},
+{
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
+"preferred_label": "royaume"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "décider"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 }
 ]
 }
@@ -13403,13 +13410,6 @@
 "preferred_label": "Tibère"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "autorité"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2562,
@@ -13417,11 +13417,39 @@
 "preferred_label": "capacité"
 },
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "autorité"
+},
+{
 "id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.1963,
 "match_method": "canonical",
 "preferred_label": "buisson d'épines"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "manteau"
+},
+{
+"id": "realia:Crown.2",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "couronne"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "ronce"
 },
 {
 "id": "realia:Crown",
@@ -13438,27 +13466,6 @@
 "preferred_label": "acacia"
 },
 {
-"id": "realia:Crown.2",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "couronne"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "manteau"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "ronce"
-},
-{
 "id": "place:Gabbatha",
 "type": "place",
 "confidence": 0.1906,
@@ -13466,25 +13473,18 @@
 "preferred_label": "Gabbatha"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "loi"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "pécher"
 },
 {
 "id": "keyterm:Ought",
@@ -13499,6 +13499,13 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "sacrifice de la Pâque"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "crainte"
 },
 {
 "id": "realia:Palace",
@@ -13680,18 +13687,18 @@
 "preferred_label": "Pilate"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Écritures"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Écritures"
 },
 {
 "id": "realia:SourWine",
@@ -13729,13 +13736,6 @@
 "preferred_label": "Cléopas"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
 "id": "place:Golgotha",
 "type": "place",
 "confidence": 0.1821,
@@ -13743,18 +13743,18 @@
 "preferred_label": "Golgotha"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
 "id": "person:Marymagdalene",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Marie de Magdala"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "esprit"
 },
 {
 "id": "keyterm:Love",
@@ -13771,6 +13771,13 @@
 "preferred_label": "Prêtres"
 },
 {
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
+},
+{
 "id": "flora:Hyssop",
 "type": "flora",
 "confidence": 0.1364,
@@ -13778,18 +13785,18 @@
 "preferred_label": "hysope"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "tunique"
-},
-{
 "id": "realia:Lot",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "sort"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "tunique"
 }
 ]
 }
@@ -13915,18 +13922,18 @@
 ],
 "acai": [
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.45,
-"match_method": "canonical",
-"preferred_label": "Juifs"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.45,
 "match_method": "canonical",
 "preferred_label": "Jésus"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.45,
+"match_method": "canonical",
+"preferred_label": "Juifs"
 },
 {
 "id": "keyterm:Body.3",
@@ -13943,13 +13950,6 @@
 "preferred_label": "croix"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Écritures"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.275,
@@ -13962,6 +13962,13 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Pilate"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Écritures"
 },
 {
 "id": "realia:Aloes",
@@ -13999,11 +14006,32 @@
 "preferred_label": "Arimathée"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "faire arriver"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "sang"
 },
 {
 "id": "keyterm:Fear",
@@ -14020,13 +14048,6 @@
 "preferred_label": "vrai"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "rendre témoignage"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1875,
@@ -14034,18 +14055,11 @@
 "preferred_label": "sabbat"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "flora:Aloes",
+"type": "flora",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "sang"
+"preferred_label": "aloès"
 },
 {
 "id": "realia:Myrrh",
@@ -14053,13 +14067,6 @@
 "confidence": 0.1442,
 "match_method": "canonical",
 "preferred_label": "myrrhe"
-},
-{
-"id": "flora:Aloes",
-"type": "flora",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "aloès"
 },
 {
 "id": "realia:Spear",
@@ -14332,25 +14339,11 @@
 "preferred_label": "lin"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "semaine"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "amitié"
 },
 {
 "id": "keyterm:Body.3",
@@ -14360,11 +14353,11 @@
 "preferred_label": "corps"
 },
 {
-"id": "deity:Lord",
+"id": "deity:Angel",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Éternel"
+"preferred_label": "Un ange"
 },
 {
 "id": "keyterm:Scripture",
@@ -14374,11 +14367,25 @@
 "preferred_label": "Écritures"
 },
 {
-"id": "deity:Angel",
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "amitié"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "deity:Lord",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Un ange"
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:BandOfCloth",
@@ -14560,32 +14567,11 @@
 "preferred_label": "pécher"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "heureux"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "nom"
+"preferred_label": "symbole"
 },
 {
 "id": "group:Jews",
@@ -14595,25 +14581,18 @@
 "preferred_label": "Juifs"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "groupe de disciples"
-},
-{
-"id": "keyterm:Example",
+"id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "symbole"
+"preferred_label": "semaine"
 },
 {
-"id": "keyterm:Faithfulness",
+"id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "fidélité"
+"preferred_label": "être infidèle"
 },
 {
 "id": "keyterm:Life",
@@ -14623,11 +14602,46 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Week",
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "groupe de disciples"
+},
+{
+"id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "semaine"
+"preferred_label": "fidélité"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "crainte"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "heureux"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Saint-Esprit"
 },
 {
 "id": "keyterm:Forgive",
@@ -14635,13 +14649,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "pardonner"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "être infidèle"
 },
 {
 "id": "realia:Nail",
@@ -14809,18 +14816,18 @@
 "preferred_label": "épervier"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.2864,
-"match_method": "canonical",
-"preferred_label": "filet de pêche"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.2864,
 "match_method": "canonical",
 "preferred_label": "navire"
+},
+{
+"id": "realia:Fishnet",
+"type": "realia",
+"confidence": 0.2864,
+"match_method": "canonical",
+"preferred_label": "filet de pêche"
 },
 {
 "id": "person:Nathanael",
@@ -14830,25 +14837,11 @@
 "preferred_label": "Nathanaël"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
-"id": "person:Zebedee",
+"id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Zébédée"
+"preferred_label": "Thomas"
 },
 {
 "id": "place:Cana",
@@ -14858,11 +14851,18 @@
 "preferred_label": "Cana"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "mer de Galilée"
+},
+{
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "autorité"
+"preferred_label": "résurrection"
 },
 {
 "id": "place:Galilee",
@@ -14872,18 +14872,25 @@
 "preferred_label": "Galilée"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Love",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "mer de Galilée"
+"preferred_label": "amour"
 },
 {
-"id": "person:Thomas",
+"id": "person:Zebedee",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Thomas"
+"preferred_label": "Zébédée"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "autorité"
 },
 {
 "id": "realia:Cubit.2",
@@ -14988,18 +14995,18 @@
 "preferred_label": "amitié"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3727,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "amour"
 },
 {
 "id": "fauna:Lamb",
@@ -15009,25 +15016,11 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "certainement !"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "vrai"
+"preferred_label": "rendre témoignage"
 },
 {
 "id": "keyterm:Ability",
@@ -15037,6 +15030,27 @@
 "preferred_label": "capacité"
 },
 {
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "vrai"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "certainement !"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1909,
@@ -15044,11 +15058,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "rendre témoignage"
+"preferred_label": "chèvre"
 },
 {
 "id": "fauna:Flock",
@@ -15063,13 +15077,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "rouleau"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "chèvre"
 }
 ]
 }
