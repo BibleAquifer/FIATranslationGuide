@@ -64,20 +64,6 @@
 "preferred_label": "Грешить"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Ангел"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -92,11 +78,39 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Beloved",
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Ангел"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
+},
+{
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Возлюбленный"
+"preferred_label": "Подвергать испытанию"
+},
+{
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Назарет"
+},
+{
+"id": "keyterm:Straightness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Правота"
 },
 {
 "id": "place:Judea",
@@ -106,11 +120,25 @@
 "preferred_label": "Иудея"
 },
 {
-"id": "keyterm:Serve",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Служить"
+"preferred_label": "Прощать"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Исаия"
 },
 {
 "id": "place:Jerusalem",
@@ -134,46 +162,18 @@
 "preferred_label": "Галилея"
 },
 {
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Назарет"
-},
-{
-"id": "keyterm:Repent",
+"id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Покаяться"
+"preferred_label": "Возлюбленный"
 },
 {
-"id": "keyterm:Straightness",
+"id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Правота"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Исаия"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Подвергать испытанию"
+"preferred_label": "Служить"
 },
 {
 "id": "deity:Satan",
@@ -183,11 +183,11 @@
 "preferred_label": "Сатана"
 },
 {
-"id": "keyterm:Forgive",
+"id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Прощать"
+"preferred_label": "Покаяться"
 },
 {
 "id": "realia:Strap",
@@ -204,11 +204,32 @@
 "preferred_label": "Кожа"
 },
 {
+"id": "fauna:Dove",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "Голубь"
+},
+{
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "сумка"
+},
+{
 "id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "Верблюд"
+},
+{
+"id": "fauna:Bee",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "Пчела"
 },
 {
 "id": "fauna:Locust",
@@ -225,32 +246,11 @@
 "preferred_label": "пояс"
 },
 {
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "сумка"
-},
-{
-"id": "fauna:Bee",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "Пчела"
-},
-{
 "id": "realia:Sandal",
 "type": "realia",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "Сандалия"
-},
-{
-"id": "fauna:Dove",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "Голубь"
 }
 ]
 }
@@ -364,18 +364,11 @@
 "preferred_label": "закидная сеть"
 },
 {
-"id": "keyterm:HiredWorker",
-"type": "keyterm",
+"id": "place:GalileeSea",
+"type": "place",
 "confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "Наемник"
-},
-{
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
+"preferred_label": "Галилейское море"
 },
 {
 "id": "person:James",
@@ -385,6 +378,13 @@
 "preferred_label": "Иаков"
 },
 {
+"id": "keyterm:HiredWorker",
+"type": "keyterm",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Наемник"
+},
+{
 "id": "place:Galilee",
 "type": "place",
 "confidence": 0.2429,
@@ -392,25 +392,11 @@
 "preferred_label": "Галилея"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Proclaim",
+"type": "keyterm",
 "confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "Галилейское море"
-},
-{
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иоанн"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Провозглашать"
 },
 {
 "id": "keyterm:Kingdom",
@@ -420,18 +406,11 @@
 "preferred_label": "Царство"
 },
 {
-"id": "keyterm:Repent",
-"type": "keyterm",
+"id": "person:John.2",
+"type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Покаяться"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Верить"
+"preferred_label": "Иоанн"
 },
 {
 "id": "person:Andrew",
@@ -441,11 +420,32 @@
 "preferred_label": "Андрей"
 },
 {
+"id": "person:John",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иоанн"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Верить"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Пётр"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Покаяться"
 }
 ]
 }
@@ -510,11 +510,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Authority.2",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "Власть"
+"preferred_label": "Способность"
 },
 {
 "id": "person:Jesus.2",
@@ -524,11 +524,11 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Authority.2",
 "type": "keyterm",
 "confidence": 0.3125,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Власть"
 },
 {
 "id": "realia:Synagogue",
@@ -545,6 +545,27 @@
 "preferred_label": "Капернаум"
 },
 {
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Назарет"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Суббота"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Галилея"
+},
+{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -559,32 +580,11 @@
 "preferred_label": "святой"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Суббота"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Галилея"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Назарет"
 }
 ]
 }
@@ -649,13 +649,6 @@
 ],
 "acai": [
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "Служить"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.35,
@@ -663,18 +656,18 @@
 "preferred_label": "Пётр"
 },
 {
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.225,
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Служить"
 },
 {
-"id": "person:James",
-"type": "person",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Иаков"
+"preferred_label": "Демоны"
 },
 {
 "id": "person:Andrew",
@@ -691,11 +684,18 @@
 "preferred_label": "Быть одержимым бесами"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "person:James",
+"type": "person",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Демоны"
+"preferred_label": "Иаков"
+},
+{
+"id": "person:John.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Иоанн"
 },
 {
 "id": "realia:House",
@@ -885,34 +885,6 @@
 "preferred_label": "очищать"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Моисей"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "заразная кожная болезнь"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.225,
@@ -925,6 +897,34 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Просить"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Моисей"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "заразная кожная болезнь"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
 }
 ]
 }
@@ -1009,18 +1009,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Сердце"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "realia:Temple",
@@ -1044,25 +1044,18 @@
 "preferred_label": "Капернаум"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "слава"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Власть"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -1072,11 +1065,18 @@
 "preferred_label": "Дух"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Authority.2",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Власть"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Верить"
 },
 {
 "id": "realia:Housetop",
@@ -1145,6 +1145,20 @@
 "preferred_label": "Алфей"
 },
 {
+"id": "keyterm:TaxOffice",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Сбор пошлин"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Фарисеи"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.24,
@@ -1157,20 +1171,6 @@
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Быть (или являть себя) праведным"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Фарисеи"
-},
-{
-"id": "keyterm:TaxOffice",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Сбор пошлин"
 },
 {
 "id": "keyterm:Healthy",
@@ -1232,18 +1232,18 @@
 "preferred_label": "Фарисеи"
 },
 {
-"id": "person:John",
-"type": "person",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Иоанн"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Иисус"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Иоанн"
 },
 {
 "id": "realia:Patch",
@@ -1260,11 +1260,11 @@
 "preferred_label": "мех"
 },
 {
-"id": "realia:Wine",
+"id": "realia:Clothing",
 "type": "realia",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Вино"
+"preferred_label": "Одежда"
 },
 {
 "id": "realia:Must",
@@ -1274,11 +1274,11 @@
 "preferred_label": "Молодое вино"
 },
 {
-"id": "realia:Clothing",
+"id": "realia:Wine",
 "type": "realia",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Одежда"
+"preferred_label": "Вино"
 }
 ]
 }
@@ -1326,18 +1326,18 @@
 "preferred_label": "Фарисеи"
 },
 {
-"id": "group:Herodian",
-"type": "group",
-"confidence": 0.2042,
-"match_method": "canonical",
-"preferred_label": "Иродиане"
-},
-{
 "id": "person:Abiathar",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "Авиафар"
+},
+{
+"id": "group:Herodian",
+"type": "group",
+"confidence": 0.2042,
+"match_method": "canonical",
+"preferred_label": "Иродиане"
 },
 {
 "id": "keyterm:Disciple",
@@ -1347,11 +1347,18 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "keyterm:Life",
+"id": "person:David",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Давид"
+},
+{
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Жизнь"
+"preferred_label": "Сердце"
 },
 {
 "id": "keyterm:Serve",
@@ -1361,11 +1368,18 @@
 "preferred_label": "Служить"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Давид"
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Жизнь"
 },
 {
 "id": "keyterm:Salvation",
@@ -1375,18 +1389,11 @@
 "preferred_label": "Спасение"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Сердце"
+"preferred_label": "Пшеница"
 },
 {
 "id": "realia:Temple",
@@ -1401,13 +1408,6 @@
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "Зерно"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "Пшеница"
 },
 {
 "id": "realia:House",
@@ -1462,20 +1462,6 @@
 "preferred_label": "Идумея"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Повелевать"
-},
-{
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Иордан"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.225,
@@ -1490,25 +1476,11 @@
 "preferred_label": "Иудея"
 },
 {
-"id": "keyterm:Serve",
+"id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Служить"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Тир"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Повелевать"
 },
 {
 "id": "place:Galilee",
@@ -1518,11 +1490,39 @@
 "preferred_label": "Галилея"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
 "id": "place:Sidon",
 "type": "place",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Сидон"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Иордан"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Тир"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Служить"
 },
 {
 "id": "realia:Ship",
@@ -1577,25 +1577,18 @@
 "preferred_label": "Иоанн"
 },
 {
-"id": "person:James",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Иаков"
-},
-{
-"id": "person:James.2",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Иаков"
-},
-{
 "id": "person:Alphaeus",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "Алфей"
+},
+{
+"id": "person:James",
+"type": "person",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Иаков"
 },
 {
 "id": "group:Zealot",
@@ -1605,18 +1598,11 @@
 "preferred_label": "Зилоты"
 },
 {
-"id": "person:Matthew",
+"id": "person:James.2",
 "type": "person",
-"confidence": 0.2143,
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "Матфей"
-},
-{
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
+"preferred_label": "Иаков"
 },
 {
 "id": "person:Zebedee",
@@ -1624,62 +1610,6 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Зеведей"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Власть"
-},
-{
-"id": "person:Philip",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Филипп"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Андрей"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Демоны"
-},
-{
-"id": "person:Judas",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Пётр"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Способность"
 },
 {
 "id": "person:Simon.2",
@@ -1694,6 +1624,76 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Фома"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Андрей"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
+},
+{
+"id": "person:Matthew",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Матфей"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Демоны"
+},
+{
+"id": "person:Philip",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Филипп"
+},
+{
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Пётр"
+},
+{
+"id": "person:Judas",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иуда"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Власть"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иуда"
 }
 ]
 }
@@ -1755,25 +1755,11 @@
 "preferred_label": "дом"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "group:ReligiousOfficials",
-"type": "group",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Религиозные служители"
+"preferred_label": "вовеки"
 },
 {
 "id": "keyterm:Parable",
@@ -1783,11 +1769,18 @@
 "preferred_label": "притча"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Царство"
+"preferred_label": "Демоны"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
 },
 {
 "id": "deity:HolySpirit",
@@ -1797,25 +1790,32 @@
 "preferred_label": "Святой Дух"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "group:ReligiousOfficials",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Религиозные служители"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "вовеки"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Демоны"
 },
 {
 "id": "realia:Temple",
@@ -1856,20 +1856,6 @@
 "preferred_label": "притча"
 },
 {
-"id": "flora:Acacia",
-"type": "flora",
-"confidence": 0.185,
-"match_method": "canonical",
-"preferred_label": "Акация"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.185,
-"match_method": "canonical",
-"preferred_label": "Дереза"
-},
-{
 "id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.185,
@@ -1884,25 +1870,18 @@
 "preferred_label": "Терновник"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1725,
+"id": "flora:Boxthorn",
+"type": "flora",
+"confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Царство"
+"preferred_label": "Дереза"
 },
 {
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1725,
+"id": "flora:Acacia",
+"type": "flora",
+"confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Сатана"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
+"preferred_label": "Акация"
 },
 {
 "id": "keyterm:Ability",
@@ -1912,11 +1891,46 @@
 "preferred_label": "Способность"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "вовеки"
+},
+{
 "id": "keyterm:CauseOfJoy",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "повод для радости"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Просить"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Сатана"
 },
 {
 "id": "keyterm:Forgive",
@@ -1926,18 +1940,11 @@
 "preferred_label": "Прощать"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1725,
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "вовеки"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Просить"
+"preferred_label": "Корабль"
 },
 {
 "id": "fauna:Bird",
@@ -1952,13 +1959,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Петух"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Корабль"
 }
 ]
 }
@@ -1985,18 +1985,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Bed",
-"type": "realia",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "постель"
-},
-{
 "id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Подставка для светильника"
+},
+{
+"id": "realia:Bed",
+"type": "realia",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "постель"
 }
 ]
 }
@@ -2059,18 +2059,18 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Ячмень"
-},
-{
 "id": "flora:Grass",
 "type": "flora",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Трава"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Ячмень"
 },
 {
 "id": "keyterm:Disciple",
@@ -2087,18 +2087,18 @@
 "preferred_label": "Небо"
 },
 {
-"id": "flora:Mustard",
-"type": "flora",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Горчица"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1622,
 "match_method": "canonical",
 "preferred_label": "Пшеница"
+},
+{
+"id": "flora:Mustard",
+"type": "flora",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Горчица"
 },
 {
 "id": "realia:Sickle",
@@ -2154,11 +2154,11 @@
 "preferred_label": "Повелевать"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:BecomeStill",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Утихать"
 },
 {
 "id": "keyterm:Believe",
@@ -2168,11 +2168,11 @@
 "preferred_label": "Верить"
 },
 {
-"id": "keyterm:BecomeStill",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Утихать"
+"preferred_label": "Страх"
 },
 {
 "id": "realia:Cushion",
@@ -2250,18 +2250,18 @@
 "preferred_label": "Просить"
 },
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.33,
-"match_method": "canonical",
-"preferred_label": "Свинья"
-},
-{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.33,
 "match_method": "canonical",
 "preferred_label": "Шакал"
+},
+{
+"id": "fauna:Pig",
+"type": "fauna",
+"confidence": 0.33,
+"match_method": "canonical",
+"preferred_label": "Свинья"
 },
 {
 "id": "keyterm:DemonPossessed",
@@ -2306,13 +2306,6 @@
 "preferred_label": "Десятиградие"
 },
 {
-"id": "place:Gerasa",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "Гераса"
-},
-{
 "id": "deity:Legion",
 "type": "deity",
 "confidence": 0.1825,
@@ -2320,11 +2313,11 @@
 "preferred_label": "Легион"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1725,
+"id": "place:Gerasa",
+"type": "place",
+"confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Гераса"
 },
 {
 "id": "keyterm:Name",
@@ -2341,6 +2334,20 @@
 "preferred_label": "Провозглашать"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Страх"
+},
+{
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Поклоняться"
+},
+{
 "id": "keyterm:Mercy",
 "type": "keyterm",
 "confidence": 0.1725,
@@ -2353,13 +2360,6 @@
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "Власть"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Поклоняться"
 },
 {
 "id": "realia:Fetter",
@@ -2407,18 +2407,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.3464,
-"match_method": "canonical",
-"preferred_label": "Спасение"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
 "preferred_label": "Иисус"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.3464,
+"match_method": "canonical",
+"preferred_label": "Спасение"
 },
 {
 "id": "realia:Cloak",
@@ -2435,69 +2435,6 @@
 "preferred_label": "Иаир"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Быть учеником"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Миротворить"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Истина"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Группа учеников"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Кровь"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -2512,11 +2449,74 @@
 "preferred_label": "Просить"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Быть учеником"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Кровь"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Тело"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Группа учеников"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Истина"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Жизнь"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Верить"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Миротворить"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Имя"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Страх"
 },
 {
 "id": "realia:Ship",
@@ -2572,18 +2572,18 @@
 "preferred_label": "Синагога"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "person:John.2",
+"id": "person:Peter",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Пётр"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Иисус"
 },
 {
 "id": "keyterm:Believe",
@@ -2600,18 +2600,18 @@
 "preferred_label": "Иаков"
 },
 {
-"id": "person:Peter",
+"id": "person:John.2",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Пётр"
+"preferred_label": "Иоанн"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Страх"
 },
 {
 "id": "realia:Temple",
@@ -2659,13 +2659,6 @@
 "preferred_label": "Способность"
 },
 {
-"id": "keyterm:Disbelieve",
-"type": "keyterm",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Не верить"
-},
-{
 "id": "person:Jude",
 "type": "person",
 "confidence": 0.2583,
@@ -2687,6 +2680,13 @@
 "preferred_label": "Симон"
 },
 {
+"id": "keyterm:Disbelieve",
+"type": "keyterm",
+"confidence": 0.2583,
+"match_method": "canonical",
+"preferred_label": "Не верить"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.225,
@@ -2701,6 +2701,20 @@
 "preferred_label": "Иаков"
 },
 {
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Суббота"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
 "id": "person:Mary",
 "type": "person",
 "confidence": 0.225,
@@ -2713,20 +2727,6 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "Служить"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Иисус"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Суббота"
 },
 {
 "id": "realia:Synagogue",
@@ -2767,46 +2767,11 @@
 "preferred_label": "Не верить"
 },
 {
-"id": "keyterm:Repent",
-"type": "keyterm",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Покаяться"
-},
-{
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Служить"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "помазанный"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Власть"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Демоны"
 },
 {
 "id": "keyterm:BearWitness",
@@ -2816,25 +2781,46 @@
 "preferred_label": "Свидетельствовать"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Демоны"
+"preferred_label": "Способность"
 },
 {
-"id": "realia:Belt",
-"type": "realia",
-"confidence": 0.1463,
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "пояс"
+"preferred_label": "Служить"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1463,
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Разноцветная одежда"
+"preferred_label": "Власть"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "помазанный"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Покаяться"
 },
 {
 "id": "realia:Bag",
@@ -2844,18 +2830,25 @@
 "preferred_label": "сумка"
 },
 {
+"id": "realia:Belt",
+"type": "realia",
+"confidence": 0.1463,
+"match_method": "canonical",
+"preferred_label": "пояс"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1463,
+"match_method": "canonical",
+"preferred_label": "Оливковое масло"
+},
+{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.1463,
 "match_method": "canonical",
 "preferred_label": "Посох"
-},
-{
-"id": "realia:Sandal",
-"type": "realia",
-"confidence": 0.1463,
-"match_method": "canonical",
-"preferred_label": "Сандалия"
 },
 {
 "id": "realia:House",
@@ -2865,11 +2858,18 @@
 "preferred_label": "дом"
 },
 {
-"id": "realia:OliveOil",
+"id": "realia:Sandal",
 "type": "realia",
 "confidence": 0.1463,
 "match_method": "canonical",
-"preferred_label": "Оливковое масло"
+"preferred_label": "Сандалия"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1463,
+"match_method": "canonical",
+"preferred_label": "Разноцветная одежда"
 }
 ]
 }
@@ -2945,6 +2945,13 @@
 "preferred_label": "Темница"
 },
 {
+"id": "person:Philip.2",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Филипп"
+},
+{
 "id": "person:DaughterOfHerodias",
 "type": "person",
 "confidence": 0.1906,
@@ -2952,11 +2959,46 @@
 "preferred_label": "Дочь Иродиады"
 },
 {
-"id": "person:Philip.2",
-"type": "person",
-"confidence": 0.1906,
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Филипп"
+"preferred_label": "Клятва"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Быть (или являть себя) праведным"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
+"id": "keyterm:Haste",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Поспешность"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Быть учеником"
 },
 {
 "id": "group:GenericGroup",
@@ -2973,32 +3015,11 @@
 "preferred_label": "святой"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Baptist",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Илия"
+"preferred_label": "Креститель"
 },
 {
 "id": "place:Galilee",
@@ -3008,20 +3029,6 @@
 "preferred_label": "Галилея"
 },
 {
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Клятва"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Быть учеником"
-},
-{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -3029,32 +3036,25 @@
 "preferred_label": "Быть законным"
 },
 {
-"id": "keyterm:Baptist",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Креститель"
+"preferred_label": "Имя"
 },
 {
-"id": "keyterm:Haste",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Поспешность"
+"preferred_label": "Страх"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Быть (или являть себя) праведным"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Илия"
 },
 {
 "id": "realia:Grave",
@@ -3109,18 +3109,11 @@
 "preferred_label": "привязанность"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Группа учеников"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Небо"
 },
 {
 "id": "keyterm:Bless",
@@ -3130,11 +3123,18 @@
 "preferred_label": "Благословлять"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Небо"
+"preferred_label": "Иисус"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Группа учеников"
 },
 {
 "id": "realia:Basket",
@@ -3142,6 +3142,20 @@
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "корзина"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Коза"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Корабль"
 },
 {
 "id": "fauna:Flock",
@@ -3170,20 +3184,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Динарий"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Коза"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Корабль"
 }
 ]
 }
@@ -3238,11 +3238,11 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Просить"
 },
 {
 "id": "keyterm:CheerUp",
@@ -3252,11 +3252,11 @@
 "preferred_label": "Ободриться"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Спасение"
+"preferred_label": "Сердце"
 },
 {
 "id": "keyterm:Pray",
@@ -3266,18 +3266,18 @@
 "preferred_label": "молиться"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Сердце"
+"preferred_label": "Страх"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Просить"
+"preferred_label": "Спасение"
 },
 {
 "id": "realia:Bed",
@@ -3354,6 +3354,13 @@
 "preferred_label": "Учение"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Осквернение"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -3361,11 +3368,11 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "keyterm:Defilement",
+"id": "keyterm:Commandment",
 "type": "keyterm",
-"confidence": 0.3125,
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Осквернение"
+"preferred_label": "Заповедь"
 },
 {
 "id": "place:Jerusalem",
@@ -3382,25 +3389,11 @@
 "preferred_label": "Религиозные служители"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Жить"
-},
-{
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Исаия"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Пророчествовать"
+"preferred_label": "Иудеи"
 },
 {
 "id": "keyterm:Heart",
@@ -3410,11 +3403,11 @@
 "preferred_label": "Сердце"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:Live.3",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Крещение"
+"preferred_label": "Жить"
 },
 {
 "id": "deity:Lord",
@@ -3424,11 +3417,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Заповедь"
+"preferred_label": "Крещение"
 },
 {
 "id": "keyterm:Worship",
@@ -3438,11 +3431,18 @@
 "preferred_label": "Поклонение"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Иудеи"
+"preferred_label": "Пророчествовать"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Исаия"
 },
 {
 "id": "realia:Bed",
@@ -3491,18 +3491,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.38,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
 "id": "keyterm:Teaching",
 "type": "keyterm",
 "confidence": 0.38,
 "match_method": "canonical",
 "preferred_label": "Учение"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.38,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "place:Corban",
@@ -3512,11 +3512,11 @@
 "preferred_label": "храмовая сокровищница"
 },
 {
-"id": "person:Moses",
-"type": "person",
+"id": "keyterm:Commandment",
+"type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "Моисей"
+"preferred_label": "Заповедь"
 },
 {
 "id": "keyterm:Offering",
@@ -3526,11 +3526,11 @@
 "preferred_label": "Приношение"
 },
 {
-"id": "keyterm:Commandment",
-"type": "keyterm",
+"id": "person:Moses",
+"type": "person",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "Заповедь"
+"preferred_label": "Моисей"
 }
 ]
 }
@@ -3579,20 +3579,6 @@
 "preferred_label": "Сердце"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Быть учеником"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Блуд"
-},
-{
 "id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.195,
@@ -3605,6 +3591,20 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "притча"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Быть учеником"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Блуд"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -3681,13 +3681,6 @@
 "preferred_label": "Демоны"
 },
 {
-"id": "fauna:Dog",
-"type": "fauna",
-"confidence": 0.2686,
-"match_method": "canonical",
-"preferred_label": "Собака"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.2686,
@@ -3695,11 +3688,11 @@
 "preferred_label": "дом"
 },
 {
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.2429,
+"id": "fauna:Dog",
+"type": "fauna",
+"confidence": 0.2686,
 "match_method": "canonical",
-"preferred_label": "Греки"
+"preferred_label": "Собака"
 },
 {
 "id": "place:Phoenicia",
@@ -3709,13 +3702,6 @@
 "preferred_label": "Финикия"
 },
 {
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Тир"
-},
-{
 "id": "group:Phoenicia",
 "type": "group",
 "confidence": 0.2429,
@@ -3723,11 +3709,18 @@
 "preferred_label": "Сирофиникияне"
 },
 {
-"id": "person:Javan",
-"type": "person",
-"confidence": 0.2143,
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "Иаван"
+"preferred_label": "Тир"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Греки"
 },
 {
 "id": "keyterm:Honest",
@@ -3737,6 +3730,13 @@
 "preferred_label": "честный"
 },
 {
+"id": "person:Javan",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иаван"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -3744,18 +3744,18 @@
 "preferred_label": "Просить"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1543,
-"match_method": "canonical",
-"preferred_label": "Храм"
-},
-{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "постель"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "Храм"
 }
 ]
 }
@@ -3804,11 +3804,18 @@
 "preferred_label": "Сидон"
 },
 {
-"id": "keyterm:Proclaim",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Провозглашать"
+"preferred_label": "Просить"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Небо"
 },
 {
 "id": "place:Tyre",
@@ -3825,18 +3832,11 @@
 "preferred_label": "Галилейское море"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Просить"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Небо"
+"preferred_label": "Провозглашать"
 }
 ]
 }
@@ -3892,6 +3892,13 @@
 "preferred_label": "Группа учеников"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Просить"
+},
+{
 "id": "place:Magadan",
 "type": "place",
 "confidence": 0.195,
@@ -3913,11 +3920,11 @@
 "preferred_label": "Благословлять"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.195,
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Просить"
+"preferred_label": "Корабль"
 },
 {
 "id": "realia:Temple",
@@ -3927,11 +3934,11 @@
 "preferred_label": "Храм"
 },
 {
-"id": "fauna:Fish",
-"type": "fauna",
+"id": "realia:Basket",
+"type": "realia",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "Рыба"
+"preferred_label": "корзина"
 },
 {
 "id": "realia:House",
@@ -3941,18 +3948,11 @@
 "preferred_label": "дом"
 },
 {
-"id": "realia:Basket",
-"type": "realia",
+"id": "fauna:Fish",
+"type": "fauna",
 "confidence": 0.135,
 "match_method": "canonical",
-"preferred_label": "корзина"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.135,
-"match_method": "canonical",
-"preferred_label": "Корабль"
+"preferred_label": "Рыба"
 }
 ]
 }
@@ -4015,27 +4015,6 @@
 "preferred_label": "корзина"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Дух"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Сердце"
-},
-{
 "id": "person:Herod.2",
 "type": "person",
 "confidence": 0.1909,
@@ -4048,6 +4027,27 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Небо"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Сердце"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Дух"
 },
 {
 "id": "realia:Ship",
@@ -4170,18 +4170,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Baptist",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Креститель"
-},
-{
 "id": "place:CaesareaPhilippi",
 "type": "place",
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "Кесария Филиппова"
+},
+{
+"id": "keyterm:Baptist",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Креститель"
 },
 {
 "id": "keyterm:Disciple",
@@ -4191,20 +4191,6 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "Повелевать"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "Илия"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2625,
@@ -4212,11 +4198,25 @@
 "preferred_label": "Пётр"
 },
 {
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "Повелевать"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2625,
 "match_method": "canonical",
 "preferred_label": "Иоанн"
+},
+{
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "Илия"
 }
 ]
 }
@@ -4307,11 +4307,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Повелевать"
+"preferred_label": "Способность"
 },
 {
 "id": "keyterm:Disciple",
@@ -4328,11 +4328,11 @@
 "preferred_label": "Пётр"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Повелевать"
 },
 {
 "id": "keyterm:Think",
@@ -4342,13 +4342,6 @@
 "preferred_label": "Помышлять"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
 "id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.2,
@@ -4356,11 +4349,18 @@
 "preferred_label": "Благая весть"
 },
 {
-"id": "keyterm:Glory",
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Ангел"
+},
+{
+"id": "keyterm:Reject",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "слава"
+"preferred_label": "Отвергать"
 },
 {
 "id": "keyterm:Kingdom",
@@ -4368,6 +4368,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Царство"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "слава"
 },
 {
 "id": "keyterm:Holy",
@@ -4384,6 +4391,13 @@
 "preferred_label": "Быть неверным"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
 "id": "deity:Satan",
 "type": "deity",
 "confidence": 0.2,
@@ -4396,20 +4410,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Спасение"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Ангел"
-},
-{
-"id": "keyterm:Reject",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Отвергать"
 },
 {
 "id": "realia:Cross",
@@ -4479,6 +4479,13 @@
 "preferred_label": "Иисус"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Пётр"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.275,
@@ -4486,11 +4493,11 @@
 "preferred_label": "Моисей"
 },
 {
-"id": "person:Peter",
+"id": "person:James",
 "type": "person",
-"confidence": 0.275,
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Пётр"
+"preferred_label": "Иаков"
 },
 {
 "id": "keyterm:Beloved",
@@ -4507,11 +4514,11 @@
 "preferred_label": "Иоанн"
 },
 {
-"id": "person:James",
-"type": "person",
-"confidence": 0.1875,
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "Иаков"
+"preferred_label": "Одежда"
 },
 {
 "id": "realia:Tent",
@@ -4519,13 +4526,6 @@
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "Шатер"
-},
-{
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "Одежда"
 }
 ]
 }
@@ -4610,11 +4610,11 @@
 "preferred_label": "Верить"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
+"id": "keyterm:Affection",
+"type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Группа людей"
+"preferred_label": "привязанность"
 },
 {
 "id": "keyterm:Command",
@@ -4624,27 +4624,6 @@
 "preferred_label": "Повелевать"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Группа учеников"
-},
-{
-"id": "keyterm:Affection",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "привязанность"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "молиться"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -4652,11 +4631,32 @@
 "preferred_label": "Быть неверным"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Группа людей"
+},
+{
 "id": "keyterm:Disbelieve",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Не верить"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Группа учеников"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "молиться"
 },
 {
 "id": "realia:Temple",
@@ -4711,18 +4711,18 @@
 "preferred_label": "Имя"
 },
 {
-"id": "keyterm:Gehenna",
-"type": "keyterm",
-"confidence": 0.3143,
-"match_method": "canonical",
-"preferred_label": "геенна"
-},
-{
 "id": "place:Hell",
 "type": "place",
 "confidence": 0.3143,
 "match_method": "canonical",
 "preferred_label": "Ад"
+},
+{
+"id": "keyterm:Gehenna",
+"type": "keyterm",
+"confidence": 0.3143,
+"match_method": "canonical",
+"preferred_label": "геенна"
 },
 {
 "id": "person:Jesus.2",
@@ -4739,18 +4739,11 @@
 "preferred_label": "Жизнь"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Царство"
 },
 {
 "id": "place:Capernaum",
@@ -4760,48 +4753,6 @@
 "preferred_label": "Капернаум"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "keyterm:AtPeace",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Быть в мире"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Галилея"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Быть учеником"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1714,
@@ -4809,11 +4760,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "person:John.2",
+"type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "Демоны"
+"preferred_label": "Иоанн"
 },
 {
 "id": "keyterm:Ability",
@@ -4823,11 +4774,60 @@
 "preferred_label": "Способность"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Быть учеником"
+},
+{
 "id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "Слово"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Галилея"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Верить"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Страх"
+},
+{
+"id": "keyterm:AtPeace",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Быть в мире"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Демоны"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
 },
 {
 "id": "fauna:Maggot",
@@ -4896,18 +4896,25 @@
 "preferred_label": "Иудея"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Иордан"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Быть учеником"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Заповедь"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Тело"
 },
 {
 "id": "keyterm:Command",
@@ -4924,11 +4931,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Заповедь"
+"preferred_label": "Быть законным"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Иордан"
 },
 {
 "id": "deity:Lord",
@@ -4943,20 +4957,6 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Ожесточение сердца"
-},
-{
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Быть законным"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Тело"
 },
 {
 "id": "realia:House",
@@ -5025,20 +5025,6 @@
 "preferred_label": "вовеки"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "person:RichYoungRuler",
-"type": "person",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "Богатый юноша"
-},
-{
 "id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -5051,6 +5037,20 @@
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "Жизнь"
+},
+{
+"id": "person:RichYoungRuler",
+"type": "person",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "Богатый юноша"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
 },
 {
 "id": "realia:House",
@@ -5067,11 +5067,18 @@
 "preferred_label": "Повелевать"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Благая весть"
+"preferred_label": "Небо"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Способность"
 },
 {
 "id": "keyterm:Commandment",
@@ -5079,13 +5086,6 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Заповедь"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Небо"
 },
 {
 "id": "keyterm:Bless",
@@ -5102,13 +5102,6 @@
 "preferred_label": "Любовь"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Блуд"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -5116,18 +5109,25 @@
 "preferred_label": "Спасение"
 },
 {
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Блуд"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Благая весть"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Пётр"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Способность"
 },
 {
 "id": "realia:Needle",
@@ -5189,11 +5189,11 @@
 "preferred_label": "Иерусалим"
 },
 {
-"id": "person:John.2",
-"type": "person",
+"id": "group:Gentile",
+"type": "group",
 "confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Язычники"
 },
 {
 "id": "keyterm:Baptism",
@@ -5203,11 +5203,11 @@
 "preferred_label": "Крещение"
 },
 {
-"id": "group:Gentile",
-"type": "group",
+"id": "person:John.2",
+"type": "person",
 "confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "Язычники"
+"preferred_label": "Иоанн"
 },
 {
 "id": "keyterm:Condemn",
@@ -5217,25 +5217,11 @@
 "preferred_label": "Осуждать"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Зеведей"
+"preferred_label": "слава"
 },
 {
 "id": "keyterm:Serve",
@@ -5245,11 +5231,11 @@
 "preferred_label": "Служить"
 },
 {
-"id": "keyterm:Ransom",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Выкуп"
+"preferred_label": "Жизнь"
 },
 {
 "id": "keyterm:Authority.2",
@@ -5259,11 +5245,25 @@
 "preferred_label": "Власть"
 },
 {
-"id": "keyterm:Glory",
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Зеведей"
+},
+{
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "слава"
+"preferred_label": "Страх"
+},
+{
+"id": "keyterm:Ransom",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Выкуп"
 }
 ]
 }
@@ -5297,18 +5297,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Группа людей"
-},
-{
 "id": "keyterm:Mercy",
 "type": "keyterm",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "Милость"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Группа людей"
 },
 {
 "id": "person:David",
@@ -5318,18 +5318,18 @@
 "preferred_label": "Давид"
 },
 {
-"id": "person:Timaeus",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Тимей"
-},
-{
 "id": "person:Bartimaeus",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "Вартимей"
+},
+{
+"id": "person:Timaeus",
+"type": "person",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Тимей"
 },
 {
 "id": "keyterm:Disciple",
@@ -5339,11 +5339,25 @@
 "preferred_label": "Быть учеником"
 },
 {
+"id": "keyterm:CheerUp",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Ободриться"
+},
+{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Повелевать"
+},
+{
+"id": "place:Jericho",
+"type": "place",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иерихон"
 },
 {
 "id": "keyterm:Believe",
@@ -5358,20 +5372,6 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Спасение"
-},
-{
-"id": "keyterm:CheerUp",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Ободриться"
-},
-{
-"id": "place:Jericho",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иерихон"
 },
 {
 "id": "realia:Cloak",
@@ -5419,13 +5419,6 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "place:Bethany",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Вифания"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.3,
@@ -5440,11 +5433,11 @@
 "preferred_label": "Осанна"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2818,
+"id": "place:Bethany",
+"type": "place",
+"confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Группа людей"
+"preferred_label": "Вифания"
 },
 {
 "id": "keyterm:Bless",
@@ -5452,6 +5445,13 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "Благословлять"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Группа людей"
 },
 {
 "id": "realia:Cloak",
@@ -5468,6 +5468,13 @@
 "preferred_label": "Виффагия"
 },
 {
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Высота"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -5475,25 +5482,11 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Царство"
-},
-{
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Высота"
 },
 {
 "id": "person:David",
@@ -5508,6 +5501,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Имя"
 },
 {
 "id": "flora:Rush",
@@ -5555,18 +5555,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "молиться"
-},
-{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "Верить"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "молиться"
 },
 {
 "id": "realia:Temple",
@@ -5590,34 +5590,6 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Сердце"
-},
-{
-"id": "keyterm:Discern",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Различать"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.18,
@@ -5632,11 +5604,11 @@
 "preferred_label": "Небо"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Истинно!"
+"preferred_label": "Иисус"
 },
 {
 "id": "keyterm:Disciple",
@@ -5646,6 +5618,13 @@
 "preferred_label": "Быть учеником"
 },
 {
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Сердце"
+},
+{
 "id": "place:Bethany",
 "type": "place",
 "confidence": 0.18,
@@ -5653,11 +5632,25 @@
 "preferred_label": "Вифания"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Иерусалим"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Страх"
+},
+{
+"id": "keyterm:Discern",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Различать"
 },
 {
 "id": "person:Peter",
@@ -5665,6 +5658,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Пётр"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
 },
 {
 "id": "keyterm:Forgive",
@@ -5681,18 +5681,18 @@
 "preferred_label": "седалище"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
 "id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Голубь"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "дом"
 }
 ]
 }
@@ -5769,6 +5769,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.4429,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
 "id": "keyterm:Authority.2",
 "type": "keyterm",
 "confidence": 0.4429,
@@ -5776,11 +5783,11 @@
 "preferred_label": "Власть"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Heaven",
 "type": "keyterm",
-"confidence": 0.4429,
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Небо"
 },
 {
 "id": "person:Jesus.2",
@@ -5797,18 +5804,11 @@
 "preferred_label": "Иоанн"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Baptism",
 "type": "keyterm",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Небо"
-},
-{
-"id": "group:GenericPriests",
-"type": "group",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Священники"
+"preferred_label": "Крещение"
 },
 {
 "id": "place:Jerusalem",
@@ -5818,6 +5818,13 @@
 "preferred_label": "Иерусалим"
 },
 {
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Старейшины"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2143,
@@ -5825,11 +5832,11 @@
 "preferred_label": "Религиозные служители"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "group:GenericPriests",
+"type": "group",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Священники"
 },
 {
 "id": "keyterm:Believe",
@@ -5839,18 +5846,11 @@
 "preferred_label": "Верить"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Крещение"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Старейшины"
+"preferred_label": "Страх"
 },
 {
 "id": "realia:Temple",
@@ -5905,18 +5905,11 @@
 "preferred_label": "Отвергать"
 },
 {
-"id": "keyterm:Beloved",
+"id": "keyterm:Empty",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Возлюбленный"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Тщетный"
 },
 {
 "id": "keyterm:Scripture",
@@ -5926,6 +5919,13 @@
 "preferred_label": "Писание"
 },
 {
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Возлюбленный"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1875,
@@ -5933,11 +5933,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Empty",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Тщетный"
+"preferred_label": "Страх"
 },
 {
 "id": "realia:Cornerstone",
@@ -5947,20 +5947,6 @@
 "preferred_label": "Краеугольный камень"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "Точило"
-},
-{
-"id": "realia:Watch-tower",
-"type": "realia",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "Сторожевая башня"
-},
-{
 "id": "realia:ThornHedge",
 "type": "realia",
 "confidence": 0.1275,
@@ -5968,11 +5954,25 @@
 "preferred_label": "Терновая изгородь"
 },
 {
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "Точило"
+},
+{
 "id": "realia:Tower",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "Башня"
+},
+{
+"id": "realia:Watch-tower",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "Сторожевая башня"
 }
 ]
 }
@@ -6020,32 +6020,11 @@
 "preferred_label": "Иродиане"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Истина"
-},
-{
-"id": "keyterm:TheWay",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Путь"
-},
-{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Фарисеи"
-},
-{
-"id": "keyterm:PollTax",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Подушный налог"
 },
 {
 "id": "keyterm:True",
@@ -6062,11 +6041,32 @@
 "preferred_label": "Иисус"
 },
 {
+"id": "keyterm:PollTax",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Подушный налог"
+},
+{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Быть законным"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Истина"
+},
+{
+"id": "keyterm:TheWay",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Путь"
 },
 {
 "id": "keyterm:Hypocrisy",
@@ -6150,39 +6150,11 @@
 "preferred_label": "Моисей"
 },
 {
-"id": "person:Isaac",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Исаак"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Авраам"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Писание"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Израиль"
 },
 {
 "id": "keyterm:Ability",
@@ -6192,11 +6164,11 @@
 "preferred_label": "Способность"
 },
 {
-"id": "person:Israel",
+"id": "person:Abraham",
 "type": "person",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Израиль"
+"preferred_label": "Авраам"
 },
 {
 "id": "group:Sadducee",
@@ -6206,13 +6178,6 @@
 "preferred_label": "Саддукеи"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Небо"
-},
-{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.195,
@@ -6220,11 +6185,39 @@
 "preferred_label": "Ангел"
 },
 {
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.135,
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Дереза"
+"preferred_label": "Небо"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Писание"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Исаак"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Жизнь"
 },
 {
 "id": "flora:Brier",
@@ -6232,6 +6225,13 @@
 "confidence": 0.135,
 "match_method": "canonical",
 "preferred_label": "Терновник"
+},
+{
+"id": "flora:Boxthorn",
+"type": "flora",
+"confidence": 0.135,
+"match_method": "canonical",
+"preferred_label": "Дереза"
 }
 ]
 }
@@ -6301,11 +6301,11 @@
 "preferred_label": "Священник"
 },
 {
-"id": "person:Scribe",
-"type": "person",
+"id": "keyterm:Commandment",
+"type": "keyterm",
 "confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "Книжник"
+"preferred_label": "Заповедь"
 },
 {
 "id": "person:Jesus.2",
@@ -6315,13 +6315,6 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Заповедь"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.3286,
@@ -6329,18 +6322,18 @@
 "preferred_label": "Сердце"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2143,
+"id": "person:Scribe",
+"type": "person",
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "Истина"
+"preferred_label": "Книжник"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Царство"
+"preferred_label": "Израиль"
 },
 {
 "id": "keyterm:Mind.2",
@@ -6357,11 +6350,18 @@
 "preferred_label": "Приношение"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Израиль"
+"preferred_label": "Царство"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Истина"
 }
 ]
 }
@@ -6424,18 +6424,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Святой Дух"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "realia:Temple",
@@ -6491,18 +6491,18 @@
 "preferred_label": "Сокровищница"
 },
 {
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Суд"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Быть учеником"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
 },
 {
 "id": "keyterm:DailyLife",
@@ -6512,18 +6512,18 @@
 "preferred_label": "повседневная жизнь"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "молиться"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Суд"
 },
 {
 "id": "realia:Quadrans",
@@ -6540,18 +6540,18 @@
 "preferred_label": "Лепта"
 },
 {
-"id": "realia:Synagogue",
-"type": "realia",
-"confidence": 0.1543,
-"match_method": "canonical",
-"preferred_label": "Синагога"
-},
-{
 "id": "realia:Cloak",
 "type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "плащ"
+},
+{
+"id": "realia:Synagogue",
+"type": "realia",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "Синагога"
 }
 ]
 }
@@ -6592,13 +6592,6 @@
 "preferred_label": "Храм"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -6606,32 +6599,18 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "person:John.2",
-"type": "person",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Иоанн"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Группа учеников"
-},
-{
 "id": "person:James",
 "type": "person",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Иаков"
+},
+{
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Пётр"
 },
 {
 "id": "keyterm:Example",
@@ -6648,11 +6627,32 @@
 "preferred_label": "Андрей"
 },
 {
-"id": "person:Peter",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Группа учеников"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Имя"
+},
+{
+"id": "person:John.2",
 "type": "person",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Пётр"
+"preferred_label": "Иоанн"
 },
 {
 "id": "flora:OliveTree",
@@ -6722,18 +6722,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Избранный"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Избранный"
 },
 {
 "id": "keyterm:Salvation",
@@ -6743,20 +6743,6 @@
 "preferred_label": "Спасение"
 },
 {
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Иудея"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Святой Дух"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.18,
@@ -6764,11 +6750,60 @@
 "preferred_label": "Свидетельствовать"
 },
 {
-"id": "keyterm:Pray",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Иудея"
+},
+{
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "молиться"
+"preferred_label": "Символ"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Тело"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "keyterm:AbominationOfDesolation",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Мерзость запустения"
+},
+{
+"id": "keyterm:Portent",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Знамение"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Благая весть"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Верить"
 },
 {
 "id": "keyterm:Name",
@@ -6785,53 +6820,11 @@
 "preferred_label": "Провозглашать"
 },
 {
-"id": "keyterm:GoodNews",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Благая весть"
-},
-{
-"id": "keyterm:Portent",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Знамение"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Символ"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Иисус"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Тело"
-},
-{
-"id": "keyterm:AbominationOfDesolation",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Мерзость запустения"
+"preferred_label": "Святой Дух"
 },
 {
 "id": "keyterm:Disaster",
@@ -6839,6 +6832,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Бедствие"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "молиться"
 },
 {
 "id": "realia:House",
@@ -6915,32 +6915,11 @@
 "preferred_label": "Небо"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
 "id": "keyterm:Parable",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "притча"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "слава"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Избранный"
 },
 {
 "id": "keyterm:Ability",
@@ -6955,6 +6934,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Ангел"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "слава"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Избранный"
 },
 {
 "id": "flora:Fig",
@@ -7024,6 +7024,27 @@
 "preferred_label": "дом"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Небо"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Ангел"
+},
+{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.225,
@@ -7043,27 +7064,6 @@
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Способность"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Ангел"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Небо"
 }
 ]
 }
@@ -7154,60 +7154,11 @@
 "preferred_label": "Симон"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Благая весть"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "чистый"
-},
-{
-"id": "keyterm:Passover",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Пасха"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Группа учеников"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Иисус"
 },
 {
 "id": "keyterm:Body.3",
@@ -7217,11 +7168,11 @@
 "preferred_label": "Тело"
 },
 {
-"id": "keyterm:Promise",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "обетование"
+"preferred_label": "Иисус"
 },
 {
 "id": "keyterm:Ability",
@@ -7229,6 +7180,62 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Способность"
+},
+{
+"id": "keyterm:Promise",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "обетование"
+},
+{
+"id": "keyterm:Passover",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Пасха"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Благая весть"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Группа учеников"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Иуда"
+},
+{
+"id": "realia:AlabasterJar",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "Алавастровый сосуд"
 },
 {
 "id": "flora:Nard",
@@ -7245,11 +7252,11 @@
 "preferred_label": "Нардовое миро"
 },
 {
-"id": "realia:AlabasterJar",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.1491,
+"confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Алавастровый сосуд"
+"preferred_label": "дом"
 },
 {
 "id": "realia:Denarius",
@@ -7257,13 +7264,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "Динарий"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "дом"
 }
 ]
 }
@@ -7363,11 +7363,11 @@
 "preferred_label": "Кровь"
 },
 {
-"id": "keyterm:Kingdom",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Царство"
+"preferred_label": "Тело"
 },
 {
 "id": "person:Jesus.2",
@@ -7377,25 +7377,18 @@
 "preferred_label": "Иисус"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Благословлять"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Тело"
 },
 {
 "id": "keyterm:Covenant",
@@ -7405,6 +7398,20 @@
 "preferred_label": "Завет"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Благословлять"
+},
+{
 "id": "keyterm:Disaster",
 "type": "keyterm",
 "confidence": 0.18,
@@ -7412,11 +7419,11 @@
 "preferred_label": "Бедствие"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
+"id": "realia:UpstairsRoom",
+"type": "realia",
+"confidence": 0.1333,
 "match_method": "canonical",
-"preferred_label": "Приношение"
+"preferred_label": "Горница"
 },
 {
 "id": "realia:GuestRoom",
@@ -7426,11 +7433,18 @@
 "preferred_label": "комната для гостей"
 },
 {
-"id": "realia:UpstairsRoom",
+"id": "realia:ClayJar",
 "type": "realia",
-"confidence": 0.1333,
+"confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Горница"
+"preferred_label": "глиняный кувшин"
+},
+{
+"id": "realia:Bowl.2",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "блюдо"
 },
 {
 "id": "flora:OliveTree",
@@ -7452,20 +7466,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Ягненок"
-},
-{
-"id": "realia:ClayJar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "глиняный кувшин"
-},
-{
-"id": "realia:Bowl.2",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "блюдо"
 }
 ]
 }
@@ -7514,11 +7514,11 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
+"id": "person:Peter",
+"type": "person",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "Истинно!"
+"preferred_label": "Пётр"
 },
 {
 "id": "keyterm:Resurrection",
@@ -7528,18 +7528,25 @@
 "preferred_label": "Воскресение"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Пётр"
-},
-{
 "id": "place:Galilee",
 "type": "place",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "Галилея"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Коза"
 },
 {
 "id": "fauna:Flock",
@@ -7554,13 +7561,6 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Ягненок"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Коза"
 },
 {
 "id": "fauna:Rooster",
@@ -7630,13 +7630,6 @@
 "preferred_label": "Гефсимания"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -7644,18 +7637,25 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "person:John.2",
-"type": "person",
+"id": "keyterm:PutToTheTest",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Иоанн"
+"preferred_label": "Подвергать испытанию"
 },
 {
-"id": "person:James",
-"type": "person",
+"id": "keyterm:Body.3",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Иаков"
+"preferred_label": "Тело"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Имя"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -7672,18 +7672,18 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
+"id": "person:James",
+"type": "person",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Тело"
+"preferred_label": "Иаков"
 },
 {
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
+"id": "person:John.2",
+"type": "person",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Подвергать испытанию"
+"preferred_label": "Иоанн"
 },
 {
 "id": "flora:OliveTree",
@@ -7739,18 +7739,11 @@
 "preferred_label": "Лён"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "исполнять"
-},
-{
-"id": "person:Judas.2",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Иуда"
+"preferred_label": "Иисус"
 },
 {
 "id": "keyterm:Scripture",
@@ -7760,11 +7753,18 @@
 "preferred_label": "Писание"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Judas.2",
 "type": "person",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Иуда"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "исполнять"
 },
 {
 "id": "realia:Temple",
@@ -7834,32 +7834,11 @@
 "preferred_label": "Свидетельствовать"
 },
 {
-"id": "keyterm:Witness",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Свидетельство"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Осуждать"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Пророчествовать"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Пётр"
+"preferred_label": "Способность"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -7869,11 +7848,18 @@
 "preferred_label": "хулить"
 },
 {
-"id": "keyterm:Ability",
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Пётр"
+},
+{
+"id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Осуждать"
 },
 {
 "id": "keyterm:Heaven",
@@ -7881,6 +7867,27 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Небо"
+},
+{
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Свидетельство"
+},
+{
+"id": "keyterm:Speak",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Пророчествовать"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "Одежда"
 },
 {
 "id": "realia:Temple",
@@ -7895,13 +7902,6 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "Двор"
-},
-{
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "Одежда"
 }
 ]
 }
@@ -7964,6 +7964,13 @@
 "preferred_label": "Петух"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Слово"
+},
+{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -7978,13 +7985,6 @@
 "preferred_label": "Галилеяне"
 },
 {
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Галилея"
-},
-{
 "id": "place:Nazareth",
 "type": "place",
 "confidence": 0.2143,
@@ -7992,11 +7992,11 @@
 "preferred_label": "Назарет"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
+"id": "place:Galilee",
+"type": "place",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Слово"
+"preferred_label": "Галилея"
 },
 {
 "id": "realia:Entrance",
@@ -8175,6 +8175,13 @@
 "preferred_label": "Голгофа"
 },
 {
+"id": "place:Cyrene",
+"type": "place",
+"confidence": 0.1882,
+"match_method": "canonical",
+"preferred_label": "Киринея"
+},
+{
 "id": "person:Rufus",
 "type": "person",
 "confidence": 0.1882,
@@ -8189,18 +8196,46 @@
 "preferred_label": "Александр"
 },
 {
-"id": "place:Cyrene",
-"type": "place",
-"confidence": 0.1882,
-"match_method": "canonical",
-"preferred_label": "Киринея"
-},
-{
 "id": "person:Simon.5",
 "type": "person",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Симон"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "group:ReligiousOfficials",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Религиозные служители"
+},
+{
+"id": "group:GenericPriests",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Священники"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Израиль"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Верить"
 },
 {
 "id": "keyterm:Blaspheme",
@@ -8224,53 +8259,11 @@
 "preferred_label": "Старейшины"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Иисус"
-},
-{
-"id": "group:GenericPriests",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Священники"
-},
-{
-"id": "group:ReligiousOfficials",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Религиозные служители"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
 "id": "flora:Myrrh",
 "type": "flora",
 "confidence": 0.1282,
 "match_method": "canonical",
 "preferred_label": "Смирна"
-},
-{
-"id": "realia:Palace",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "Дворец"
 },
 {
 "id": "realia:MyrrhedWine",
@@ -8280,11 +8273,11 @@
 "preferred_label": "Вино со смирной"
 },
 {
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1165,
+"id": "realia:Palace",
+"type": "realia",
+"confidence": 0.1282,
 "match_method": "canonical",
-"preferred_label": "Дереза"
+"preferred_label": "Дворец"
 },
 {
 "id": "flora:Reed",
@@ -8294,13 +8287,6 @@
 "preferred_label": "Трость"
 },
 {
-"id": "realia:Crown",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "корона"
-},
-{
 "id": "realia:Courtyard",
 "type": "realia",
 "confidence": 0.1165,
@@ -8308,25 +8294,18 @@
 "preferred_label": "Двор"
 },
 {
-"id": "realia:Lot",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Жребий"
-},
-{
-"id": "flora:Acacia",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Акация"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "венец"
+},
+{
+"id": "realia:Lot",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Жребий"
 },
 {
 "id": "realia:Temple",
@@ -8341,6 +8320,27 @@
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "Терновник"
+},
+{
+"id": "realia:Crown",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "корона"
+},
+{
+"id": "flora:Boxthorn",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Дереза"
+},
+{
+"id": "flora:Acacia",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Акация"
 }
 ]
 }
@@ -8375,18 +8375,18 @@
 ],
 "acai": [
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Илия"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "Иисус"
+},
+{
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Илия"
 },
 {
 "id": "person:Centurion.3",
@@ -8396,18 +8396,18 @@
 "preferred_label": "Сотник при распятии"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Группа людей"
-},
-{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Истинный"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Группа людей"
 },
 {
 "id": "deity:Lord",
@@ -8417,13 +8417,6 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1543,
-"match_method": "canonical",
-"preferred_label": "Храм"
-},
-{
 "id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.1543,
@@ -8431,11 +8424,11 @@
 "preferred_label": "Завеса"
 },
 {
-"id": "flora:Reed",
-"type": "flora",
+"id": "realia:Temple",
+"type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "Трость"
+"preferred_label": "Храм"
 },
 {
 "id": "realia:SourWine",
@@ -8443,6 +8436,13 @@
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "уксус"
+},
+{
+"id": "flora:Reed",
+"type": "flora",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "Трость"
 }
 ]
 }
@@ -8477,18 +8477,18 @@
 ],
 "acai": [
 {
-"id": "person:Joseph.6",
-"type": "person",
-"confidence": 0.3375,
-"match_method": "canonical",
-"preferred_label": "Иосиф"
-},
-{
 "id": "person:Mary.2",
 "type": "person",
 "confidence": 0.3375,
 "match_method": "canonical",
 "preferred_label": "Мария"
+},
+{
+"id": "person:Joseph.6",
+"type": "person",
+"confidence": 0.3375,
+"match_method": "canonical",
+"preferred_label": "Иосиф"
 },
 {
 "id": "person:Marymagdalene",
@@ -8512,6 +8512,13 @@
 "preferred_label": "Иаков"
 },
 {
+"id": "person:Joseph.5",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Иосиф"
+},
+{
 "id": "person:Salome",
 "type": "person",
 "confidence": 0.2313,
@@ -8526,60 +8533,11 @@
 "preferred_label": "Иосиф"
 },
 {
-"id": "person:Joseph.5",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Иосиф"
-},
-{
 "id": "place:Arimathea",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "Аримафея"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Служить"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Галилея"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Иисус"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "keyterm:Body.3",
@@ -8589,6 +8547,20 @@
 "preferred_label": "Тело"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
 "id": "keyterm:DayBeforeTheSabbath",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -8596,11 +8568,32 @@
 "preferred_label": "день перед субботой"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1463,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "могила"
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Галилея"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Служить"
 },
 {
 "id": "realia:Linen",
@@ -8608,6 +8601,13 @@
 "confidence": 0.1463,
 "match_method": "canonical",
 "preferred_label": "Лён"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1463,
+"match_method": "canonical",
+"preferred_label": "могила"
 }
 ]
 }
@@ -8663,11 +8663,11 @@
 "preferred_label": "могила"
 },
 {
-"id": "group:Angels",
-"type": "group",
+"id": "person:Mary.2",
+"type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Ангелы"
+"preferred_label": "Мария"
 },
 {
 "id": "person:Salome",
@@ -8677,81 +8677,11 @@
 "preferred_label": "Саломия"
 },
 {
-"id": "person:Mary.2",
-"type": "person",
+"id": "group:Angels",
+"type": "group",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Мария"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Повелевать"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "keyterm:Imperishable",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Нетленный"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Суббота"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Галилея"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Назарет"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Быть учеником"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
-"id": "person:James.3",
-"type": "person",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Иаков"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Иисус"
+"preferred_label": "Ангелы"
 },
 {
 "id": "person:Marymagdalene",
@@ -8761,18 +8691,53 @@
 "preferred_label": "Мария Магдалина"
 },
 {
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Назарет"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Повелевать"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Быть учеником"
+},
+{
+"id": "person:James.3",
+"type": "person",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Иаков"
+},
+{
+"id": "keyterm:Week",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Неделя"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Воскресение"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "помазанный"
 },
 {
 "id": "keyterm:Salvation",
@@ -8782,6 +8747,27 @@
 "preferred_label": "Спасение"
 },
 {
+"id": "keyterm:Imperishable",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Нетленный"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Галилея"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Страх"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2063,
@@ -8789,11 +8775,25 @@
 "preferred_label": "Пётр"
 },
 {
-"id": "keyterm:Week",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Неделя"
+"preferred_label": "Суббота"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Истинно!"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "помазанный"
 },
 {
 "id": "realia:Aloes",
@@ -8884,13 +8884,6 @@
 "preferred_label": "Не верить"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Провозглашать"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.275,
@@ -8905,46 +8898,18 @@
 "preferred_label": "Иисус"
 },
 {
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Провозглашать"
+},
+{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Демоны"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Осуждать"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Благая весть"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Небо"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "person:Marymagdalene",
@@ -8954,6 +8919,13 @@
 "preferred_label": "Мария Магдалина"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Небо"
+},
+{
 "id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.1875,
@@ -8961,11 +8933,39 @@
 "preferred_label": "Крещение"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "keyterm:Week",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Неделя"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Воскресение"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Осуждать"
 },
 {
 "id": "keyterm:Life",
@@ -8982,18 +8982,18 @@
 "preferred_label": "Спасение"
 },
 {
-"id": "keyterm:Week",
+"id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Неделя"
+"preferred_label": "Благая весть"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Имя"
 },
 {
 "id": "keyterm:Hardheartedness",

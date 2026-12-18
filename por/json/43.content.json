@@ -145,11 +145,18 @@
 "preferred_label": "Favor"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "corpo"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "João"
 },
 {
 "id": "keyterm:Truth",
@@ -166,25 +173,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "corpo"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "João"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
+"preferred_label": "nome"
 },
 {
 "id": "keyterm:Law",
@@ -194,11 +187,11 @@
 "preferred_label": "Lei"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:True",
 "type": "keyterm",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "glória"
+"preferred_label": "verdadeiro"
 },
 {
 "id": "keyterm:Blood",
@@ -215,18 +208,25 @@
 "preferred_label": "Moisés"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "autoridade"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "autoridade"
 }
 ]
 }
@@ -345,11 +345,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "batismo"
+"preferred_label": "rogar"
 },
 {
 "id": "person:John",
@@ -359,18 +359,11 @@
 "preferred_label": "João"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "rogar"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Elias"
+"preferred_label": "batismo"
 },
 {
 "id": "person:Jesus.2",
@@ -380,6 +373,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Elias"
+},
+{
 "id": "place:Bethany.2",
 "type": "place",
 "confidence": 0.215,
@@ -387,11 +387,11 @@
 "preferred_label": "Betânia"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Rio Jordão"
+"preferred_label": "dar testemunho"
 },
 {
 "id": "place:Jerusalem",
@@ -429,18 +429,18 @@
 "preferred_label": "judeus"
 },
 {
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Rio Jordão"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "dar testemunho"
 },
 {
 "id": "person:Isaiah",
@@ -538,11 +538,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "batismo"
+"preferred_label": "dar testemunho"
 },
 {
 "id": "deity:HolySpirit",
@@ -552,46 +552,11 @@
 "preferred_label": "Espírito Santo"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "João"
+"preferred_label": "batismo"
 },
 {
 "id": "person:Israel",
@@ -601,11 +566,46 @@
 "preferred_label": "Israel"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "céu"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "João"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "fauna:Lamb",
@@ -703,18 +703,18 @@
 "preferred_label": "João"
 },
 {
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "André"
-},
-{
 "id": "person:John.4",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "João"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "André"
 },
 {
 "id": "person:GenericDisciple",
@@ -861,20 +861,6 @@
 "preferred_label": "Betsaida"
 },
 {
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "israelitas"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.2,
@@ -882,60 +868,11 @@
 "preferred_label": "Lei"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "José"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Galileia"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "céu"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "André"
 },
 {
 "id": "deity:Lord",
@@ -952,11 +889,74 @@
 "preferred_label": "bom"
 },
 {
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "André"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "israelitas"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Galileia"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Pedro"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "José"
 }
 ]
 }
@@ -1096,18 +1096,18 @@
 "preferred_label": "purificar"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "judeus"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "glória"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "crer"
 },
 {
 "id": "place:Capernaum",
@@ -1117,11 +1117,11 @@
 "preferred_label": "Cafarnaum"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "judeus"
+"preferred_label": "crer"
 },
 {
 "id": "realia:Measure",
@@ -1183,18 +1183,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "keyterm:Passover",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Páscoa"
+"preferred_label": "símbolo"
 },
 {
 "id": "keyterm:Disciple",
@@ -1204,18 +1197,25 @@
 "preferred_label": "ser discípulo"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "símbolo"
+"preferred_label": "Páscoa"
 },
 {
-"id": "fauna:Lamb",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
+"id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "Cordeiro"
+"preferred_label": "pomba"
 },
 {
 "id": "realia:House",
@@ -1232,11 +1232,11 @@
 "preferred_label": "gado"
 },
 {
-"id": "fauna:Dove",
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "pomba"
+"preferred_label": "Cordeiro"
 },
 {
 "id": "keyterm:Extremely",
@@ -1253,6 +1253,27 @@
 "preferred_label": "dar testemunho"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "corpo"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "ressurreição"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -1265,27 +1286,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Escrituras"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "corpo"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "ressurreição"
 },
 {
 "id": "realia:Whip",
@@ -1369,18 +1369,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4187,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.4187,
 "match_method": "canonical",
 "preferred_label": "Espírito Santo"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4187,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Surely",
@@ -1397,13 +1397,6 @@
 "preferred_label": "Nicodemos"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Reino"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3125,
@@ -1411,18 +1404,18 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Reino"
+},
+{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "espírito"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "nome"
 },
 {
 "id": "group:Pharisee",
@@ -1439,6 +1432,13 @@
 "preferred_label": "símbolo"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "corpo"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -1446,11 +1446,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "corpo"
+"preferred_label": "nome"
 }
 ]
 }
@@ -1527,18 +1527,18 @@
 "preferred_label": "amor"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Decidido"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "vida"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "Decidido"
 },
 {
 "id": "keyterm:Heaven",
@@ -1555,11 +1555,11 @@
 "preferred_label": "celestial"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "verdade"
+"preferred_label": "Juízo"
 },
 {
 "id": "keyterm:BearWitness",
@@ -1574,34 +1574,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "processo judicial"
-},
-{
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Nicodemos"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "com certeza!"
 },
 {
 "id": "person:Jesus.2",
@@ -1625,11 +1597,39 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Judgment",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "verdade"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Nicodemos"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
 },
 {
 "id": "fauna:Snake",
@@ -1783,25 +1783,11 @@
 "preferred_label": "batismo"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "judeus"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "céu"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
 },
 {
 "id": "person:Jesus.2",
@@ -1811,11 +1797,18 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "place:Salim",
-"type": "place",
-"confidence": 0.1933,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "Salim"
+"preferred_label": "judeus"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
 },
 {
 "id": "place:Aenon",
@@ -1832,39 +1825,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "place:Jordan",
+"id": "place:Salim",
 "type": "place",
-"confidence": 0.18,
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Rio Jordão"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Judeia"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "motivo de alegria"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
+"preferred_label": "Salim"
 },
 {
 "id": "keyterm:Always",
@@ -1874,11 +1839,18 @@
 "preferred_label": "para sempre"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Judeia"
+},
+{
+"id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "palavra"
 },
 {
 "id": "keyterm:Love",
@@ -1888,11 +1860,11 @@
 "preferred_label": "amor"
 },
 {
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "purificar"
+"preferred_label": "Rio Jordão"
 },
 {
 "id": "keyterm:Life",
@@ -1902,11 +1874,39 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "palavra"
+"preferred_label": "purificar"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "motivo de alegria"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
 },
 {
 "id": "realia:Prison",
@@ -2039,6 +2039,13 @@
 "preferred_label": "Samaria"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.34,
@@ -2051,13 +2058,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "vida"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "keyterm:Baptism",
@@ -2074,13 +2074,6 @@
 "preferred_label": "Uma mulher"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "samaritanos"
-},
-{
 "id": "place:Sychar",
 "type": "place",
 "confidence": 0.1933,
@@ -2088,18 +2081,18 @@
 "preferred_label": "Sicar"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.18,
+"id": "group:Samaritan",
+"type": "group",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "José"
+"preferred_label": "samaritanos"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Judeia"
+"preferred_label": "para sempre"
 },
 {
 "id": "group:Pharisee",
@@ -2109,11 +2102,18 @@
 "preferred_label": "fariseus"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "judeus"
+"preferred_label": "Judeia"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "José"
 },
 {
 "id": "place:Galilee",
@@ -2123,11 +2123,11 @@
 "preferred_label": "Galileia"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "SENHOR"
+"preferred_label": "judeus"
 },
 {
 "id": "person:John",
@@ -2137,11 +2137,11 @@
 "preferred_label": "João"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:Container",
@@ -2288,13 +2288,6 @@
 "preferred_label": "Jerusalém"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "verdade"
-},
-{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -2309,18 +2302,18 @@
 "preferred_label": "espírito"
 },
 {
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "verdade"
+},
+{
 "id": "person:GenericFemale",
 "type": "person",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "Uma mulher"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "crer"
 },
 {
 "id": "keyterm:Worshiper",
@@ -2342,6 +2335,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "crer"
 }
 ]
 }
@@ -2460,18 +2460,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "samaritanos"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Samaria"
+"preferred_label": "rogar"
 },
 {
 "id": "keyterm:True",
@@ -2488,39 +2481,18 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Samaria"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Uma pessoa"
-},
-{
-"id": "group:GenericDisciples",
+"id": "group:Samaritan",
 "type": "group",
-"confidence": 0.1781,
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "Um Grupo de Discípulos"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "keyterm:Savior",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "salvador"
+"preferred_label": "samaritanos"
 },
 {
 "id": "keyterm:Always",
@@ -2530,6 +2502,13 @@
 "preferred_label": "para sempre"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "dar testemunho"
+},
+{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -2537,11 +2516,32 @@
 "preferred_label": "habilidade"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Savior",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
+"preferred_label": "salvador"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Discípulos"
+},
+{
+"id": "person:GenericPerson",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Uma pessoa"
 },
 {
 "id": "realia:StoneJar",
@@ -2646,18 +2646,11 @@
 "preferred_label": "galileus"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Cafarnaum"
+"preferred_label": "dar testemunho"
 },
 {
 "id": "keyterm:Portent",
@@ -2667,6 +2660,20 @@
 "preferred_label": "prodígio"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "rogar"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.1875,
@@ -2674,18 +2681,11 @@
 "preferred_label": "Oficial público"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
+"id": "place:Capernaum",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Cafarnaum"
 },
 {
 "id": "realia:Wine",
@@ -2825,20 +2825,6 @@
 "preferred_label": "Betesda"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "servir"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.18,
@@ -2846,11 +2832,25 @@
 "preferred_label": "rogar"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "ser lícito"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "realia:Temple",
@@ -2920,13 +2920,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -2934,11 +2927,25 @@
 "preferred_label": "sábado"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Juízo"
 },
 {
 "id": "keyterm:Alive",
@@ -2955,11 +2962,18 @@
 "preferred_label": "processo judicial"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2313,
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "ressurreição"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "amizade"
 },
 {
 "id": "keyterm:Surely",
@@ -2969,25 +2983,11 @@
 "preferred_label": "com certeza!"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "ressurreição"
-},
-{
 "id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Decidido"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "amizade"
 }
 ]
 }
@@ -3021,18 +3021,18 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.4429,
-"match_method": "canonical",
-"preferred_label": "processo judicial"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.4429,
 "match_method": "canonical",
 "preferred_label": "Juízo"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.4429,
+"match_method": "canonical",
+"preferred_label": "processo judicial"
 },
 {
 "id": "keyterm:Surely",
@@ -3049,6 +3049,20 @@
 "preferred_label": "Ser (ou mostrar-se) justo"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -3056,18 +3070,11 @@
 "preferred_label": "ressurreição"
 },
 {
-"id": "keyterm:Good",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "bom"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Decidido"
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Believe",
@@ -3084,25 +3091,18 @@
 "preferred_label": "autoridade"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:Ability",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "Decidido"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "bom"
 },
 {
 "id": "realia:Grave",
@@ -3207,20 +3207,6 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2529,
@@ -3235,11 +3221,25 @@
 "preferred_label": "verdadeiro"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "João"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "vida"
 },
 {
 "id": "keyterm:Letter",
@@ -3256,11 +3256,25 @@
 "preferred_label": "Escrituras"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "palavra"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "esperança"
 },
 {
 "id": "keyterm:Love",
@@ -3277,11 +3291,11 @@
 "preferred_label": "verdade"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "nome"
 },
 {
 "id": "keyterm:Salvation",
@@ -3289,20 +3303,6 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "salvação"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "esperança"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "palavra"
 }
 ]
 }
@@ -3463,18 +3463,18 @@
 "preferred_label": "mar da Galileia"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Um Grupo de Pessoas"
+"preferred_label": "Páscoa"
 },
 {
-"id": "person:Andrew",
-"type": "person",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "André"
+"preferred_label": "habilidade"
 },
 {
 "id": "person:Peter",
@@ -3491,18 +3491,11 @@
 "preferred_label": "verdadeiro"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "person:Andrew",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Páscoa"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "André"
 },
 {
 "id": "group:Jews",
@@ -3510,6 +3503,20 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Pessoas"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "cesto"
 },
 {
 "id": "flora:Grass",
@@ -3524,13 +3531,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "denário"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "cesto"
 }
 ]
 }
@@ -3614,18 +3614,18 @@
 "preferred_label": "navio"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.35,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.35,
+"match_method": "canonical",
+"preferred_label": "Temor"
 },
 {
 "id": "place:Capernaum",
@@ -3786,25 +3786,11 @@
 "preferred_label": "Tiberíades"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Cafarnaum"
+"preferred_label": "para sempre"
 },
 {
 "id": "keyterm:Example",
@@ -3814,18 +3800,32 @@
 "preferred_label": "símbolo"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Cafarnaum"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "para sempre"
 }
 ]
 }
@@ -3930,13 +3930,6 @@
 "preferred_label": "céu"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3538,
@@ -3944,11 +3937,25 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
+"preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "habilidade"
 },
 {
 "id": "person:Moses",
@@ -3972,18 +3979,11 @@
 "preferred_label": "verdadeiro"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "com certeza!"
 }
 ]
 }
@@ -4088,13 +4088,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -4102,18 +4095,11 @@
 "preferred_label": "para sempre"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "Jesus"
 },
 {
 "id": "keyterm:Ability",
@@ -4123,11 +4109,25 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "corpo"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
 },
 {
 "id": "person:Joseph.4",
@@ -4137,11 +4137,11 @@
 "preferred_label": "José"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "corpo"
+"preferred_label": "crer"
 }
 ]
 }
@@ -4218,18 +4218,18 @@
 "preferred_label": "corpo"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.525,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.525,
 "match_method": "canonical",
 "preferred_label": "sangue"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.525,
+"match_method": "canonical",
+"preferred_label": "vida"
 },
 {
 "id": "keyterm:Always",
@@ -4246,11 +4246,11 @@
 "preferred_label": "Cafarnaum"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
+"preferred_label": "céu"
 },
 {
 "id": "person:Jesus.2",
@@ -4260,13 +4260,6 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -4274,11 +4267,18 @@
 "preferred_label": "judeus"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "céu"
+"preferred_label": "com certeza!"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:Synagogue",
@@ -4369,6 +4369,13 @@
 "preferred_label": "ser discípulo"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "palavra"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.275,
@@ -4390,67 +4397,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "palavra"
-},
-{
 "id": "person:Simon.7",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "Simão"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "santo"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Discípulos"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "escolhido"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Pedro"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "espírito"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
 },
 {
 "id": "keyterm:Always",
@@ -4460,11 +4411,60 @@
 "preferred_label": "para sempre"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Pedro"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "corpo"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Discípulos"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "santo"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "espírito"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Judas"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "escolhido"
 }
 ]
 }
@@ -4569,18 +4569,18 @@
 "preferred_label": "Galileia"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "habilidade"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Jesus"
 },
 {
 "id": "group:Jews",
@@ -4597,18 +4597,18 @@
 "preferred_label": "parentes"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "dar testemunho"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
 },
 {
 "id": "keyterm:Believe",
@@ -4618,11 +4618,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
+"preferred_label": "fazer acontecer"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -4734,11 +4734,11 @@
 ],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "Moisés"
+"preferred_label": "Jesus"
 },
 {
 "id": "group:Jews",
@@ -4748,18 +4748,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Pessoas"
+"preferred_label": "Moisés"
 },
 {
 "id": "keyterm:Law",
@@ -4774,6 +4767,13 @@
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "circuncisão"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Pessoas"
 },
 {
 "id": "keyterm:Sabbath",
@@ -4797,18 +4797,11 @@
 "preferred_label": "Ser (ou mostrar-se) justo"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
+"preferred_label": "Juízo"
 },
 {
 "id": "keyterm:CourtCase",
@@ -4818,25 +4811,11 @@
 "preferred_label": "processo judicial"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Decidido"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Demônios"
 },
 {
 "id": "keyterm:Good",
@@ -4846,6 +4825,13 @@
 "preferred_label": "bom"
 },
 {
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Decidido"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -4853,11 +4839,25 @@
 "preferred_label": "glória"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "Temor"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "Demônios"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
 },
 {
 "id": "realia:Temple",
@@ -4997,18 +4997,11 @@
 "preferred_label": "Javã"
 },
 {
-"id": "group:GenericGroup",
+"id": "group:Pharisee",
 "type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Um Grupo de Pessoas"
-},
-{
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "gregos"
+"preferred_label": "fariseus"
 },
 {
 "id": "place:Jerusalem",
@@ -5016,20 +5009,6 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "Jerusalém"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "fariseus"
 },
 {
 "id": "keyterm:Example",
@@ -5044,6 +5023,27 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Pessoas"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "gregos"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "crer"
 },
 {
 "id": "realia:Temple",
@@ -5148,6 +5148,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Escrituras"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.3125,
@@ -5162,39 +5169,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Escrituras"
-},
-{
 "id": "place:Bethlehem",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "Belém"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "keyterm:Affection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "afeto"
 },
 {
 "id": "person:David",
@@ -5211,11 +5190,11 @@
 "preferred_label": "verdadeiro"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Affection",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Espírito Santo"
+"preferred_label": "afeto"
 },
 {
 "id": "place:Galilee",
@@ -5223,6 +5202,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Galileia"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "vida"
 },
 {
 "id": "keyterm:Belly",
@@ -5313,18 +5313,18 @@
 "preferred_label": "Nicodemos"
 },
 {
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Galileia"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "líderes religiosos"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Decidido"
 },
 {
 "id": "keyterm:Believe",
@@ -5334,11 +5334,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "place:Galilee",
-"type": "place",
+"id": "keyterm:Decided",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Galileia"
+"preferred_label": "Decidido"
 },
 {
 "id": "realia:Temple",
@@ -5450,46 +5450,11 @@
 "preferred_label": "fornicação"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "mandar"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "condenar"
-},
-{
-"id": "keyterm:WithoutSin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "sem pecado"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "fariseus"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Moisés"
+"preferred_label": "rogar"
 },
 {
 "id": "keyterm:Law",
@@ -5499,11 +5464,46 @@
 "preferred_label": "Lei"
 },
 {
-"id": "keyterm:AskFor",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Pecar"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "fariseus"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "condenar"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "mandar"
+},
+{
+"id": "keyterm:WithoutSin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "sem pecado"
 },
 {
 "id": "realia:Temple",
@@ -5573,18 +5573,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "dar testemunho"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
 },
 {
 "id": "person:Jesus.2",
@@ -5608,6 +5608,55 @@
 "preferred_label": "Decidido"
 },
 {
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Juízo"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "fariseus"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "palavra"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Lei"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "corpo"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "processo judicial"
+},
+{
 "id": "keyterm:Live.3",
 "type": "keyterm",
 "confidence": 0.2,
@@ -5620,55 +5669,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "vida"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "fariseus"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Lei"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "processo judicial"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Juízo"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "palavra"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "corpo"
 },
 {
 "id": "realia:Treasury",
@@ -5745,18 +5745,18 @@
 ],
 "acai": [
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "crer"
 },
 {
 "id": "person:Jesus.2",
@@ -5766,25 +5766,18 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Decidido"
 },
 {
 "id": "keyterm:True",
@@ -5799,6 +5792,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "judeus"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Decidido"
 }
 ]
 }
@@ -5945,6 +5945,27 @@
 "preferred_label": "ser escravizado"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "fornicação"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "palavra"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1765,
@@ -5959,32 +5980,11 @@
 "preferred_label": "com certeza!"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "fornicação"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "judeus"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "para sempre"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "palavra"
 }
 ]
 }
@@ -6075,6 +6075,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.3625,
+"match_method": "canonical",
+"preferred_label": "Demônios"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3625,
@@ -6082,11 +6089,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.3625,
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Demônios"
+"preferred_label": "para sempre"
 },
 {
 "id": "keyterm:Surely",
@@ -6110,18 +6117,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "para sempre"
-},
-{
-"id": "group:Samaritan",
-"type": "group",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "samaritanos"
+"preferred_label": "Samaria"
 },
 {
 "id": "keyterm:Decided",
@@ -6131,11 +6131,11 @@
 "preferred_label": "Decidido"
 },
 {
-"id": "place:Samaria",
-"type": "place",
+"id": "group:Samaritan",
+"type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Samaria"
+"preferred_label": "samaritanos"
 },
 {
 "id": "realia:Temple",
@@ -6219,25 +6219,11 @@
 "preferred_label": "Siloé"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Pessoas"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "ungido"
 },
 {
 "id": "person:Jesus.2",
@@ -6247,25 +6233,25 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Pessoas"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "ungido"
+},
+{
 "id": "person:BlindMan",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "Um homem cego"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Ability",
@@ -6275,11 +6261,25 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "rogar"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:Pool",
@@ -6363,13 +6363,6 @@
 ],
 "acai": [
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "fariseus"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.3727,
@@ -6377,11 +6370,11 @@
 "preferred_label": "rogar"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "Jesus"
+"preferred_label": "fariseus"
 },
 {
 "id": "keyterm:Sabbath",
@@ -6389,6 +6382,13 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "sábado"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Jesus"
 },
 {
 "id": "group:Jews",
@@ -6412,25 +6412,18 @@
 "preferred_label": "Um homem cego"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "símbolo"
+},
+{
+"id": "person:GenericFather",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Um pai"
 },
 {
 "id": "deity:Lord",
@@ -6440,11 +6433,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:GenericFather",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Um pai"
+"preferred_label": "crer"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Temor"
 },
 {
 "id": "realia:Synagogue",
@@ -6549,20 +6549,6 @@
 "preferred_label": "Moisés"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
 "id": "keyterm:GodFearing",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -6575,6 +6561,20 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "para sempre"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "glória"
 }
 ]
 }
@@ -6672,18 +6672,11 @@
 "preferred_label": "Um homem cego"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "fariseus"
+"preferred_label": "Juízo"
 },
 {
 "id": "keyterm:Ability",
@@ -6693,6 +6686,13 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "fariseus"
+},
+{
 "id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -6700,11 +6700,11 @@
 "preferred_label": "prostrar-se"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "Pecar"
 }
 ]
 }
@@ -6753,13 +6753,6 @@
 "preferred_label": "Cordeiro"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.29,
@@ -6767,11 +6760,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Surely",
 "type": "keyterm",
-"confidence": 0.195,
+"confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "com certeza!"
 },
 {
 "id": "keyterm:Life",
@@ -6779,6 +6772,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "vida"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "nome"
 },
 {
 "id": "keyterm:Salvation",
@@ -6795,18 +6795,18 @@
 "preferred_label": "aprisco"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.135,
-"match_method": "canonical",
-"preferred_label": "rebanho"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.135,
 "match_method": "canonical",
 "preferred_label": "bode"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.135,
+"match_method": "canonical",
+"preferred_label": "rebanho"
 }
 ]
 }
@@ -6890,18 +6890,18 @@
 "preferred_label": "Cordeiro"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.4036,
-"match_method": "canonical",
-"preferred_label": "rebanho"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.4036,
 "match_method": "canonical",
 "preferred_label": "bode"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.4036,
+"match_method": "canonical",
+"preferred_label": "rebanho"
 },
 {
 "id": "keyterm:Life",
@@ -6932,20 +6932,6 @@
 "preferred_label": "Demônios"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "autoridade"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -6960,11 +6946,11 @@
 "preferred_label": "mandamento"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Word",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "judeus"
+"preferred_label": "palavra"
 },
 {
 "id": "keyterm:DemonPossessed",
@@ -6974,18 +6960,25 @@
 "preferred_label": "estar endemoninhado"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "palavra"
+"preferred_label": "amor"
 },
 {
-"id": "fauna:Wolf",
-"type": "fauna",
-"confidence": 0.1309,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "lobo"
+"preferred_label": "judeus"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "autoridade"
 },
 {
 "id": "realia:Sheepfold",
@@ -6993,6 +6986,13 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "aprisco"
+},
+{
+"id": "fauna:Wolf",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "lobo"
 }
 ]
 }
@@ -7153,18 +7153,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.4571,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.4571,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.4571,
+"match_method": "canonical",
+"preferred_label": "crer"
 },
 {
 "id": "group:Jews",
@@ -7195,13 +7195,6 @@
 "preferred_label": "Cordeiro"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.181,
-"match_method": "canonical",
-"preferred_label": "Rio Jordão"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.181,
@@ -7209,25 +7202,11 @@
 "preferred_label": "para sempre"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.1714,
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.181,
 "match_method": "canonical",
-"preferred_label": "Salomão"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Lei"
+"preferred_label": "Rio Jordão"
 },
 {
 "id": "keyterm:BearWitness",
@@ -7237,32 +7216,11 @@
 "preferred_label": "dar testemunho"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Escrituras"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "consagração"
+"preferred_label": "Lei"
 },
 {
 "id": "keyterm:Example",
@@ -7279,6 +7237,20 @@
 "preferred_label": "batismo"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Salomão"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.1714,
@@ -7286,11 +7258,39 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Ability",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "consagração"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Escrituras"
 },
 {
 "id": "realia:Porch",
@@ -7402,6 +7402,13 @@
 "preferred_label": "ser discípulo"
 },
 {
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2688,
+"match_method": "canonical",
+"preferred_label": "Marta"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.2688,
@@ -7416,25 +7423,11 @@
 "preferred_label": "tropeçar"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2688,
-"match_method": "canonical",
-"preferred_label": "Marta"
-},
-{
 "id": "group:GenericDisciples",
 "type": "group",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "Um Grupo de Discípulos"
-},
-{
-"id": "place:Bethany",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Betânia"
 },
 {
 "id": "person:Thomas",
@@ -7444,18 +7437,18 @@
 "preferred_label": "Tomé"
 },
 {
+"id": "place:Bethany",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Betânia"
+},
+{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Judeia"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "amizade"
 },
 {
 "id": "group:Jews",
@@ -7465,18 +7458,18 @@
 "preferred_label": "judeus"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "habilidade"
 },
 {
 "id": "keyterm:Love",
@@ -7486,20 +7479,6 @@
 "preferred_label": "amor"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "ungido"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -7507,11 +7486,32 @@
 "preferred_label": "salvação"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "amizade"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "ungido"
 },
 {
 "id": "flora:Myrrh",
@@ -7644,18 +7644,18 @@
 "preferred_label": "ressurreição"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "Maria"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "vida"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Maria"
 },
 {
 "id": "place:Bethany",
@@ -7665,18 +7665,11 @@
 "preferred_label": "Betânia"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
+"preferred_label": "para sempre"
 },
 {
 "id": "keyterm:Ability",
@@ -7686,6 +7679,13 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
@@ -7693,11 +7693,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:Temple",
@@ -7816,6 +7816,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.3294,
+"match_method": "canonical",
+"preferred_label": "judeus"
+},
+{
 "id": "person:Mary.3",
 "type": "person",
 "confidence": 0.3294,
@@ -7823,11 +7830,11 @@
 "preferred_label": "Maria"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.3294,
+"id": "person:Martha",
+"type": "person",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "judeus"
+"preferred_label": "Marta"
 },
 {
 "id": "keyterm:Believe",
@@ -7844,13 +7851,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:Martha",
-"type": "person",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Marta"
-},
-{
 "id": "realia:Grave",
 "type": "realia",
 "confidence": 0.1929,
@@ -7865,18 +7865,18 @@
 "preferred_label": "Lázaro"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "amizade"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "glória"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -8044,13 +8044,6 @@
 "preferred_label": "crer"
 },
 {
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Caifás"
-},
-{
 "id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2,
@@ -8058,60 +8051,11 @@
 "preferred_label": "Páscoa"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "place:Ephraim",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Efraim"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "person:Mary.3",
+"id": "person:Caiaphas",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Maria"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Roma"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "profetizar"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "símbolo"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "mandamento"
+"preferred_label": "Caifás"
 },
 {
 "id": "keyterm:Pure",
@@ -8121,11 +8065,67 @@
 "preferred_label": "puro"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "mandamento"
+},
+{
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "símbolo"
+},
+{
+"id": "place:Rome",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Roma"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Speak",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "profetizar"
+},
+{
+"id": "place:Ephraim",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Efraim"
+},
+{
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Maria"
 },
 {
 "id": "realia:Temple",
@@ -8251,13 +8251,6 @@
 "preferred_label": "Mirra"
 },
 {
-"id": "person:Mary.3",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Maria"
-},
-{
 "id": "person:Martha",
 "type": "person",
 "confidence": 0.2091,
@@ -8265,18 +8258,11 @@
 "preferred_label": "Marta"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Mary.3",
+"type": "person",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "servir"
-},
-{
-"id": "keyterm:Passover",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Páscoa"
+"preferred_label": "Maria"
 },
 {
 "id": "keyterm:Pure",
@@ -8300,11 +8286,25 @@
 "preferred_label": "Betânia"
 },
 {
+"id": "keyterm:Passover",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Páscoa"
+},
+{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "crer"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "person:Judas.2",
@@ -8321,6 +8321,13 @@
 "preferred_label": "ungido"
 },
 {
+"id": "realia:MoneyBox",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "Caixa de dinheiro"
+},
+{
 "id": "flora:Nard",
 "type": "flora",
 "confidence": 0.1491,
@@ -8335,13 +8342,6 @@
 "preferred_label": "óleo de nardo"
 },
 {
-"id": "realia:MoneyBox",
-"type": "realia",
-"confidence": 0.1491,
-"match_method": "canonical",
-"preferred_label": "Caixa de dinheiro"
-},
-{
 "id": "realia:Pound",
 "type": "realia",
 "confidence": 0.1491,
@@ -8349,18 +8349,18 @@
 "preferred_label": "libra"
 },
 {
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "denário"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "casa"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "denário"
 }
 ]
 }
@@ -8500,32 +8500,11 @@
 "preferred_label": "hosana"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "dar testemunho"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
 },
 {
 "id": "keyterm:Example",
@@ -8542,11 +8521,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "abençoar"
+"preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
 },
 {
 "id": "keyterm:Resurrection",
@@ -8556,25 +8542,18 @@
 "preferred_label": "ressurreição"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "abençoar"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "líderes religiosos"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "fariseus"
 },
 {
 "id": "person:Lazarus.2",
@@ -8584,18 +8563,39 @@
 "preferred_label": "Lázaro"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "Israel"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Temor"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "fariseus"
 },
 {
 "id": "flora:DatePalm",
@@ -8735,25 +8735,11 @@
 "preferred_label": "Filipe"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Pessoas"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "para sempre"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "glória"
 },
 {
 "id": "keyterm:Ability",
@@ -8763,25 +8749,32 @@
 "preferred_label": "habilidade"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1765,
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "servir"
+"preferred_label": "Um Grupo de Pessoas"
 },
 {
-"id": "keyterm:Law",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1765,
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "Lei"
+"preferred_label": "glória"
 },
 {
-"id": "keyterm:CourtCase",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "processo judicial"
+"preferred_label": "Juízo"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Betsaida"
 },
 {
 "id": "person:Javan",
@@ -8791,39 +8784,11 @@
 "preferred_label": "Javã"
 },
 {
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "gregos"
-},
-{
-"id": "keyterm:Name",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "amizade"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Galileia"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "prostrar-se"
+"preferred_label": "Lei"
 },
 {
 "id": "keyterm:Heaven",
@@ -8833,25 +8798,11 @@
 "preferred_label": "céu"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
-},
-{
-"id": "keyterm:Surely",
+"id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "processo judicial"
 },
 {
 "id": "person:Andrew",
@@ -8861,11 +8812,11 @@
 "preferred_label": "André"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Um Anjo"
 },
 {
 "id": "keyterm:Live.3",
@@ -8873,6 +8824,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "andar"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "gregos"
 },
 {
 "id": "keyterm:Life",
@@ -8889,18 +8847,60 @@
 "preferred_label": "salvação"
 },
 {
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Betsaida"
-},
-{
-"id": "keyterm:Judgment",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "rogar"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Galileia"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "prostrar-se"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "amizade"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "flora:Grain",
@@ -9012,20 +9012,6 @@
 "preferred_label": "Isaías"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Decidido"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2643,
@@ -9047,25 +9033,25 @@
 "preferred_label": "palavra"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "amor"
+"preferred_label": "glória"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Decided",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "fazer acontecer"
+"preferred_label": "Decidido"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "vida"
+"preferred_label": "para sempre"
 },
 {
 "id": "group:Pharisee",
@@ -9075,25 +9061,11 @@
 "preferred_label": "fariseus"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "coração"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "símbolo"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "salvação"
 },
 {
 "id": "person:Jesus.2",
@@ -9103,11 +9075,39 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "para sempre"
+"preferred_label": "coração"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "amor"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "salvação"
 },
 {
 "id": "realia:Synagogue",
@@ -9128,7 +9128,7 @@
 "index_reference": "43013001-43013011",
 "language": "por",
 "review_level": "None",
-"content": "<h2>1 Ouvir e Sentir</h2><p>Nesta etapa, ouçam João 13:1–11 e guardem em seus corações.</p><p>Ouçam uma versão em áudio de João 13:1–11 três vezes, em três traduções diferentes, se possível. Em seguida, conversem em grupo sobre as seguintes perguntas:</p><ul><li>Do que vocês gostam nessa passagem?</li><li>O que vocês não gostam ou não entendem nessa passagem?</li><li>O que essa passagem nos diz sobre Deus ou Jesus?</li><li>O que essa passagem nos conta sobre as pessoas?</li><li>Como este relato impacta o dia a dia de vocês?</li><li>Quem vocês conhecem que precisa ouvir esta história?</li></ul>\n<h2>2 Preparando o Cenário</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Na passagem anterior, João discute a falta de crença em Jesus de muitos judeus que ouviram Jesus e viram seus milagres. Muitos deles o rejeitaram, como as Escrituras judias profetizaram. Outros acreditaram, mas permaneceram em silêncio, com medo de que eles mesmos fossem rejeitados. Então Jesus ensinou ao povo sobre si mesmo — quem ele era e por que ele havia vindo ao mundo. Ele encorajou as pessoas a acreditar nele e receber sua palavra. Ele enfatizou que ele veio de Deus e foi obediente a Deus em tudo o que ele disse.</p><p>Essa passagem é uma narrativa que descreve eventos que se seguiram. Era quase a hora da festa da Páscoa judaica. A Páscoa era uma festa que o povo judeu celebrava a cada ano. Eles se lembraram de como Deus resgatou seus antepassados de serem escravos no Egito. Antes da Páscoa começar, Jesus sabia que agora era a hora, ou o tempo para ele deixar este mundo e ir para o Pai. Era a hora de ele morrer pelas pessoas, como ele havia vindo ao mundo para fazer. Jesus já sabia que sua hora havia chegado — ele não percebeu isso só naquele momento. A palavra &quot;hora&quot; não significava que Jesus morreria nos próximos sessenta minutos. Aqui a palavra &quot;hora&quot; se refere ao momento em que Jesus deixaria o mundo quando o povo o mataria no dia seguinte. Jesus entendeu que era a hora dele de deixar esse mundo e retornar a seu Pai. Jesus não viveria mais na terra com seus discípulos, mas voltaria a estar com Deus. João, o autor, diz que &quot;tendo amado os seus que estavam no mundo, Jesus os amou até o fim&quot;. Jesus havia amado seus discípulos durante seu ministério e ele ainda os amava. Ele sempre havia tido um afeto forte e mostrou amor em suas ações por aqueles que o seguiam na terra. Ele se importou profundamente com eles e continuou a agir para o bem-estar e bênção deles. Os discípulos eram de Jesus no sentido de que Deus havia dado a eles a ele, e eles o amaram, obedeceram e o seguiram. Jesus entendeu que ele havia chegado ao fim de sua vida na terra. Sabendo isso, ele continuou a amar e mostrar amor a seus seguidores. Sua morte por eles mostrou isso e foi o ato final do amor de Jesus.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. O diabo o persuadiu a entregar Jesus nas mãos de seus inimigos. O diabo se refere ao líder dos espíritos malignos, chamado Satanás. O nome Satanás significa o adversário, inimigo ou acusador. Deus criou originalmente Satanás como um dos anjos, mas ele decidiu se rebelar contra Deus.</p><p>Jesus e seus discípulos estavam comendo juntos na noite. A ceia era a última refeição do dia. Geralmente era uma refeição grande que acontecia na noite. João não diz onde isso aconteceu, mas sabemos de outros evangelhos que Jesus e os doze discípulos estavam em uma sala superior em algum lugar de Jerusalém.</p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. Não foi algo que ele percebeu naquele momento. E com o conhecimento pleno de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou e colocou de lado suas roupas externas. A roupa externa era um tecido com fitas, que ele usava como uma capa. Ele ainda tinha suas roupas internas, que era uma túnica. Agora ele estava vestido como um escravo pronto para servir.</p><p>Parem aqui e, em grupo, olhem para uma <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">imagem de roupas masculinas do tempo de Jesus</data>. Pausem este áudio aqui.</p><p>Em seguida, Jesus enrolou uma toalha em torno de sua cintura para soltar suas mãos para lavar. Uma toalha era um longo pedaço de pano de linho. Foi tempo o suficiente para que Jesus pudesse envolvê-lo em torno de sua cintura e usar a ponta solta para secar os pés de seus discípulos.</p><p>Então ele derramou água em uma bacia. Uma bacia era um recipiente para carregar água e de onde se derramava água. Era como um vaso de barro. Ele começou a lavar os pés dos discípulos e a enxugá-los com a toalha que ele estava usando para secá-los. Os discípulos eram os seguidores de Jesus. Aqui João está se referindo a seus discípulos mais próximos, os doze discípulos que Jesus havia escolhido. Naqueles dias, as pessoas usavam sandálias e caminhavam em estradas empoeiradas. Era uma prática comum que um escravo, filhos ou a esposa do anfitrião lavassem os pés dos convidados como um ato de hospitalidade quando eles entravam na casa. Era um trabalho humilde e desagradável. Ao lavar os pés dos discípulos, Jesus assumiu a posição mais baixa de um servo.</p><p>Parem aqui e em grupo olhem para uma imagem de alguém lavando <b>os pés de outra pessoa</b>. Pausem este áudio aqui.</p><p>Quando Jesus chegou a Simão Pedro, Simão Pedro fez a ele uma pergunta: “Senhor, você lavará meus pés?” A pergunta de Pedro mostra sua surpresa e expressa uma repreensão educada. Pedro não achava que Jesus devia lavar seus pés. Pedro não queria que Jesus lavasse seus pés. Ele não queria que Jesus agisse como um escravo e fizesse essa tarefa humilde.</p><p>Jesus respondeu: &quot;Vocês ainda não entendem por que estou lavando seus pés, mas depois vocês entenderão&quot;. Jesus estava ensinando os discípulos a serem humildes e a servir uns aos outros. Mas naquela época, os discípulos não entenderam por que Jesus estava lavando os pés deles. Jesus prometeu que em algum momento no futuro, Pedro entenderia o significado de Jesus lavando seus pés. Ele provavelmente estava se referindo ao futuro próximo, depois de sua morte. Isso é, que apenas depois da morte e da ressurreição de Jesus, Pedro e os outros discípulos perceberiam o significado completo de Jesus lavar seus pés.</p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Pedro rejeitou a ideia de que ele alguma vez deixaria Jesus lavar seus pés. Jesus respondeu dizendo que, a menos que ele o lavasse, Pedro não pertenceria a ele. Jesus estava dizendo a Pedro que recusar o amor que Jesus estava prestes a exibir ao lavar os pés de Pedro simplesmente provaria que ele não era um dos &quot;de Jesus que estavam no mundo&quot;, mas pertencia ao &quot;mundo&quot; em si. Jesus está dizendo que a lavagem era uma condição necessária para pertencer a Jesus ou ser salvo. Refere-se à lavagem que purifica as pessoas de seus pecados, não a lavar seus pés.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Mas Jesus respondeu a Pedro com uma ilustração da vida cotidiana. Ele disse que a pessoa que banhou literalmente todo o seu corpo, não precisa lavar nenhuma parte de seu corpo novamente, exceto seus pés, porque todo o seu corpo está puro. Se alguém se banhasse e então caminhasse para outra casa, seus pés ficavam sujos, mas nada mais. A declaração de Jesus também se refere ao estado de relacionamento correto de uma pessoa com Deus. Uma vez que Jesus lavou ou perdoou alguém, Jesus perdoou o pecado dessa pessoa para sempre. Quando a pessoa peca depois disso, ela não precisa que Jesus a salve novamente. Ele apenas precisa vir até Jesus para pedir seu perdão pelo pecado que cometeu depois que Jesus o salvou. Lavar os pés representa o perdão dos pecados que as pessoas cometem depois que Jesus as salvou.</p><p>Parem aqui e, em grupo, discutam se há histórias em sua cultura, que ilustram verdades mais profundas sobre a vida ou verdades espirituais com exemplos da vida cotidiana. Compartilhe uma dessas histórias aqui. Pausem este áudio aqui.</p><p>Então Jesus usou essa comparação com a lavagem na água para falar não apenas com Simão, mas também com os outros discípulos na sala. Ele disse: &quot;E vocês estão puros, mas nem todos vocês&quot;. Ele estava dizendo que ele perdoou os pecados deles e por causa disso eles estavam &quot;puros&quot;. Jesus perdoou o pecado deles quando os discípulos acreditaram em suas palavras e acreditaram que Jesus era o Cristo, o salvador prometido. No entanto, nem todos eles confiaram em Jesus e então nem todos eles estavam puros.</p><p>Agora João acrescenta uma explicação. Jesus sabia qual de seus discípulos o trairia. Trair alguém significa colocar um amigo no poder de seus inimigos. Ele sabia que era Judas. Judas não pediu a Jesus que o perdoasse e o lavasse, mas o traiu. A razão pela qual Jesus disse: &quot;Nem todos vocês estão puros&quot; é que ele sabia quem o trairia.</p>\n<h2>3 Identificando as Cenas</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo definirá as cenas, os personagens e o cenário desta passagem. Em seguida, o grupo visualizará essa passagem.</p><p>Essa passagem tem nove cenas.</p><p><b>Na primeira cena:</b> João define a cena, dando o momento da história e uma compreensão dos pensamentos de Jesus. Era pouco antes da festa da Páscoa e Jesus sabe que sua hora de deixar esse mundo e voltar a seu Pai chegou. Jesus, que sempre amou aqueles que acreditavam nele, os amaria até o fim.</p><p><b>Na segunda cena:</b> o diabo dá a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus.</p><p><b>Na terceira cena:</b> Jesus e os doze discípulos estão comendo juntos.</p><p><b>Na quarta cena:</b> sendo plenamente ciente de seu status como aquele que Deus enviou, Jesus se levanta da mesa de jantar, coloca sua veste externa e amarra uma toalha em torno de sua cintura.</p><p><b>Na quinta cena:</b> Jesus derrama água em uma bacia e começa a lavar os pés dos discípulos. Ele os seca com a toalha amarrada em torno de sua cintura.</p><p><b>Na sexta cena:</b> Jesus se aproxima de Simão Pedro, que protesta e diz a Jesus que ele não deveria estar lavando seus pés. Jesus responde a Simão Pedro, dizendo a ele que ele não entende as ações de Jesus agora, mas as entenderá depois que alguns eventos acontecerem.</p><p><b>Na sétima cena:</b> Pedro protesta fortemente, dizendo a Jesus que ele nunca permitirá que Jesus lave seus pés. Jesus responde dizendo que, a menos que ele lave os pés de Pedro, Pedro não pertencerá a ele.</p><p><b>Na oitava cena:</b> Simão Pedro responde com entusiasmo, dizendo que nesse caso ele quer que Jesus lave suas mãos e a cabeça também. Jesus responde, dizendo que aquele que recebeu um banho não precisa lavar todo o seu corpo novamente, exceto os pés, porque todo o seu corpo é puro. Ele diz aos discípulos que eles são puros, mas nem todos eles.</p><p><b>Na nona cena:</b> João, o autor, explica que Jesus sabe quem o trairia e é por isso que ele disse que nem todos os discípulos estavam puros.</p><p>Os personagens dessa passagem são:</p><ul><li>Jesus</li><li>Deus, o Pai</li><li>O diabo</li><li>Judas, filho de Simão Iscariotes</li><li>Discípulos de Jesus</li><li>E Simão Pedro</li></ul><p>Em grupo, prestem atenção às partes do cenário da passagem:</p><p>A história começa pouco antes da festa da Páscoa judaica. Uma passagem posterior em João nos diz que os eventos estão acontecendo na quinta-feira à noite. Jesus sabia que chegou a hora de ele deixar esse mundo e voltar ao Pai. João, o autor, diz que Jesus sempre havia amado aqueles que eram seus no mundo, aqueles que Deus deu a ele. E Jesus os amou até o fim.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. </p><p>Jesus e seus discípulos estavam comendo juntos a noite. A ceia era a última refeição do dia. Geralmente era uma refeição grande que acontecia na noite. João não diz onde isso aconteceu, mas sabemos de outros evangelhos que Jesus e os doze discípulos estavam em uma sala superior em algum lugar de Jerusalém.</p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. E com o conhecimento pleno de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou e colocou de lado suas roupas externas. A roupa externa era um tecido com fitas, que ele usava como uma capa. Ele ainda tinha suas roupas internas, que era uma túnica. Ele enrolou uma toalha em torno de sua cintura.</p><p>Parem aqui e, em grupo, olhem para uma imagem de roupas masculinas do tempo de Jesus. Pausem este áudio aqui.</p><p>Os discípulos estavam sentados, apoiados no lado esquerdo. Eles usavam seus braços direitos para chegar aos pratos que estavam na mesa, ou mesas, que ficavam na frente deles. Jesus derramou água em uma bacia, que era um vaso particular para lavar os pés. Ele então deu voltas atrás de onde os discípulos tinham os pés esticados atrás deles. Lá, ele derramou água da bacia sobre os pés deles e os secou com a toalha, que ele havia enrolado em torno de sua cintura.</p><p>Parem aqui e em grupo olhem para uma imagem de alguém lavando os pés de outra pessoa. Pausem este áudio aqui.</p><p>Quando Jesus se aproximou de Simão Pedro para lavar seus pés, Simão Pedro disse a ele: &quot;Senhor, VOCÊ não deve estar lavando MEUS pés&quot;. Simão enfatizou as palavras &quot;VOCÊ&quot; e &quot;MEU&quot; para mostrar que não era certo que Jesus lavasse seus pés. Jesus respondeu: &quot;Você ainda não entende por que estou lavando seus pés, mas depois você entenderá&quot;. </p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Jesus respondeu a Pedro, dizendo: &quot;Se eu não lavar seus pés, você não é um de meu povo&quot;.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Mas Jesus respondeu a Pedro com uma ilustração da vida cotidiana. Ele disse que a pessoa que banhou todo o seu corpo, não precisa lavar nenhuma parte de seu corpo novamente, exceto seus pés, porque todo o corpo dela está puro. A declaração de Jesus também tem um significado espiritual. Quando Jesus perdoou alguém de seu pecado, essa pessoa não precisa receber o perdão completo novamente, mas apenas o perdão por seus pecados que cometeu depois disso. Então Jesus disse que os discípulos eram completamente puros, mas nem todos eles.</p><p>Agora João acrescenta uma explicação. Jesus sabia qual de seus discípulos o trairia. Ele sabia que era Judas. É por isso que ele disse: &quot;Nem todos vocês estão puros&quot;.</p><p>Agora, o grupo deve produzir o roteiro, desenhar ou usar objetos para visualizar a passagem e as ações nela.</p><p><b>Este é o fim da gravação.</b></p>\n<h2>4 Incorporando o Texto</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo encenará a passagem.</p><p>Essa passagem tem nove cenas.</p><p>Os personagens dessa passagem são:</p><ul><li>Jesus</li><li>Deus, o Pai</li><li>O diabo</li><li>Judas, filho de Simão Iscariotes</li><li>Discípulos de Jesus</li><li>E Simão Pedro</li></ul><p>Como um grupo, encenem a passagem duas vezes. Vocês devem encenar a passagem em seu próprio idioma.</p><p>Primeiro, encenem a passagem sem interrupção. Prestem atenção ao diálogo, ao fluxo, ao enredo e à cronologia da passagem. Certifique-se de não pular a interpretação das partes difíceis ou importantes da passagem. Ajudem-se mutuamente a lembrar de cada parte da passagem. Pare esse áudio aqui e encene a passagem.</p><p>O grupo deve encenar essa passagem pela segunda vez. Em certos pontos da encenação, faça uma pausa e pergunte à pessoa que está interpretando o personagem: “O que você está sentindo ou pensando?” A pessoa que interpreta o personagem deve responder o que ela estaria sentindo ou pensando se ela fosse esse personagem. Então continue a encenação Pause este áudio aqui e encene a passagem pela segunda vez.</p><p>A seguir um exemplo da encenação e das possíveis respostas.</p><p>A história começa pouco antes da festa da Páscoa judaica. Jesus sabia que chegou a hora de ele deixar esse mundo e voltar ao Pai. Jesus sempre havia amado aqueles que eram seus no mundo, aqueles que Deus deu a ele. E Jesus os amou até o fim.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Judas: “O que você está sentindo ou pensando?”. A pessoa pode responder coisas como &quot;Gostaria realmente de ter mais dinheiro&quot;, ou &quot;Sei que os judeus estão procurando Jesus&quot;, ou &quot;Talvez eles me paguem algo se eu disser a eles onde ele está?&quot; Continue a encenação.</p><p>Jesus e seus discípulos estavam comendo juntos a noite. </p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. E com o conhecimento total de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou suas roupas externas, as colocou de lado e enrolou uma toalha em torno de sua cintura. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Jesus: “O que você está sentindo ou pensando?”. A pessoa pode responder coisas como: &quot;Minha hora chegou. ou &quot;Antes de voltar para o Pai, preciso ensinar os discípulos a serem humildes e a servirem uns aos outros&quot;, ou &quot;Eles me permitirão que eu lhes lave os pés?&quot; Continue a encenação.</p><p>Então ele derramou água em uma bacia e começou a lavar os pés dos discípulos e os secou com a toalha, que ele havia enrolado em torno de sua cintura.</p><p>Quando Jesus se aproximou de Simão Pedro para lavar seus pés, Simão Pedro disse a ele: &quot;Senhor, VOCÊ não deve estar lavando MEUS pés&quot;. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Pedro: “O que você está sentindo ou pensando?” A pessoa pode responder coisas como &quot;JESUS lavando MEUS pés? De jeito nenhum!&quot; ou &quot;Jesus é meu Senhor, não meu escravo!&quot; ou &quot;Eu nem sou digno de lavar seus pés!&quot; Continue a encenação.</p><p>Jesus respondeu: &quot;Você ainda não entende por que estou lavando seus pés, mas depois você entenderá&quot;. </p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Jesus respondeu a Pedro, dizendo: &quot;Se eu não lavar seus pés, você não é um de meu povo&quot;.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Jesus disse: &quot;Uma pessoa que se banhou por completo não precisa se lavar, exceto os pés, para ficar inteiramente pura. E vocês discípulos são puros, mas nem todos vocês&quot;. <b>Pause a encenação</b>. Perguntem às pessoas que interpretam os discípulos: “O que vocês estão sentindo ou pensando?”. As pessoas podem responder coisas como &quot;O que Jesus quer dizer? Estamos confusos&quot;, ou &quot;O que nos tornou puros?&quot; ou &quot;Jesus quer dizer que Deus nos perdoou por nosso pecado? Quem é aquele que não é puro entre nós?” Continue a encenação.</p><p>Jesus disse: &quot;Nem todos vocês estão puros&quot;, porque ele sabia quem o trairia.</p><p><b>Este é o fim da gravação.</b></p>\n<h2>5 Preenchendo as Lacunas</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo discutirá os principais termos e palavras dessa passagem.</p><p>Agora antes da Festa da <b>Páscoa</b>, quando Jesus sabia que sua hora havia chegado de partir desse mundo para o <b>Pai</b>, tendo amado os seus que estavam no mundo, ele os amou até o fim. Usem a mesma palavra ou frase para Páscoa que vocês usaram em passagens anteriores. Para mais informações sobre <b>Páscoa</b>, consultem o Glossário Mestre.</p><p><b>Pai</b> é uma maneira pela qual Jesus se referiu a Deus.</p><p>Durante a ceia, quando o <b>diabo</b> já havia colocado no coração de Judas Iscariotes, o filho de Simão, para traí-lo. O diabo, ou Satanás, no Novo Testamento também é às vezes chamado de maligno. O diabo se refere ao líder dos espíritos malignos, chamado <b>Satanás</b>. O nome Satanás significa o adversário, inimigo ou acusador. Deus criou originalmente Satanás como um dos anjos, mas ele decidiu se rebelar contra Deus.</p><p>Parem aqui e discutam em grupo qual palavra ou frase vocês usarão para <b>diabo</b>. Procure a palavra <b>Satanás</b> no Glossário Mestre para mais informações. Pausem este áudio aqui.</p><p>Ele deixou de lado suas <b>roupas exteriores</b> e, tomando uma toalha, a amarrou em torno de sua cintura. A roupa externa era um tecido com fitas, que ele usava como uma capa. </p><p>Parem aqui e, em grupo, olhem para uma imagem de roupas masculinas do tempo de Jesus. Pausem este áudio aqui.</p><p>Então ele derramou água em uma bacia e começou a lavar os pés dos discípulos e a enxugá-los com a toalha que estava enrolada ao redor dele. Use a mesma palavra para <b>&quot;discípulos&quot;</b> que você usou em passagens anteriores. Para mais informações sobre <b>discípulos</b>, consulte o Glossário Mestre.</p><p>Ele veio a Simão Pedro, que disse a ele: &quot;<b>Senhor</b>, você lava meus pés?&quot; Use a mesma palavra ou frase para Senhor que você usou em passagens anteriores. Para mais informações sobre <b>Senhor</b>, consultem o Glossário Mestre.</p>\n<h2>6 Falando a Palavra</h2><p>Ouçam uma versão em áudio da passagem na tradução mais fácil de entender.</p><p>Nesta sessão, em grupo, contem novamente a passagem em seu próprio idioma.</p><p>Primeiro, todo o grupo deve praticar a narração da passagem em seu próprio idioma. Lembrem-se de incluir as coisas que vocês decidiram nas etapas anteriores, como cronologia, palavras, frases, emoções ou qualquer outra coisa que vocês tenham discutido.</p><p>Um membro do grupo deve contar algumas frases da passagem e fazer uma pausa. Outro membro do grupo deve contar a próxima parte da passagem e fazer uma pausa. Façam isso até que o grupo tenha recontado toda a passagem. Os membros do grupo podem corrigir uns aos outros nesta etapa. Pausem este áudio aqui.</p><p>Em seguida, cada membro do grupo deve contar toda a passagem, sem interrupção, pelo menos uma vez. Um membro do grupo pode usar objetos aleatórios, movimentos ou seu esboço para ajudar quem está contando a passagem a se lembrar da passagem. Pausem este áudio aqui.</p><p>Em seguida, os membros do grupo podem decidir qual versão da passagem eles gostaram mais. Vocês podem ter gostado da maneira como um membro do grupo contou uma cena, mas vocês podem ter gostado da maneira como um membro diferente do grupo contou outra cena. Pausem este áudio aqui.</p><p>Finalmente, o grupo pode montar uma versão final da passagem com a qual todos concordem. Cada membro do grupo deve praticar a narração dessa versão final da passagem.</p>",
+"content": "<h2>1 Ouvir e Sentir</h2><p>Nesta etapa, ouçam João 13:1–11 e guardem em seus corações.</p><p>Ouçam uma versão em áudio de João 13:1–11 três vezes, em três traduções diferentes, se possível. Em seguida, conversem em grupo sobre as seguintes perguntas:</p><ul><li>Do que vocês gostam nessa passagem?</li><li>O que vocês não gostam ou não entendem nessa passagem?</li><li>O que essa passagem nos diz sobre Deus ou Jesus?</li><li>O que essa passagem nos conta sobre as pessoas?</li><li>Como este relato impacta o dia a dia de vocês?</li><li>Quem vocês conhecem que precisa ouvir esta história?</li></ul>\n<h2>2 Preparando o Cenário</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Na passagem anterior, João discute a falta de crença em Jesus de muitos judeus que ouviram Jesus e viram seus milagres. Muitos deles o rejeitaram, como as Escrituras judias profetizaram. Outros acreditaram, mas permaneceram em silêncio, com medo de que eles mesmos fossem rejeitados. Então Jesus ensinou ao povo sobre si mesmo — quem ele era e por que ele havia vindo ao mundo. Ele encorajou as pessoas a acreditar nele e receber sua palavra. Ele enfatizou que ele veio de Deus e foi obediente a Deus em tudo o que ele disse.</p><p>Essa passagem é uma narrativa que descreve eventos que se seguiram. Era quase a hora da festa da Páscoa judaica. A Páscoa era uma festa que o povo judeu celebrava a cada ano. Eles se lembraram de como Deus resgatou seus antepassados de serem escravos no Egito. Antes da Páscoa começar, Jesus sabia que agora era a hora, ou o tempo para ele deixar este mundo e ir para o Pai. Era a hora de ele morrer pelas pessoas, como ele havia vindo ao mundo para fazer. Jesus já sabia que sua hora havia chegado — ele não percebeu isso só naquele momento. A palavra &quot;hora&quot; não significava que Jesus morreria nos próximos sessenta minutos. Aqui a palavra &quot;hora&quot; se refere ao momento em que Jesus deixaria o mundo quando o povo o mataria no dia seguinte. Jesus entendeu que era a hora dele de deixar esse mundo e retornar a seu Pai. Jesus não viveria mais na terra com seus discípulos, mas voltaria a estar com Deus. João, o autor, diz que &quot;tendo amado os seus que estavam no mundo, Jesus os amou até o fim&quot;. Jesus havia amado seus discípulos durante seu ministério e ele ainda os amava. Ele sempre havia tido um afeto forte e mostrou amor em suas ações por aqueles que o seguiam na terra. Ele se importou profundamente com eles e continuou a agir para o bem-estar e bênção deles. Os discípulos eram de Jesus no sentido de que Deus havia dado a eles a ele, e eles o amaram, obedeceram e o seguiram. Jesus entendeu que ele havia chegado ao fim de sua vida na terra. Sabendo isso, ele continuou a amar e mostrar amor a seus seguidores. Sua morte por eles mostrou isso e foi o ato final do amor de Jesus.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. O diabo o persuadiu a entregar Jesus nas mãos de seus inimigos. O diabo se refere ao líder dos espíritos malignos, chamado Satanás. O nome Satanás significa o adversário, inimigo ou acusador. Deus criou originalmente Satanás como um dos anjos, mas ele decidiu se rebelar contra Deus.</p><p>Jesus e seus discípulos estavam comendo juntos na noite. A ceia era a última refeição do dia. Geralmente era uma refeição grande que acontecia na noite. João não diz onde isso aconteceu, mas sabemos de outros evangelhos que Jesus e os doze discípulos estavam em uma sala superior em algum lugar de Jerusalém.</p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. Não foi algo que ele percebeu naquele momento. E com o conhecimento pleno de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou e colocou de lado suas roupas externas. A roupa externa era um tecido com fitas, que ele usava como uma capa. Ele ainda tinha suas roupas internas, que era uma túnica. Agora ele estava vestido como um escravo pronto para servir.</p><p>Parem aqui e, em grupo, olhem para uma <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">imagem de roupas masculinas do tempo de Jesus</data>. Pausem este áudio aqui.</p><p>Em seguida, Jesus enrolou uma toalha em torno de sua cintura para soltar suas mãos para lavar. Uma toalha era um longo pedaço de pano de linho. Foi tempo o suficiente para que Jesus pudesse envolvê-lo em torno de sua cintura e usar a ponta solta para secar os pés de seus discípulos.</p><p>Então ele derramou água em uma bacia. Uma bacia era um recipiente para carregar água e de onde se derramava água. Era como um vaso de barro. Ele começou a lavar os pés dos discípulos e a enxugá-los com a toalha que ele estava usando para secá-los. Os discípulos eram os seguidores de Jesus. Aqui João está se referindo a seus discípulos mais próximos, os doze discípulos que Jesus havia escolhido. Naqueles dias, as pessoas usavam sandálias e caminhavam em estradas empoeiradas. Era uma prática comum que um escravo, filhos ou a esposa do anfitrião lavassem os pés dos convidados como um ato de hospitalidade quando eles entravam na casa. Era um trabalho humilde e desagradável. Ao lavar os pés dos discípulos, Jesus assumiu a posição mais baixa de um servo.</p><p>Parem aqui e em grupo olhem para uma imagem de alguém lavando <data class=\"resource-ref\" data-content-id=\"a2759\" data-resource-code=\"FIAImages\">os pés de outra pessoa</data>. Pausem este áudio aqui.</p><p>Quando Jesus chegou a Simão Pedro, Simão Pedro fez a ele uma pergunta: “Senhor, você lavará meus pés?” A pergunta de Pedro mostra sua surpresa e expressa uma repreensão educada. Pedro não achava que Jesus devia lavar seus pés. Pedro não queria que Jesus lavasse seus pés. Ele não queria que Jesus agisse como um escravo e fizesse essa tarefa humilde.</p><p>Jesus respondeu: &quot;Vocês ainda não entendem por que estou lavando seus pés, mas depois vocês entenderão&quot;. Jesus estava ensinando os discípulos a serem humildes e a servir uns aos outros. Mas naquela época, os discípulos não entenderam por que Jesus estava lavando os pés deles. Jesus prometeu que em algum momento no futuro, Pedro entenderia o significado de Jesus lavando seus pés. Ele provavelmente estava se referindo ao futuro próximo, depois de sua morte. Isso é, que apenas depois da morte e da ressurreição de Jesus, Pedro e os outros discípulos perceberiam o significado completo de Jesus lavar seus pés.</p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Pedro rejeitou a ideia de que ele alguma vez deixaria Jesus lavar seus pés. Jesus respondeu dizendo que, a menos que ele o lavasse, Pedro não pertenceria a ele. Jesus estava dizendo a Pedro que recusar o amor que Jesus estava prestes a exibir ao lavar os pés de Pedro simplesmente provaria que ele não era um dos &quot;de Jesus que estavam no mundo&quot;, mas pertencia ao &quot;mundo&quot; em si. Jesus está dizendo que a lavagem era uma condição necessária para pertencer a Jesus ou ser salvo. Refere-se à lavagem que purifica as pessoas de seus pecados, não a lavar seus pés.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Mas Jesus respondeu a Pedro com uma ilustração da vida cotidiana. Ele disse que a pessoa que banhou literalmente todo o seu corpo, não precisa lavar nenhuma parte de seu corpo novamente, exceto seus pés, porque todo o seu corpo está puro. Se alguém se banhasse e então caminhasse para outra casa, seus pés ficavam sujos, mas nada mais. A declaração de Jesus também se refere ao estado de relacionamento correto de uma pessoa com Deus. Uma vez que Jesus lavou ou perdoou alguém, Jesus perdoou o pecado dessa pessoa para sempre. Quando a pessoa peca depois disso, ela não precisa que Jesus a salve novamente. Ele apenas precisa vir até Jesus para pedir seu perdão pelo pecado que cometeu depois que Jesus o salvou. Lavar os pés representa o perdão dos pecados que as pessoas cometem depois que Jesus as salvou.</p><p>Parem aqui e, em grupo, discutam se há histórias em sua cultura, que ilustram verdades mais profundas sobre a vida ou verdades espirituais com exemplos da vida cotidiana. Compartilhe uma dessas histórias aqui. Pausem este áudio aqui.</p><p>Então Jesus usou essa comparação com a lavagem na água para falar não apenas com Simão, mas também com os outros discípulos na sala. Ele disse: &quot;E vocês estão puros, mas nem todos vocês&quot;. Ele estava dizendo que ele perdoou os pecados deles e por causa disso eles estavam &quot;puros&quot;. Jesus perdoou o pecado deles quando os discípulos acreditaram em suas palavras e acreditaram que Jesus era o Cristo, o salvador prometido. No entanto, nem todos eles confiaram em Jesus e então nem todos eles estavam puros.</p><p>Agora João acrescenta uma explicação. Jesus sabia qual de seus discípulos o trairia. Trair alguém significa colocar um amigo no poder de seus inimigos. Ele sabia que era Judas. Judas não pediu a Jesus que o perdoasse e o lavasse, mas o traiu. A razão pela qual Jesus disse: &quot;Nem todos vocês estão puros&quot; é que ele sabia quem o trairia.</p>\n<h2>3 Identificando as Cenas</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo definirá as cenas, os personagens e o cenário desta passagem. Em seguida, o grupo visualizará essa passagem.</p><p>Essa passagem tem nove cenas.</p><p><b>Na primeira cena:</b> João define a cena, dando o momento da história e uma compreensão dos pensamentos de Jesus. Era pouco antes da festa da Páscoa e Jesus sabe que sua hora de deixar esse mundo e voltar a seu Pai chegou. Jesus, que sempre amou aqueles que acreditavam nele, os amaria até o fim.</p><p><b>Na segunda cena:</b> o diabo dá a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus.</p><p><b>Na terceira cena:</b> Jesus e os doze discípulos estão comendo juntos.</p><p><b>Na quarta cena:</b> sendo plenamente ciente de seu status como aquele que Deus enviou, Jesus se levanta da mesa de jantar, coloca sua veste externa e amarra uma toalha em torno de sua cintura.</p><p><b>Na quinta cena:</b> Jesus derrama água em uma bacia e começa a lavar os pés dos discípulos. Ele os seca com a toalha amarrada em torno de sua cintura.</p><p><b>Na sexta cena:</b> Jesus se aproxima de Simão Pedro, que protesta e diz a Jesus que ele não deveria estar lavando seus pés. Jesus responde a Simão Pedro, dizendo a ele que ele não entende as ações de Jesus agora, mas as entenderá depois que alguns eventos acontecerem.</p><p><b>Na sétima cena:</b> Pedro protesta fortemente, dizendo a Jesus que ele nunca permitirá que Jesus lave seus pés. Jesus responde dizendo que, a menos que ele lave os pés de Pedro, Pedro não pertencerá a ele.</p><p><b>Na oitava cena:</b> Simão Pedro responde com entusiasmo, dizendo que nesse caso ele quer que Jesus lave suas mãos e a cabeça também. Jesus responde, dizendo que aquele que recebeu um banho não precisa lavar todo o seu corpo novamente, exceto os pés, porque todo o seu corpo é puro. Ele diz aos discípulos que eles são puros, mas nem todos eles.</p><p><b>Na nona cena:</b> João, o autor, explica que Jesus sabe quem o trairia e é por isso que ele disse que nem todos os discípulos estavam puros.</p><p>Os personagens dessa passagem são:</p><ul><li>Jesus</li><li>Deus, o Pai</li><li>O diabo</li><li>Judas, filho de Simão Iscariotes</li><li>Discípulos de Jesus</li><li>E Simão Pedro</li></ul><p>Em grupo, prestem atenção às partes do cenário da passagem:</p><p>A história começa pouco antes da festa da Páscoa judaica. Uma passagem posterior em João nos diz que os eventos estão acontecendo na quinta-feira à noite. Jesus sabia que chegou a hora de ele deixar esse mundo e voltar ao Pai. João, o autor, diz que Jesus sempre havia amado aqueles que eram seus no mundo, aqueles que Deus deu a ele. E Jesus os amou até o fim.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. </p><p>Jesus e seus discípulos estavam comendo juntos a noite. A ceia era a última refeição do dia. Geralmente era uma refeição grande que acontecia na noite. João não diz onde isso aconteceu, mas sabemos de outros evangelhos que Jesus e os doze discípulos estavam em uma sala superior em algum lugar de Jerusalém.</p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. E com o conhecimento pleno de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou e colocou de lado suas roupas externas. A roupa externa era um tecido com fitas, que ele usava como uma capa. Ele ainda tinha suas roupas internas, que era uma túnica. Ele enrolou uma toalha em torno de sua cintura.</p><p>Parem aqui e, em grupo, olhem para uma imagem de roupas masculinas do tempo de Jesus. Pausem este áudio aqui.</p><p>Os discípulos estavam sentados, apoiados no lado esquerdo. Eles usavam seus braços direitos para chegar aos pratos que estavam na mesa, ou mesas, que ficavam na frente deles. Jesus derramou água em uma bacia, que era um vaso particular para lavar os pés. Ele então deu voltas atrás de onde os discípulos tinham os pés esticados atrás deles. Lá, ele derramou água da bacia sobre os pés deles e os secou com a toalha, que ele havia enrolado em torno de sua cintura.</p><p>Parem aqui e em grupo olhem para uma imagem de alguém lavando os pés de outra pessoa. Pausem este áudio aqui.</p><p>Quando Jesus se aproximou de Simão Pedro para lavar seus pés, Simão Pedro disse a ele: &quot;Senhor, VOCÊ não deve estar lavando MEUS pés&quot;. Simão enfatizou as palavras &quot;VOCÊ&quot; e &quot;MEU&quot; para mostrar que não era certo que Jesus lavasse seus pés. Jesus respondeu: &quot;Você ainda não entende por que estou lavando seus pés, mas depois você entenderá&quot;. </p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Jesus respondeu a Pedro, dizendo: &quot;Se eu não lavar seus pés, você não é um de meu povo&quot;.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Mas Jesus respondeu a Pedro com uma ilustração da vida cotidiana. Ele disse que a pessoa que banhou todo o seu corpo, não precisa lavar nenhuma parte de seu corpo novamente, exceto seus pés, porque todo o corpo dela está puro. A declaração de Jesus também tem um significado espiritual. Quando Jesus perdoou alguém de seu pecado, essa pessoa não precisa receber o perdão completo novamente, mas apenas o perdão por seus pecados que cometeu depois disso. Então Jesus disse que os discípulos eram completamente puros, mas nem todos eles.</p><p>Agora João acrescenta uma explicação. Jesus sabia qual de seus discípulos o trairia. Ele sabia que era Judas. É por isso que ele disse: &quot;Nem todos vocês estão puros&quot;.</p><p>Agora, o grupo deve produzir o roteiro, desenhar ou usar objetos para visualizar a passagem e as ações nela.</p><p><b>Este é o fim da gravação.</b></p>\n<h2>4 Incorporando o Texto</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo encenará a passagem.</p><p>Essa passagem tem nove cenas.</p><p>Os personagens dessa passagem são:</p><ul><li>Jesus</li><li>Deus, o Pai</li><li>O diabo</li><li>Judas, filho de Simão Iscariotes</li><li>Discípulos de Jesus</li><li>E Simão Pedro</li></ul><p>Como um grupo, encenem a passagem duas vezes. Vocês devem encenar a passagem em seu próprio idioma.</p><p>Primeiro, encenem a passagem sem interrupção. Prestem atenção ao diálogo, ao fluxo, ao enredo e à cronologia da passagem. Certifique-se de não pular a interpretação das partes difíceis ou importantes da passagem. Ajudem-se mutuamente a lembrar de cada parte da passagem. Pare esse áudio aqui e encene a passagem.</p><p>O grupo deve encenar essa passagem pela segunda vez. Em certos pontos da encenação, faça uma pausa e pergunte à pessoa que está interpretando o personagem: “O que você está sentindo ou pensando?” A pessoa que interpreta o personagem deve responder o que ela estaria sentindo ou pensando se ela fosse esse personagem. Então continue a encenação Pause este áudio aqui e encene a passagem pela segunda vez.</p><p>A seguir um exemplo da encenação e das possíveis respostas.</p><p>A história começa pouco antes da festa da Páscoa judaica. Jesus sabia que chegou a hora de ele deixar esse mundo e voltar ao Pai. Jesus sempre havia amado aqueles que eram seus no mundo, aqueles que Deus deu a ele. E Jesus os amou até o fim.</p><p>Algum tempo antes da ceia que Jesus estava prestes a comer com seus discípulos, o diabo deu a Judas, o filho de Simão Iscariotes, a ideia e o desejo de trair Jesus. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Judas: “O que você está sentindo ou pensando?”. A pessoa pode responder coisas como &quot;Gostaria realmente de ter mais dinheiro&quot;, ou &quot;Sei que os judeus estão procurando Jesus&quot;, ou &quot;Talvez eles me paguem algo se eu disser a eles onde ele está?&quot; Continue a encenação.</p><p>Jesus e seus discípulos estavam comendo juntos a noite. </p><p>Jesus sabia que Deus, o Pai, havia dado a ele poder sobre tudo. Jesus também sabia que Deus o enviou para a terra e que ele logo deixaria a terra e retornaria a Deus no céu. Jesus sempre soube essas coisas. E com o conhecimento total de seu verdadeiro status e posição, Jesus se levantou da mesa e tirou suas roupas externas, as colocou de lado e enrolou uma toalha em torno de sua cintura. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Jesus: “O que você está sentindo ou pensando?”. A pessoa pode responder coisas como: &quot;Minha hora chegou. ou &quot;Antes de voltar para o Pai, preciso ensinar os discípulos a serem humildes e a servirem uns aos outros&quot;, ou &quot;Eles me permitirão que eu lhes lave os pés?&quot; Continue a encenação.</p><p>Então ele derramou água em uma bacia e começou a lavar os pés dos discípulos e os secou com a toalha, que ele havia enrolado em torno de sua cintura.</p><p>Quando Jesus se aproximou de Simão Pedro para lavar seus pés, Simão Pedro disse a ele: &quot;Senhor, VOCÊ não deve estar lavando MEUS pés&quot;. <b>Pause a encenação</b>. Pergunte à pessoa que interpreta Pedro: “O que você está sentindo ou pensando?” A pessoa pode responder coisas como &quot;JESUS lavando MEUS pés? De jeito nenhum!&quot; ou &quot;Jesus é meu Senhor, não meu escravo!&quot; ou &quot;Eu nem sou digno de lavar seus pés!&quot; Continue a encenação.</p><p>Jesus respondeu: &quot;Você ainda não entende por que estou lavando seus pés, mas depois você entenderá&quot;. </p><p>Pedro protestou fortemente: &quot;Você nunca lavará meus pés&quot;. Jesus respondeu a Pedro, dizendo: &quot;Se eu não lavar seus pés, você não é um de meu povo&quot;.</p><p>Pedro respondeu com entusiasmo, indicando seu desejo de pertencer a Jesus. Ele disse: &quot;Então lave minhas mãos e cabeça também, Senhor, não apenas meus pés!&quot;</p><p>Jesus disse: &quot;Uma pessoa que se banhou por completo não precisa se lavar, exceto os pés, para ficar inteiramente pura. E vocês discípulos são puros, mas nem todos vocês&quot;. <b>Pause a encenação</b>. Perguntem às pessoas que interpretam os discípulos: “O que vocês estão sentindo ou pensando?”. As pessoas podem responder coisas como &quot;O que Jesus quer dizer? Estamos confusos&quot;, ou &quot;O que nos tornou puros?&quot; ou &quot;Jesus quer dizer que Deus nos perdoou por nosso pecado? Quem é aquele que não é puro entre nós?” Continue a encenação.</p><p>Jesus disse: &quot;Nem todos vocês estão puros&quot;, porque ele sabia quem o trairia.</p><p><b>Este é o fim da gravação.</b></p>\n<h2>5 Preenchendo as Lacunas</h2><p>Ouçam uma versão em áudio de João 13:1–11 na tradução mais fácil de entender.</p><p>Nesta etapa, o grupo discutirá os principais termos e palavras dessa passagem.</p><p>Agora antes da Festa da <b>Páscoa</b>, quando Jesus sabia que sua hora havia chegado de partir desse mundo para o <b>Pai</b>, tendo amado os seus que estavam no mundo, ele os amou até o fim. Usem a mesma palavra ou frase para Páscoa que vocês usaram em passagens anteriores. Para mais informações sobre <b>Páscoa</b>, consultem o Glossário Mestre.</p><p><b>Pai</b> é uma maneira pela qual Jesus se referiu a Deus.</p><p>Durante a ceia, quando o <b>diabo</b> já havia colocado no coração de Judas Iscariotes, o filho de Simão, para traí-lo. O diabo, ou Satanás, no Novo Testamento também é às vezes chamado de maligno. O diabo se refere ao líder dos espíritos malignos, chamado <b>Satanás</b>. O nome Satanás significa o adversário, inimigo ou acusador. Deus criou originalmente Satanás como um dos anjos, mas ele decidiu se rebelar contra Deus.</p><p>Parem aqui e discutam em grupo qual palavra ou frase vocês usarão para <b>diabo</b>. Procure a palavra <b>Satanás</b> no Glossário Mestre para mais informações. Pausem este áudio aqui.</p><p>Ele deixou de lado suas <b>roupas exteriores</b> e, tomando uma toalha, a amarrou em torno de sua cintura. A roupa externa era um tecido com fitas, que ele usava como uma capa. </p><p>Parem aqui e, em grupo, olhem para uma imagem de roupas masculinas do tempo de Jesus. Pausem este áudio aqui.</p><p>Então ele derramou água em uma bacia e começou a lavar os pés dos discípulos e a enxugá-los com a toalha que estava enrolada ao redor dele. Use a mesma palavra para <b>&quot;discípulos&quot;</b> que você usou em passagens anteriores. Para mais informações sobre <b>discípulos</b>, consulte o Glossário Mestre.</p><p>Ele veio a Simão Pedro, que disse a ele: &quot;<b>Senhor</b>, você lava meus pés?&quot; Use a mesma palavra ou frase para Senhor que você usou em passagens anteriores. Para mais informações sobre <b>Senhor</b>, consultem o Glossário Mestre.</p>\n<h2>6 Falando a Palavra</h2><p>Ouçam uma versão em áudio da passagem na tradução mais fácil de entender.</p><p>Nesta sessão, em grupo, contem novamente a passagem em seu próprio idioma.</p><p>Primeiro, todo o grupo deve praticar a narração da passagem em seu próprio idioma. Lembrem-se de incluir as coisas que vocês decidiram nas etapas anteriores, como cronologia, palavras, frases, emoções ou qualquer outra coisa que vocês tenham discutido.</p><p>Um membro do grupo deve contar algumas frases da passagem e fazer uma pausa. Outro membro do grupo deve contar a próxima parte da passagem e fazer uma pausa. Façam isso até que o grupo tenha recontado toda a passagem. Os membros do grupo podem corrigir uns aos outros nesta etapa. Pausem este áudio aqui.</p><p>Em seguida, cada membro do grupo deve contar toda a passagem, sem interrupção, pelo menos uma vez. Um membro do grupo pode usar objetos aleatórios, movimentos ou seu esboço para ajudar quem está contando a passagem a se lembrar da passagem. Pausem este áudio aqui.</p><p>Em seguida, os membros do grupo podem decidir qual versão da passagem eles gostaram mais. Vocês podem ter gostado da maneira como um membro do grupo contou uma cena, mas vocês podem ter gostado da maneira como um membro diferente do grupo contou outra cena. Pausem este áudio aqui.</p><p>Finalmente, o grupo pode montar uma versão final da passagem com a qual todos concordem. Cada membro do grupo deve praticar a narração dessa versão final da passagem.</p>",
 "associations": {
 "passage": [
 {
@@ -9144,6 +9144,13 @@
 "content_id": "a134",
 "resource_code": "FIAImages",
 "label": "imagem de roupas masculinas do tempo de Jesus",
+"language": "por"
+},
+{
+"reference_id": 0,
+"content_id": "a2759",
+"resource_code": "FIAImages",
+"label": "os pés de outra pessoa",
 "language": "por"
 }
 ],
@@ -9184,39 +9191,11 @@
 "preferred_label": "toalha"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "person:Simon.7",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Simão"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "para sempre"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Judas"
 },
 {
 "id": "keyterm:Ability",
@@ -9233,11 +9212,39 @@
 "preferred_label": "Páscoa"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
+"id": "person:Simon.7",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Simão"
+},
+{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "coração"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "amor"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Judas"
 },
 {
 "id": "realia:Bowl",
@@ -9370,67 +9377,11 @@
 "preferred_label": "Simão"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "obrigado"
-},
-{
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Satanás"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "escolhido"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Pedro"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "espírito"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Escrituras"
+"preferred_label": "feliz"
 },
 {
 "id": "keyterm:BearWitness",
@@ -9440,11 +9391,67 @@
 "preferred_label": "dar testemunho"
 },
 {
-"id": "keyterm:Happy",
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Pedro"
+},
+{
+"id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "feliz"
+"preferred_label": "Escrituras"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "amor"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "espírito"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Satanás"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "obrigado"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "escolhido"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
 },
 {
 "id": "realia:MoneyBox",
@@ -9542,6 +9549,13 @@
 "preferred_label": "Jesus"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "Pedro"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -9563,13 +9577,6 @@
 "preferred_label": "vida"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "Pedro"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3125,
@@ -9577,11 +9584,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
+"preferred_label": "mandamento"
 },
 {
 "id": "keyterm:Disciple",
@@ -9591,11 +9598,11 @@
 "preferred_label": "ser discípulo"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "mandamento"
+"preferred_label": "com certeza!"
 },
 {
 "id": "group:Jews",
@@ -9679,18 +9686,18 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2786,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
 "id": "person:Philip",
 "type": "person",
 "confidence": 0.2786,
 "match_method": "canonical",
 "preferred_label": "Filipe"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2786,
+"match_method": "canonical",
+"preferred_label": "nome"
 },
 {
 "id": "person:Jesus.2",
@@ -9707,32 +9714,18 @@
 "preferred_label": "verdade"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
 "id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Tomé"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "palavra"
 },
 {
 "id": "keyterm:Heart",
@@ -9742,11 +9735,25 @@
 "preferred_label": "coração"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "palavra"
+"preferred_label": "com certeza!"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vida"
 },
 {
 "id": "realia:House",
@@ -9802,13 +9809,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3571,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.3571,
@@ -9816,11 +9816,11 @@
 "preferred_label": "mandamento"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3286,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3571,
 "match_method": "canonical",
-"preferred_label": "amor"
+"preferred_label": "Espírito Santo"
 },
 {
 "id": "keyterm:Ability",
@@ -9830,18 +9830,11 @@
 "preferred_label": "habilidade"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Love",
 "type": "keyterm",
-"confidence": 0.2143,
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "verdade"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "vida"
+"preferred_label": "amor"
 },
 {
 "id": "keyterm:Always",
@@ -9856,6 +9849,20 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "rogar"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "verdade"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "vida"
 }
 ]
 }
@@ -9918,18 +9925,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.48,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.48,
 "match_method": "canonical",
 "preferred_label": "habilidade"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.48,
+"match_method": "canonical",
+"preferred_label": "amor"
 },
 {
 "id": "person:Judas",
@@ -9939,18 +9946,32 @@
 "preferred_label": "Judas"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "mandar"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Jesus"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "coração"
 },
 {
 "id": "keyterm:Peace",
@@ -9974,25 +9995,11 @@
 "preferred_label": "Judas"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Jesus"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
-"id": "keyterm:Heart",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "coração"
+"preferred_label": "nome"
 }
 ]
 }
@@ -10090,11 +10097,25 @@
 "preferred_label": "escolhido"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Clean",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "puro"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "motivo de alegria"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "palavra"
 },
 {
 "id": "keyterm:Disciple",
@@ -10102,6 +10123,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
 },
 {
 "id": "keyterm:Glory",
@@ -10118,32 +10146,11 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Clean",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "puro"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "motivo de alegria"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "palavra"
+"preferred_label": "nome"
 }
 ]
 }
@@ -10199,13 +10206,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
@@ -10220,39 +10220,18 @@
 "preferred_label": "dar testemunho"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "amizade"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "verdade"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "escolhido"
 },
 {
 "id": "keyterm:Law",
@@ -10262,11 +10241,39 @@
 "preferred_label": "Lei"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "verdade"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "escolhido"
 }
 ]
 }
@@ -10322,32 +10329,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "verdade"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Ser (ou mostrar-se) justo"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
+"preferred_label": "Juízo"
 },
 {
 "id": "keyterm:Ability",
@@ -10357,6 +10343,13 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
 "id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.26,
@@ -10364,11 +10357,32 @@
 "preferred_label": "processo judicial"
 },
 {
-"id": "keyterm:Judgment",
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "Juízo"
+"preferred_label": "Ser (ou mostrar-se) justo"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "verdade"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "rogar"
 },
 {
 "id": "keyterm:Priesthood",
@@ -10376,6 +10390,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "sacerdócio"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "coração"
 },
 {
 "id": "keyterm:Glory",
@@ -10392,13 +10413,6 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Decidido"
-},
-{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.18,
@@ -10406,18 +10420,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "coração"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Decidido"
 },
 {
 "id": "realia:Synagogue",
@@ -10465,11 +10472,11 @@
 "preferred_label": "rogar"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "habilidade"
 },
 {
 "id": "keyterm:Surely",
@@ -10486,11 +10493,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "nome"
 },
 {
 "id": "keyterm:Disciple",
@@ -10498,13 +10505,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Discípulos"
 },
 {
 "id": "person:Jesus.2",
@@ -10519,6 +10519,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "coração"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Discípulos"
 }
 ]
 }
@@ -10588,25 +10595,11 @@
 "preferred_label": "ter bom ânimo"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "fazer a paz"
 },
 {
 "id": "group:GenericDisciples",
@@ -10628,6 +10621,20 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "amizade"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "fazer a paz"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "nome"
 }
 ]
 }
@@ -10774,25 +10781,11 @@
 "preferred_label": "verdade"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "para sempre"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "consagração"
 },
 {
 "id": "person:Jesus.2",
@@ -10802,13 +10795,6 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "rogar"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -10816,11 +10802,25 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Destroy",
+"id": "keyterm:AskFor",
 "type": "keyterm",
-"confidence": 0.1842,
+"confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "destruir"
+"preferred_label": "rogar"
+},
+{
+"id": "keyterm:Consecration.2",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "consagração"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
 },
 {
 "id": "keyterm:Authority.2",
@@ -10830,11 +10830,32 @@
 "preferred_label": "autoridade"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Destroy",
+"type": "keyterm",
+"confidence": 0.1842,
+"match_method": "canonical",
+"preferred_label": "destruir"
+},
+{
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "fazer acontecer"
+"preferred_label": "corpo"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "céu"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "palavra"
 },
 {
 "id": "keyterm:Holy",
@@ -10842,6 +10863,20 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "santo"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "crer"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -10856,34 +10891,6 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Escrituras"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "céu"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "corpo"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "palavra"
 }
 ]
 }
@@ -10974,11 +10981,11 @@
 "preferred_label": "crer"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "rogar"
 },
 {
 "id": "keyterm:Just",
@@ -10988,11 +10995,11 @@
 "preferred_label": "Ser (ou mostrar-se) justo"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "nome"
 }
 ]
 }
@@ -11132,18 +11139,18 @@
 "preferred_label": "Caifás"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "judeus"
-},
-{
 "id": "place:Nazareth",
 "type": "place",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "Nazaré"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "judeus"
 },
 {
 "id": "keyterm:Disciple",
@@ -11160,11 +11167,11 @@
 "preferred_label": "Pedro"
 },
 {
-"id": "person:Malchus",
-"type": "person",
+"id": "group:MilitaryMembers",
+"type": "group",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "Malco"
+"preferred_label": "militares"
 },
 {
 "id": "person:Annas",
@@ -11174,18 +11181,11 @@
 "preferred_label": "Anás"
 },
 {
-"id": "group:MilitaryMembers",
-"type": "group",
+"id": "person:Malchus",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "militares"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
+"preferred_label": "Malco"
 },
 {
 "id": "group:GenericOfficials",
@@ -11195,25 +11195,25 @@
 "preferred_label": "Autoridades Públicas"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "nome"
-},
-{
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "Cedrom"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "nome"
 },
 {
 "id": "group:Pharisee",
@@ -11223,11 +11223,11 @@
 "preferred_label": "fariseus"
 },
 {
-"id": "realia:Torch",
-"type": "realia",
-"confidence": 0.1364,
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "tocha"
+"preferred_label": "Cedrom"
 },
 {
 "id": "realia:Lantern",
@@ -11242,6 +11242,13 @@
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "bainha"
+},
+{
+"id": "realia:Torch",
+"type": "realia",
+"confidence": 0.1364,
+"match_method": "canonical",
+"preferred_label": "tocha"
 }
 ]
 }
@@ -11346,13 +11353,6 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "person:GenericServant",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "Um servo"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -11360,18 +11360,11 @@
 "preferred_label": "rogar"
 },
 {
-"id": "person:Annas",
+"id": "person:GenericServant",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Anás"
-},
-{
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Caifás"
+"preferred_label": "Um servo"
 },
 {
 "id": "keyterm:Ability",
@@ -11381,11 +11374,11 @@
 "preferred_label": "habilidade"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Annas",
+"type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "judeus"
+"preferred_label": "Anás"
 },
 {
 "id": "keyterm:BearWitness",
@@ -11395,18 +11388,25 @@
 "preferred_label": "dar testemunho"
 },
 {
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Caifás"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "judeus"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "Templo"
-},
-{
-"id": "realia:Courtyard",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "pátio"
 },
 {
 "id": "realia:Door",
@@ -11421,6 +11421,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "galo"
+},
+{
+"id": "realia:Courtyard",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "pátio"
 },
 {
 "id": "realia:Synagogue",
@@ -11525,11 +11532,11 @@
 "preferred_label": "judeus"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "verdade"
+"preferred_label": "Páscoa"
 },
 {
 "id": "keyterm:Ability",
@@ -11539,11 +11546,11 @@
 "preferred_label": "habilidade"
 },
 {
-"id": "keyterm:Passover",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "Páscoa"
+"preferred_label": "verdade"
 },
 {
 "id": "realia:Palace",
@@ -11560,25 +11567,18 @@
 "preferred_label": "ser lícito"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Reino"
-},
-{
-"id": "person:Caiaphas",
+"id": "person:Barabbas",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Caifás"
+"preferred_label": "Barrabás"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "dar testemunho"
 },
 {
 "id": "keyterm:Defilement",
@@ -11588,20 +11588,6 @@
 "preferred_label": "contaminação"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Decidido"
-},
-{
-"id": "person:Barabbas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Barrabás"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -11609,11 +11595,32 @@
 "preferred_label": "Lei"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Caifás"
+},
+{
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
+"preferred_label": "Reino"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Decidido"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
 }
 ]
 }
@@ -11767,13 +11774,6 @@
 "preferred_label": "Tibério"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "autoridade"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2562,
@@ -11781,11 +11781,39 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "autoridade"
+},
+{
 "id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.1963,
 "match_method": "canonical",
 "preferred_label": "espinheiro"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "capa"
+},
+{
+"id": "realia:Crown.2",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "coroa"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "sarça"
 },
 {
 "id": "realia:Crown",
@@ -11802,27 +11830,6 @@
 "preferred_label": "acácia"
 },
 {
-"id": "realia:Crown.2",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "coroa"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "capa"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "sarça"
-},
-{
 "id": "place:Gabbatha",
 "type": "place",
 "confidence": 0.1906,
@@ -11830,25 +11837,18 @@
 "preferred_label": "Gabatá"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Lei"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Pecar"
 },
 {
 "id": "keyterm:Ought",
@@ -11863,6 +11863,13 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Páscoa"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Temor"
 },
 {
 "id": "realia:Palace",
@@ -12044,18 +12051,18 @@
 "preferred_label": "Pilatos"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Escrituras"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Escrituras"
 },
 {
 "id": "realia:SourWine",
@@ -12093,13 +12100,6 @@
 "preferred_label": "Cleopas"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "fazer acontecer"
-},
-{
 "id": "place:Golgotha",
 "type": "place",
 "confidence": 0.1821,
@@ -12107,18 +12107,18 @@
 "preferred_label": "Gólgota"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "espírito"
-},
-{
 "id": "person:Marymagdalene",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Maria Madalena"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "espírito"
 },
 {
 "id": "keyterm:Love",
@@ -12135,6 +12135,13 @@
 "preferred_label": "Sacerdotes"
 },
 {
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "fazer acontecer"
+},
+{
 "id": "flora:Hyssop",
 "type": "flora",
 "confidence": 0.1364,
@@ -12142,18 +12149,18 @@
 "preferred_label": "hissopo"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "túnica longa"
-},
-{
 "id": "realia:Lot",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "sorte"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "túnica longa"
 }
 ]
 }
@@ -12279,18 +12286,18 @@
 ],
 "acai": [
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.45,
-"match_method": "canonical",
-"preferred_label": "judeus"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.45,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.45,
+"match_method": "canonical",
+"preferred_label": "judeus"
 },
 {
 "id": "keyterm:Body.3",
@@ -12307,13 +12314,6 @@
 "preferred_label": "cruz"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Escrituras"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.275,
@@ -12326,6 +12326,13 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Pilatos"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Escrituras"
 },
 {
 "id": "realia:Aloes",
@@ -12363,11 +12370,32 @@
 "preferred_label": "Arimateia"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "dar testemunho"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "fazer acontecer"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "sangue"
 },
 {
 "id": "keyterm:Fear",
@@ -12384,13 +12412,6 @@
 "preferred_label": "verdadeiro"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "dar testemunho"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1875,
@@ -12398,18 +12419,11 @@
 "preferred_label": "sábado"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "flora:Aloes",
+"type": "flora",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "sangue"
+"preferred_label": "aloés"
 },
 {
 "id": "realia:Myrrh",
@@ -12417,13 +12431,6 @@
 "confidence": 0.1442,
 "match_method": "canonical",
 "preferred_label": "Mirra"
-},
-{
-"id": "flora:Aloes",
-"type": "flora",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "aloés"
 },
 {
 "id": "realia:Spear",
@@ -12598,25 +12605,11 @@
 "preferred_label": "linho"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "crer"
-},
-{
 "id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "semana"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "amizade"
 },
 {
 "id": "keyterm:Body.3",
@@ -12626,11 +12619,11 @@
 "preferred_label": "corpo"
 },
 {
-"id": "deity:Lord",
+"id": "deity:Angel",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "SENHOR"
+"preferred_label": "Um Anjo"
 },
 {
 "id": "keyterm:Scripture",
@@ -12640,11 +12633,25 @@
 "preferred_label": "Escrituras"
 },
 {
-"id": "deity:Angel",
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "amizade"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
+"id": "deity:Lord",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Um Anjo"
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:BandOfCloth",
@@ -12826,32 +12833,11 @@
 "preferred_label": "Pecar"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "feliz"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "símbolo"
 },
 {
 "id": "group:Jews",
@@ -12861,25 +12847,18 @@
 "preferred_label": "judeus"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Um Grupo de Discípulos"
-},
-{
-"id": "keyterm:Example",
+"id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "símbolo"
+"preferred_label": "semana"
 },
 {
-"id": "keyterm:Faithfulness",
+"id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Fidelidade"
+"preferred_label": "ser infiel"
 },
 {
 "id": "keyterm:Life",
@@ -12889,11 +12868,46 @@
 "preferred_label": "vida"
 },
 {
-"id": "keyterm:Week",
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Um Grupo de Discípulos"
+},
+{
+"id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "semana"
+"preferred_label": "Fidelidade"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Temor"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "feliz"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
 },
 {
 "id": "keyterm:Forgive",
@@ -12901,13 +12915,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "perdoar"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "ser infiel"
 },
 {
 "id": "realia:Nail",
@@ -13061,18 +13068,18 @@
 "preferred_label": "rede de arremesso"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.2864,
-"match_method": "canonical",
-"preferred_label": "rede de pesca"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.2864,
 "match_method": "canonical",
 "preferred_label": "navio"
+},
+{
+"id": "realia:Fishnet",
+"type": "realia",
+"confidence": 0.2864,
+"match_method": "canonical",
+"preferred_label": "rede de pesca"
 },
 {
 "id": "person:Nathanael",
@@ -13082,25 +13089,11 @@
 "preferred_label": "Natanael"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "ressurreição"
-},
-{
-"id": "person:Zebedee",
+"id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Zebedeu"
+"preferred_label": "Tomé"
 },
 {
 "id": "place:Cana",
@@ -13110,11 +13103,18 @@
 "preferred_label": "Caná"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "mar da Galileia"
+},
+{
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "autoridade"
+"preferred_label": "ressurreição"
 },
 {
 "id": "place:Galilee",
@@ -13124,18 +13124,25 @@
 "preferred_label": "Galileia"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Love",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "mar da Galileia"
+"preferred_label": "amor"
 },
 {
-"id": "person:Thomas",
+"id": "person:Zebedee",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "Tomé"
+"preferred_label": "Zebedeu"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "autoridade"
 },
 {
 "id": "realia:Cubit.2",
@@ -13247,18 +13254,18 @@
 "preferred_label": "amizade"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3727,
 "match_method": "canonical",
 "preferred_label": "ser discípulo"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "amor"
 },
 {
 "id": "fauna:Lamb",
@@ -13268,25 +13275,11 @@
 "preferred_label": "Cordeiro"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "com certeza!"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "glória"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "verdadeiro"
+"preferred_label": "dar testemunho"
 },
 {
 "id": "keyterm:Ability",
@@ -13296,6 +13289,27 @@
 "preferred_label": "habilidade"
 },
 {
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "verdadeiro"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "glória"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "com certeza!"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1909,
@@ -13303,11 +13317,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "dar testemunho"
+"preferred_label": "bode"
 },
 {
 "id": "fauna:Flock",
@@ -13322,13 +13336,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "rolo"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "bode"
 }
 ]
 }

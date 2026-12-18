@@ -138,11 +138,18 @@
 "preferred_label": "अनुग्रह"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "शरीर"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "यूहन्ना"
 },
 {
 "id": "keyterm:Truth",
@@ -159,25 +166,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "यूहन्ना"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
+"preferred_label": "नाम"
 },
 {
 "id": "keyterm:Law",
@@ -187,11 +180,11 @@
 "preferred_label": "व्यवस्था"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:True",
 "type": "keyterm",
-"confidence": 0.1846,
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "तेज"
+"preferred_label": "सच्चा"
 },
 {
 "id": "keyterm:Blood",
@@ -208,18 +201,25 @@
 "preferred_label": "मूसा"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "अधिकार"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "यीशु"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "अधिकार"
 }
 ]
 }
@@ -303,11 +303,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "बपतिस्मा"
+"preferred_label": "माँगना"
 },
 {
 "id": "person:John",
@@ -317,18 +317,11 @@
 "preferred_label": "यूहन्ना"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.385,
 "match_method": "canonical",
-"preferred_label": "माँगना"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "एलिय्याह"
+"preferred_label": "बपतिस्मा"
 },
 {
 "id": "person:Jesus.2",
@@ -338,6 +331,13 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "person:Elijah",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "एलिय्याह"
+},
+{
 "id": "place:Bethany.2",
 "type": "place",
 "confidence": 0.215,
@@ -345,11 +345,11 @@
 "preferred_label": "बैतनिय्याह"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "यरदन नदी"
+"preferred_label": "गवाही देना"
 },
 {
 "id": "place:Jerusalem",
@@ -387,18 +387,18 @@
 "preferred_label": "यहूदी"
 },
 {
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "यरदन नदी"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "गवाही देना"
 },
 {
 "id": "person:Isaiah",
@@ -496,11 +496,11 @@
 ],
 "acai": [
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "बपतिस्मा"
+"preferred_label": "गवाही देना"
 },
 {
 "id": "deity:HolySpirit",
@@ -510,46 +510,11 @@
 "preferred_label": "पवित्र आत्मा"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "यूहन्ना"
+"preferred_label": "बपतिस्मा"
 },
 {
 "id": "person:Israel",
@@ -559,11 +524,46 @@
 "preferred_label": "इस्राएल"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "आकाश"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "यीशु"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "यूहन्ना"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "fauna:Lamb",
@@ -654,18 +654,18 @@
 "preferred_label": "यूहन्ना"
 },
 {
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "अन्द्रियास"
-},
-{
 "id": "person:John.4",
 "type": "person",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "यूहन्ना"
+},
+{
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "अन्द्रियास"
 },
 {
 "id": "person:GenericDisciple",
@@ -805,20 +805,6 @@
 "preferred_label": "बैतसैदा"
 },
 {
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "इस्राएली"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.2,
@@ -826,60 +812,11 @@
 "preferred_label": "व्यवस्था"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "यूसुफ"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
-"id": "place:Galilee",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "गलील"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "एक स्वर्गदूत"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "आकाश"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "सचमुच!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "person:Andrew",
-"type": "person",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "अन्द्रियास"
 },
 {
 "id": "deity:Lord",
@@ -896,11 +833,74 @@
 "preferred_label": "भला"
 },
 {
+"id": "person:Andrew",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "अन्द्रियास"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "इस्राएली"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "एक स्वर्गदूत"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "मूसा"
+},
+{
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "गलील"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "पतरस"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "सचमुच!"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "यूसुफ"
 }
 ]
 }
@@ -1033,18 +1033,18 @@
 "preferred_label": "पवित्र करना"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "तेज"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
 },
 {
 "id": "place:Capernaum",
@@ -1054,11 +1054,11 @@
 "preferred_label": "कफरनहूम"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "realia:Measure",
@@ -1120,18 +1120,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "keyterm:Passover",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "फसह"
+"preferred_label": "प्रतीक"
 },
 {
 "id": "keyterm:Disciple",
@@ -1141,18 +1134,25 @@
 "preferred_label": "चेला बनना"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "प्रतीक"
+"preferred_label": "फसह"
 },
 {
-"id": "fauna:Lamb",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
+"id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "भेड़"
+"preferred_label": "कबूतर"
 },
 {
 "id": "realia:House",
@@ -1169,11 +1169,11 @@
 "preferred_label": "गाय-बैल"
 },
 {
-"id": "fauna:Dove",
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.2092,
 "match_method": "canonical",
-"preferred_label": "कबूतर"
+"preferred_label": "भेड़"
 },
 {
 "id": "keyterm:Extremely",
@@ -1190,6 +1190,27 @@
 "preferred_label": "गवाही देना"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "शरीर"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "पुनरुत्थान"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -1202,27 +1223,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "पवित्रशास्त्र"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "पुनरुत्थान"
 },
 {
 "id": "realia:Whip",
@@ -1292,18 +1292,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4187,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.4187,
 "match_method": "canonical",
 "preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4187,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Surely",
@@ -1320,13 +1320,6 @@
 "preferred_label": "नीकुदेमुस"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "राज्य"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3125,
@@ -1334,18 +1327,18 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "राज्य"
+},
+{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "आत्मा"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "नाम"
 },
 {
 "id": "group:Pharisee",
@@ -1362,6 +1355,13 @@
 "preferred_label": "प्रतीक"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "शरीर"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -1369,11 +1369,11 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "शरीर"
+"preferred_label": "नाम"
 }
 ]
 }
@@ -1450,18 +1450,18 @@
 "preferred_label": "प्रेम"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "जीवन"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "ठहराया"
 },
 {
 "id": "keyterm:Heaven",
@@ -1478,11 +1478,11 @@
 "preferred_label": "स्वर्गीय"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "सत्य"
+"preferred_label": "न्याय"
 },
 {
 "id": "keyterm:BearWitness",
@@ -1497,34 +1497,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "मुकदमा"
-},
-{
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "नीकुदेमुस"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "सचमुच!"
 },
 {
 "id": "person:Jesus.2",
@@ -1548,11 +1520,39 @@
 "preferred_label": "इस्राएल"
 },
 {
-"id": "keyterm:Judgment",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "मूसा"
+},
+{
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "सत्य"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "नीकुदेमुस"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "नाम"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "सचमुच!"
 },
 {
 "id": "fauna:Snake",
@@ -1692,25 +1692,11 @@
 "preferred_label": "बपतिस्मा"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "आकाश"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "चेला बनना"
 },
 {
 "id": "person:Jesus.2",
@@ -1720,11 +1706,18 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "place:Salim",
-"type": "place",
-"confidence": 0.1933,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "सालेम"
+"preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "चेला बनना"
 },
 {
 "id": "place:Aenon",
@@ -1741,39 +1734,11 @@
 "preferred_label": "यहूदियाई"
 },
 {
-"id": "place:Jordan",
+"id": "place:Salim",
 "type": "place",
-"confidence": 0.18,
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "यरदन नदी"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "यहूदिया"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "आनन्द का कारण"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
+"preferred_label": "सालेम"
 },
 {
 "id": "keyterm:Always",
@@ -1783,11 +1748,18 @@
 "preferred_label": "सदा"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "यहूदिया"
+},
+{
+"id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "विश्वास करना"
+"preferred_label": "वचन"
 },
 {
 "id": "keyterm:Love",
@@ -1797,11 +1769,11 @@
 "preferred_label": "प्रेम"
 },
 {
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "पवित्र करना"
+"preferred_label": "यरदन नदी"
 },
 {
 "id": "keyterm:Life",
@@ -1811,11 +1783,39 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Cleanse.2",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "वचन"
+"preferred_label": "पवित्र करना"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "आनन्द का कारण"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
 },
 {
 "id": "realia:Prison",
@@ -1934,6 +1934,13 @@
 "preferred_label": "सामरिया"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.34,
@@ -1946,13 +1953,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "जीवन"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
 },
 {
 "id": "keyterm:Baptism",
@@ -1969,13 +1969,6 @@
 "preferred_label": "एक स्त्री"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "सामरी"
-},
-{
 "id": "place:Sychar",
 "type": "place",
 "confidence": 0.1933,
@@ -1983,18 +1976,18 @@
 "preferred_label": "सूखार"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.18,
+"id": "group:Samaritan",
+"type": "group",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "यूसुफ"
+"preferred_label": "सामरी"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "keyterm:Always",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "यहूदिया"
+"preferred_label": "सदा"
 },
 {
 "id": "group:Pharisee",
@@ -2004,11 +1997,18 @@
 "preferred_label": "फरीसी"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "यहूदिया"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "यूसुफ"
 },
 {
 "id": "place:Galilee",
@@ -2018,11 +2018,11 @@
 "preferred_label": "गलील"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "यहोवा"
+"preferred_label": "यहूदी"
 },
 {
 "id": "person:John",
@@ -2032,11 +2032,11 @@
 "preferred_label": "यूहन्ना"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:Container",
@@ -2155,13 +2155,6 @@
 "preferred_label": "यरूशलेम"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "सत्य"
-},
-{
 "id": "keyterm:True",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -2176,18 +2169,18 @@
 "preferred_label": "आत्मा"
 },
 {
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "सत्य"
+},
+{
 "id": "person:GenericFemale",
 "type": "person",
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "एक स्त्री"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
 },
 {
 "id": "keyterm:Worshiper",
@@ -2209,6 +2202,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
 }
 ]
 }
@@ -2299,18 +2299,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "group:Samaritan",
-"type": "group",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "सामरी"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "सामरिया"
+"preferred_label": "माँगना"
 },
 {
 "id": "keyterm:True",
@@ -2327,39 +2320,18 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "माँगना"
+"preferred_label": "सामरिया"
 },
 {
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "एक व्यक्ति"
-},
-{
-"id": "group:GenericDisciples",
+"id": "group:Samaritan",
 "type": "group",
-"confidence": 0.1781,
+"confidence": 0.2562,
 "match_method": "canonical",
-"preferred_label": "चेलों का समूह"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
-"id": "keyterm:Savior",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "उद्धारकर्ता"
+"preferred_label": "सामरी"
 },
 {
 "id": "keyterm:Always",
@@ -2369,6 +2341,13 @@
 "preferred_label": "सदा"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "गवाही देना"
+},
+{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -2376,11 +2355,32 @@
 "preferred_label": "योग्यता"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Savior",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
+"preferred_label": "उद्धारकर्ता"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "चेलों का समूह"
+},
+{
+"id": "person:GenericPerson",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "एक व्यक्ति"
 },
 {
 "id": "realia:StoneJar",
@@ -2485,18 +2485,11 @@
 "preferred_label": "गलीली"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:BearWitness",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "कफरनहूम"
+"preferred_label": "गवाही देना"
 },
 {
 "id": "keyterm:Portent",
@@ -2506,6 +2499,20 @@
 "preferred_label": "अद्भुत काम"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "माँगना"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.1875,
@@ -2513,18 +2520,11 @@
 "preferred_label": "राजकीय अधिकारी"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
+"id": "place:Capernaum",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "माँगना"
+"preferred_label": "कफरनहूम"
 },
 {
 "id": "realia:Wine",
@@ -2664,20 +2664,6 @@
 "preferred_label": "बैतहसदा"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "टहल-सेवा करना"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.18,
@@ -2685,11 +2671,25 @@
 "preferred_label": "माँगना"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "उचित होना"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "टहल-सेवा करना"
 },
 {
 "id": "realia:Temple",
@@ -2752,13 +2752,6 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -2766,11 +2759,25 @@
 "preferred_label": "विश्रामदिन"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "यीशु"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3125,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "न्याय"
 },
 {
 "id": "keyterm:Alive",
@@ -2787,11 +2794,18 @@
 "preferred_label": "मुकदमा"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2313,
+"confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "पुनरुत्थान"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "मित्रता"
 },
 {
 "id": "keyterm:Surely",
@@ -2801,25 +2815,11 @@
 "preferred_label": "सचमुच!"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "पुनरुत्थान"
-},
-{
 "id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "ठहराया"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "मित्रता"
 }
 ]
 }
@@ -2853,18 +2853,18 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.4429,
-"match_method": "canonical",
-"preferred_label": "मुकदमा"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.4429,
 "match_method": "canonical",
 "preferred_label": "न्याय"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.4429,
+"match_method": "canonical",
+"preferred_label": "मुकदमा"
 },
 {
 "id": "keyterm:Surely",
@@ -2881,6 +2881,20 @@
 "preferred_label": "धर्मी होना"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -2888,18 +2902,11 @@
 "preferred_label": "पुनरुत्थान"
 },
 {
-"id": "keyterm:Good",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "भला"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
+"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Believe",
@@ -2916,25 +2923,18 @@
 "preferred_label": "अधिकार"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:Ability",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "योग्यता"
+"preferred_label": "ठहराया"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "भला"
 },
 {
 "id": "realia:Grave",
@@ -3032,20 +3032,6 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2529,
@@ -3060,11 +3046,25 @@
 "preferred_label": "सच्चा"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2529,
 "match_method": "canonical",
 "preferred_label": "यूहन्ना"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 },
 {
 "id": "keyterm:Letter",
@@ -3081,11 +3081,25 @@
 "preferred_label": "पवित्रशास्त्र"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "वचन"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "आशा"
 },
 {
 "id": "keyterm:Love",
@@ -3102,11 +3116,11 @@
 "preferred_label": "सत्य"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "नाम"
 },
 {
 "id": "keyterm:Salvation",
@@ -3114,20 +3128,6 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "उद्धार"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "आशा"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "वचन"
 }
 ]
 }
@@ -3274,18 +3274,18 @@
 "preferred_label": "गलील की झील"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "लोगों का समूह"
+"preferred_label": "फसह"
 },
 {
-"id": "person:Andrew",
-"type": "person",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "अन्द्रियास"
+"preferred_label": "योग्यता"
 },
 {
 "id": "person:Peter",
@@ -3302,18 +3302,11 @@
 "preferred_label": "सच्चा"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "person:Andrew",
+"type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "फसह"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
+"preferred_label": "अन्द्रियास"
 },
 {
 "id": "group:Jews",
@@ -3321,6 +3314,20 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "लोगों का समूह"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "टोकरी"
 },
 {
 "id": "flora:Grass",
@@ -3335,13 +3342,6 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "दीनार"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "टोकरी"
 }
 ]
 }
@@ -3425,18 +3425,18 @@
 "preferred_label": "जहाज"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "भय"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.35,
 "match_method": "canonical",
 "preferred_label": "यीशु"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.35,
+"match_method": "canonical",
+"preferred_label": "भय"
 },
 {
 "id": "place:Capernaum",
@@ -3590,25 +3590,11 @@
 "preferred_label": "तिबिरियास"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "कफरनहूम"
+"preferred_label": "सदा"
 },
 {
 "id": "keyterm:Example",
@@ -3618,18 +3604,32 @@
 "preferred_label": "प्रतीक"
 },
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "सचमुच!"
+},
+{
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "कफरनहूम"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "सदा"
 }
 ]
 }
@@ -3734,13 +3734,6 @@
 "preferred_label": "आकाश"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3538,
@@ -3748,11 +3741,25 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.3538,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
 },
 {
 "id": "person:Moses",
@@ -3776,18 +3783,11 @@
 "preferred_label": "सच्चा"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "सचमुच!"
 }
 ]
 }
@@ -3878,13 +3878,6 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2818,
@@ -3892,18 +3885,11 @@
 "preferred_label": "सदा"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
+"preferred_label": "यीशु"
 },
 {
 "id": "keyterm:Ability",
@@ -3913,11 +3899,25 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "शरीर"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "सचमुच!"
 },
 {
 "id": "person:Joseph.4",
@@ -3927,11 +3927,11 @@
 "preferred_label": "यूसुफ"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "शरीर"
+"preferred_label": "विश्वास करना"
 }
 ]
 }
@@ -4008,18 +4008,18 @@
 "preferred_label": "शरीर"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.525,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.525,
 "match_method": "canonical",
 "preferred_label": "लहू"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.525,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 },
 {
 "id": "keyterm:Always",
@@ -4036,11 +4036,11 @@
 "preferred_label": "कफरनहूम"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
+"preferred_label": "आकाश"
 },
 {
 "id": "person:Jesus.2",
@@ -4050,13 +4050,6 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.2063,
@@ -4064,11 +4057,18 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "आकाश"
+"preferred_label": "सचमुच!"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:Synagogue",
@@ -4159,6 +4159,13 @@
 "preferred_label": "चेला बनना"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "वचन"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.275,
@@ -4180,67 +4187,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "वचन"
-},
-{
 "id": "person:Simon.7",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "शमौन"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "पवित्र"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "चेलों का समूह"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "चुना हुआ"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "यहूदा"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "पतरस"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "आत्मा"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
 },
 {
 "id": "keyterm:Always",
@@ -4250,11 +4201,60 @@
 "preferred_label": "सदा"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "पतरस"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "शरीर"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "चेलों का समूह"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "पवित्र"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "आत्मा"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "यहूदा"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "चुना हुआ"
 }
 ]
 }
@@ -4352,18 +4352,18 @@
 "preferred_label": "गलील"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "योग्यता"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "यीशु"
 },
 {
 "id": "group:Jews",
@@ -4380,18 +4380,18 @@
 "preferred_label": "सम्बन्धी"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "गवाही देना"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
 },
 {
 "id": "keyterm:Believe",
@@ -4401,11 +4401,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
+"preferred_label": "पूरा करना"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -4510,11 +4510,11 @@
 ],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "मूसा"
+"preferred_label": "यीशु"
 },
 {
 "id": "group:Jews",
@@ -4524,18 +4524,11 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "लोगों का समूह"
+"preferred_label": "मूसा"
 },
 {
 "id": "keyterm:Law",
@@ -4550,6 +4543,13 @@
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "खतना"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "लोगों का समूह"
 },
 {
 "id": "keyterm:Sabbath",
@@ -4573,18 +4573,11 @@
 "preferred_label": "धर्मी होना"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "भय"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
+"preferred_label": "न्याय"
 },
 {
 "id": "keyterm:CourtCase",
@@ -4594,25 +4587,11 @@
 "preferred_label": "मुकदमा"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "दुष्टात्माएँ"
 },
 {
 "id": "keyterm:Good",
@@ -4622,6 +4601,13 @@
 "preferred_label": "भला"
 },
 {
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "ठहराया"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -4629,11 +4615,25 @@
 "preferred_label": "तेज"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "भय"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "दुष्टात्माएँ"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
 },
 {
 "id": "realia:Temple",
@@ -4759,18 +4759,11 @@
 "preferred_label": "यावान"
 },
 {
-"id": "group:GenericGroup",
+"id": "group:Pharisee",
 "type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "लोगों का समूह"
-},
-{
-"id": "group:Greek",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "यूनानी"
+"preferred_label": "फरीसी"
 },
 {
 "id": "place:Jerusalem",
@@ -4778,20 +4771,6 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "यरूशलेम"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "फरीसी"
 },
 {
 "id": "keyterm:Example",
@@ -4806,6 +4785,27 @@
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "लोगों का समूह"
+},
+{
+"id": "group:Greek",
+"type": "group",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "यूनानी"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "realia:Temple",
@@ -4896,6 +4896,13 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "पवित्रशास्त्र"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.3125,
@@ -4910,39 +4917,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "पवित्रशास्त्र"
-},
-{
 "id": "place:Bethlehem",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
 "preferred_label": "बैतलहम"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
-"id": "keyterm:Affection",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "स्नेह"
 },
 {
 "id": "person:David",
@@ -4959,11 +4938,11 @@
 "preferred_label": "सच्चा"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Affection",
+"type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
+"preferred_label": "स्नेह"
 },
 {
 "id": "place:Galilee",
@@ -4971,6 +4950,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "गलील"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 },
 {
 "id": "keyterm:Belly",
@@ -5040,18 +5040,18 @@
 "preferred_label": "नीकुदेमुस"
 },
 {
+"id": "place:Galilee",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "गलील"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "धार्मिक अधिकारी"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
 },
 {
 "id": "keyterm:Believe",
@@ -5061,11 +5061,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "place:Galilee",
-"type": "place",
+"id": "keyterm:Decided",
+"type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "गलील"
+"preferred_label": "ठहराया"
 },
 {
 "id": "realia:Temple",
@@ -5170,46 +5170,11 @@
 "preferred_label": "व्यभिचार"
 },
 {
-"id": "keyterm:Command",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "आज्ञा देना"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "दोष लगाना"
-},
-{
-"id": "keyterm:WithoutSin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "निष्पाप"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "फरीसी"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "मूसा"
+"preferred_label": "माँगना"
 },
 {
 "id": "keyterm:Law",
@@ -5219,11 +5184,46 @@
 "preferred_label": "व्यवस्था"
 },
 {
-"id": "keyterm:AskFor",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "मूसा"
+},
+{
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "माँगना"
+"preferred_label": "पाप करना"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "फरीसी"
+},
+{
+"id": "keyterm:Condemn",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "दोष लगाना"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "आज्ञा देना"
+},
+{
+"id": "keyterm:WithoutSin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "निष्पाप"
 },
 {
 "id": "realia:Temple",
@@ -5272,18 +5272,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "गवाही देना"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
 },
 {
 "id": "person:Jesus.2",
@@ -5307,6 +5307,55 @@
 "preferred_label": "ठहराया"
 },
 {
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "न्याय"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "फरीसी"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "वचन"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "व्यवस्था"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "शरीर"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "मुकदमा"
+},
+{
 "id": "keyterm:Live.3",
 "type": "keyterm",
 "confidence": 0.2,
@@ -5319,55 +5368,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "जीवन"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "फरीसी"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "व्यवस्था"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "मुकदमा"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "न्याय"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "वचन"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "शरीर"
 },
 {
 "id": "realia:Treasury",
@@ -5437,18 +5437,18 @@
 ],
 "acai": [
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
 },
 {
 "id": "person:Jesus.2",
@@ -5458,25 +5458,18 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
 },
 {
 "id": "keyterm:True",
@@ -5491,6 +5484,13 @@
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "ठहराया"
 }
 ]
 }
@@ -5623,6 +5623,27 @@
 "preferred_label": "दासत्व में होना"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "सदा"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "व्यभिचार"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "वचन"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1765,
@@ -5637,32 +5658,11 @@
 "preferred_label": "सचमुच!"
 },
 {
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "व्यभिचार"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "सदा"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "वचन"
 }
 ]
 }
@@ -5739,6 +5739,13 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.3625,
+"match_method": "canonical",
+"preferred_label": "दुष्टात्माएँ"
+},
+{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.3625,
@@ -5746,11 +5753,11 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
-"confidence": 0.3625,
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "दुष्टात्माएँ"
+"preferred_label": "सदा"
 },
 {
 "id": "keyterm:Surely",
@@ -5774,18 +5781,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "सदा"
-},
-{
-"id": "group:Samaritan",
-"type": "group",
+"id": "place:Samaria",
+"type": "place",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "सामरी"
+"preferred_label": "सामरिया"
 },
 {
 "id": "keyterm:Decided",
@@ -5795,11 +5795,11 @@
 "preferred_label": "ठहराया"
 },
 {
-"id": "place:Samaria",
-"type": "place",
+"id": "group:Samaritan",
+"type": "group",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "सामरिया"
+"preferred_label": "सामरी"
 },
 {
 "id": "realia:Temple",
@@ -5869,25 +5869,11 @@
 "preferred_label": "शीलोह"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "लोगों का समूह"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "अभिषिक्त"
 },
 {
 "id": "person:Jesus.2",
@@ -5897,25 +5883,25 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "लोगों का समूह"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "अभिषिक्त"
+},
+{
 "id": "person:BlindMan",
 "type": "person",
 "confidence": 0.2042,
 "match_method": "canonical",
 "preferred_label": "एक अंधा मनुष्य"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "चेला बनना"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Ability",
@@ -5925,11 +5911,25 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "चेला बनना"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "माँगना"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:Pool",
@@ -5999,13 +5999,6 @@
 ],
 "acai": [
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "फरीसी"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.3727,
@@ -6013,11 +6006,11 @@
 "preferred_label": "माँगना"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2818,
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "यीशु"
+"preferred_label": "फरीसी"
 },
 {
 "id": "keyterm:Sabbath",
@@ -6025,6 +6018,13 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "विश्रामदिन"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "यीशु"
 },
 {
 "id": "group:Jews",
@@ -6048,25 +6048,18 @@
 "preferred_label": "एक अंधा मनुष्य"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "भय"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "प्रतीक"
+},
+{
+"id": "person:GenericFather",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "एक पिता"
 },
 {
 "id": "deity:Lord",
@@ -6076,11 +6069,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:GenericFather",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "एक पिता"
+"preferred_label": "विश्वास करना"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "भय"
 },
 {
 "id": "realia:Synagogue",
@@ -6171,20 +6171,6 @@
 "preferred_label": "मूसा"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
 "id": "keyterm:GodFearing",
 "type": "keyterm",
 "confidence": 0.1909,
@@ -6197,6 +6183,20 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "सदा"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "तेज"
 }
 ]
 }
@@ -6280,18 +6280,11 @@
 "preferred_label": "एक अंधा मनुष्य"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "फरीसी"
+"preferred_label": "न्याय"
 },
 {
 "id": "keyterm:Ability",
@@ -6301,6 +6294,13 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "फरीसी"
+},
+{
 "id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -6308,11 +6308,11 @@
 "preferred_label": "दण्डवत करना"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "पाप करना"
 }
 ]
 }
@@ -6396,20 +6396,6 @@
 "preferred_label": "यशायाह"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2643,
@@ -6431,25 +6417,25 @@
 "preferred_label": "वचन"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Glory",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "प्रेम"
+"preferred_label": "तेज"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Decided",
 "type": "keyterm",
-"confidence": 0.1821,
+"confidence": 0.2643,
 "match_method": "canonical",
-"preferred_label": "पूरा करना"
+"preferred_label": "ठहराया"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "जीवन"
+"preferred_label": "सदा"
 },
 {
 "id": "group:Pharisee",
@@ -6459,25 +6445,11 @@
 "preferred_label": "फरीसी"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "मन"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "प्रतीक"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "उद्धार"
 },
 {
 "id": "person:Jesus.2",
@@ -6487,11 +6459,39 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "सदा"
+"preferred_label": "मन"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "उद्धार"
 },
 {
 "id": "realia:Synagogue",
@@ -6512,7 +6512,7 @@
 "index_reference": "43013001-43013011",
 "language": "hin",
 "review_level": "None",
-"content": "<h2>1 सुने और मन में रखें</h2><p>इस चरण में, यूहन्ना 13:1–11 को सुनें और अपने मनों में रखें।</p><p>यदि सम्भव हो, तो यूहन्ना 13:1–11 का ऑडियो संस्करण तीन बार, तीन अलग-अलग अनुवादों में सुनें। उसके बाद, एक समूह में, नीचे दिए गए प्रश्नों पर चर्चा करें:</p><ul><li>इस भाग में आपको क्या अच्छा लगा?</li><li>इस भाग में आपको क्या अच्छा नहीं लगा या क्या समझ नहीं आया?</li><li>यह भाग हमें परमेश्वर या यीशु के बारे में क्या बताता है?</li><li>यह भाग हमें लोगों के बारे में क्या बताता है?</li><li>यह भाग हमारे दैनिक जीवन को कैसे प्रभावित करता है?</li><li>क्या आप किसी ऐसे व्यक्ति को जानते हैं, जिसे इस भाग को सुनने की आवश्यकता है?</li></ul>\n<h2>2 पाठ का परिचय</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>पिछले भाग में यूहन्ना बहुत से यहूदियों के यीशु पर विश्वास की कमी पर चर्चा करता है जिन्होंने यीशु को सुना और उसके चमत्कारों को देखा था। उनमें से बहुतों ने उसे ठुकरा दिया, जैसा कि यहूदी शास्त्रों में भविष्यवाणी की गई थी। दूसरों ने विश्वास किया, लेकिन चुप रहे, क्योंकि उन्हें डर था कि वे भी अस्वीकार कर दिए जाएँगे। फिर यीशु ने लोगों को अपने बारे में सिखाया कि— वह कौन है और वह संसार में क्यों आया है। उसने लोगों को प्रोत्साहित किया कि वे उस पर विश्वास करें और उसके वचन को स्वीकार करें। उसने जोर दिया कि वह परमेश्वर से आया है और अपनी हर बात में परमेश्वर का आज्ञाकारी था।</p><p>यह भाग एक कहानी है जो इसके बाद हुई घटनाओं का वर्णन करती है। यहूदियों के फसह के पर्व का समय लगभग आ चूका था। फसह एक ऐसा पर्व था जिसे यहूदी लोग हर साल मनाते थे। वे याद करते थे कि कैसे परमेश्वर ने उनके पूर्वजों को मिस्र में गुलामी से छुड़ाया था। फसह के शुरू होने से पहले यीशु ने जान लिया कि अब वह घड़ी आ गई है, या उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास जाए। यह उसके लिए लोगों के लिए मरने का समय था, जिसके लिए वह संसार में आया था। यीशु पहले से ही जानता था कि उसकी घड़ी आ चुकी है—उसने यह बात केवल उसी समय नहीं समझी। &quot;घड़ी&quot; शब्द का अर्थ यह नहीं था कि यीशु अगले साठ मिनट में मरेगा। यहाँ &quot;घड़ी&quot; शब्द उस समय को दर्शाता है जब यीशु संसार को छोड़ देगा जब लोग उसे अगले दिन मार डालेंगे। यीशु समझ गया कि अब उसके लिए यह इस संसार को छोड़कर अपने पिता के पास लौट जाने का समय है। यीशु अब अपने चेलों के साथ पृथ्वी पर नहीं रहेगा, बल्कि परमेश्वर के पास वापस चला जाएगा। लेखक यूहन्ना कहता है कि “उसने अपने उन लोगों से जो संसार में थे प्रेम किया था, और वह उनसे अंत तक प्रेम करता रहा।” यीशु ने अपनी सेवकाई के दौरान अपने चेलों से प्रेम किया था और वह अभी भी उनसे प्रेम करता था। उसके मन में हमेशा से उन लोगों के लिए गहरा प्रेम था जो पृथ्वी पर उसका अनुसरण करते थे, और उसने अपने कामों के द्वारा उनके प्रति प्रेम दिखाया। वह उनकी गहरी परवाह करता था और उसने उनके कल्याण और आशीष के लिए काम करना जारी रखा। चेले इस अर्थ में यीशु के अपने थे कि परमेश्वर ने उन्हें उसे दिया था, और वे उससे प्रेम करते थे, उसकी आज्ञा मानते थे, और उसका अनुसरण करते थे। यीशु समझ गया कि वह पृथ्वी पर अपने जीवन के अंत में पहुँच चुका है। यह जानते हुए भी, उसने अपने अनुयायियों को प्रेम करना और उन्हें प्रेम दिखाना जारी रखा। उनके लिए उसकी मृत्यु ने यह दिखाया और वह यीशु के प्रेम का सर्वोच्च कार्य था।</p><p>यीशु अपने चेलों के साथ जब भोजन करने वाला था उससे कुछ समय पहले ही, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी। शैतान ने उसे यीशु को उसके शत्रुओं के हाथों में सौंप देने के लिए राजी किया। शैतान बुरी आत्माओं का अगुवा है। उसके नाम का अर्थ है विरोधी, शत्रु या आरोप लगानेवाला। परमेश्वर ने मूल रूप से शैतान को स्वर्गदूतों में से एक के रूप में बनाया, लेकिन उसने परमेश्वर के खिलाफ विद्रोह करने का निर्णय लिया।</p><p>यीशु और उसके चेले शाम को एक साथ भोजन कर रहे थे। रात का खाना, दिन का आखिरी भोजन था। यह आमतौर पर एक बड़ा भोजन होता था जो शाम को होता था। यूहन्ना यह नहीं कहता है कि यह कहाँ हुआ था, लेकिन हम अन्य सुसमाचारों से जानते हैं कि यीशु और बारह चेले यरूशलेम में कहीं ऊपरी कमरे में थे।</p><p>यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़ देगा और स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। यह ऐसा कुछ नहीं था जो उसे उसी समय समझ आया हो। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था। उसने अभी भी अपने अंदरूनी कपड़े पहने हुए थे, जो एक अंगरखा था। अब उसने एक दास की तरह कपड़े पहने हुए थे जो सेवा करने के लिए तैयार था।</p><p>यहाँ रुकें और समूह में <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">यीशु के समय के पुरुषों के कपड़ों की तस्वीर</data> देखें। इस ऑडियो को यहाँ रोकें।</p><p>इसके बाद यीशु ने अपने हाथ को धोने के लिए खाली करने के लिए अपनी कमर के चारों ओर एक तौलिया लपेट लिया। तौलिया सन के कपड़े का एक लंबा टुकड़ा होता था। यह इतना लंबा था कि यीशु इसे अपनी कमर में लपेट सकता था और ढीले सिरे से अपने चेलों के पैरों को पोंछ सकता था।</p><p>फिर उसने एक बर्तन में पानी लिया। यह पानी ले जाने और उसमें से पानी डालने के लिए एक विशेष पात्र था। यह एक मिट्टी के बर्तन जैसा था। उसने चेलों के पैर धोने शुरू किए और उन्हें सुखाने के लिए उसने तौलिया इस्तेमाल किया जो उसने कमर में बाँधा था। चेले यीशु के अनुयायी थे। यहाँ यूहन्ना उसके सबसे करीबी चेलों की ओर संकेत कर रहा है, वे बारह चेलें जिन्हें यीशु ने चुना था। उन दिनों लोग चप्पल पहनते थे और धूल भरी सड़कों पर चलते थे। यह एक आम प्रथा थी कि जब मेहमान घर में प्रवेश करते थे तो मेजबान का कोई गुलाम, बच्चे या पत्नी आतिथ्य सत्कार के प्रतीक के रूप में उनके पैर धोते थे। यह एक विनम्र और अप्रिय काम था। चेलों के पैर धोकर यीशु ने एक दास का सबसे निचला काम किया।</p><p>यहाँ रुकें और समूह के रूप में <b>पैर धोने</b> की तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>जब यीशु शमौन पतरस के पास पहुँचा, तो शमौन पतरस ने उससे एक प्रश्न पूछा, &quot;हे प्रभु, क्या तू मेरे पैर धोएगा?&quot; पतरस का प्रश्न उसका आश्चर्य दिखाता है और एक विनम्र डाँट को व्यक्त करता है। पतरस को नहीं लगता था कि यीशु को उसके पैर धोने चाहिए। पतरस नहीं चाहता था कि यीशु उसके पैर धोए। वह नहीं चाहता था कि यीशु एक दास की तरह व्यवहार करे और यह विनम्र काम करे।</p><p>यीशु ने उत्तर दिया, &quot;तू अभी नहीं समझता है कि मैं तेरे पैर क्यों धो रहा हूँ, लेकिन बाद में तू समझ सकेगा।&quot; यीशु चेलों को विनम्र बनने और एक-दूसरे की सेवा करने के लिए सिखा रहा था। लेकिन इस समय चेले समझ नहीं पा रहे थे कि यीशु उनके पैर क्यों धो रहा था। यीशु ने वादा किया कि भविष्य में किसी समय पतरस यीशु द्वारा उसके पैर धोने का अर्थ समझ जाएगा। वह शायद अपनी मृत्यु के बाद निकट भविष्य की बात कर रहा था। यानी, यीशु की मृत्यु और पुनरुत्थान के बाद ही पतरस और अन्य चेलों को यीशु द्वारा उनके पैर धोने का अर्थ समझ में आएगा।</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; पतरस ने इस विचार को अस्वीकार कर दिया कि वह कभी भी यीशु को अपने पैर धोने देगा। यीशु ने यह कहकर उत्तर दिया कि जब तक वह उसे नहीं धोएगा, पतरस उसका नहीं होगा। यीशु पतरस से कह रहा था कि पतरस के पैरों को धोने में जो प्रेम यीशु दिखाने वाला था उसे अस्वीकार करना केवल यह साबित करेगा कि वह यीशु के “संसार में अपने लोगों” में से नहीं है, बल्कि वह “संसार” का ही है। यीशु कह रहा है कि पैर धोना यीशु के साथ होने या उद्धार पाने के लिए आवश्यक शर्त थी। यह उस धोने की ओर संकेत करता है जो लोगों को उनके पापों से शुद्ध करता है, न कि उसके पैरों को धोने की ओर।</p><p>पतरस ने उत्साह से उत्तर दिया, जिससे यह संकेत मिला कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>लेकिन यीशु ने पतरस को रोजमर्रा के जीवन का उदाहरण देकर उत्तर दिया। उसने कहा कि जिसने अपने पूरे शरीर को नहला दिया है, तो उसे अपने पैरों को छोड़कर, शरीर के किसी भी भाग को धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर साफ होता है। यदि कोई स्नान करता है और फिर दूसरे घर जाता है, तो उसके पैर गंदे जाएँगे, लेकिन उसके शरीर का कोई और भाग नहीं। यीशु का यह कथन किसी व्यक्ति के परमेश्वर के साथ सही रिश्ते की स्थिति को भी दर्शाता है। एक बार जब यीशु किसी को धो देता है या क्षमा कर देता है, तो यीशु उस व्यक्ति के पाप को हमेशा के लिए क्षमा कर देता है। इसके बाद जब वह व्यक्ति पाप करता है, तो उसे दोबारा उद्धार पाने के लिए यीशु की आवश्यकता नहीं होती। उसे बस यीशु के पास आकर उस पाप के लिए क्षमा माँगनी है जो उसने यीशु द्वारा उद्धार दिए जाने के बाद किया था। पैर धोना उन पापों की क्षमा को दर्शाता है जो लोग यीशु द्वारा उद्धार दिए जाने के बाद करते हैं।</p><p>यहाँ रुकें और समूह के रूप में चर्चा करें कि क्या आपकी संस्कृति में ऐसी कहानियाँ हैं जो जीवन के बारे में गहरी सच्चाइयों को समझाती हैं या रोजमर्रा के जीवन के उदाहरणों के साथ आत्मिक सच्चाइयों को समझाती हैं। इन कहानियों में से एक को यहाँ साझा करें। इस ऑडियो को यहाँ रोकें।</p><p>फिर यीशु ने पानी से धोने की इस तुलना का उपयोग केवल शमौन से ही नहीं, बल्कि कमरे में मौजूद अन्य चेलों से भी बात करने के लिए किया। उसने कहा, &quot;और तुम शुद्ध हो, लेकिन सब के सब नहीं।&quot; वह कह रहा था कि उसने उनके पापों को माफ कर दिया और इसी कारण वे &quot;शुद्ध&quot; थे। जब चेलों ने यीशु के वचनों पर विश्वास किया और यह मान लिया कि यीशु ही मसीह, प्रतिज्ञा किया हुआ उद्धारकर्ता है, तो यीशु ने उनके पापों को क्षमा कर दिया। हालाँकि, उनमें से सभी ने यीशु पर विश्वास नहीं किया था और इसलिए उनमें से सभी शुद्ध नहीं थे।</p><p>अब यूहन्ना एक स्पष्टीकरण जोड़ता है। यीशु जानता था कि उसके चेलों में से कौन उसे धोखा देगा। किसी को धोखा देने का अर्थ है किसी मित्र को उसके शत्रुओं के अधिकार में सौंप देना। वह जानता था कि यह यहूदा था। यहूदा ने यीशु से उसे क्षमा करने और उसे धोने के लिए नहीं कहा बल्कि उसका विश्वासघात किया। इस कारण यीशु ने कहा कि &quot;तुम सब शुद्ध नहीं हो&quot; क्योंकि वह जानता था कि कौन उसे धोखा देगा।</p>\n<h2>3 घटनाओं को समझाना</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग के दृश्यों, परिवेश और पात्रों को परिभाषित करेगा। फिर समूह इस भाग को अपने मन में समझने की कोशिश करेगा।</p><p>इस भाग में नौ दृश्य हैं।</p><p><b>पहले दृश्य में:</b> यूहन्ना कहानी का समय और यीशु के विचारों की समझ देने के लिए दृश्य तैयार करता है। यह फसह के पर्व से ठीक पहले था और यीशु जानता था कि संसार से विदा होकर पिता के पास जाने का उसका समय आ गया है। यीशु, जिसने हमेशा उन लोगों से प्रेम किया है जो उस पर विश्वास करते थे, वह उनसे अन्त तक प्रेम करता रहेगा।</p><p><b>दूसरे दृश्य में:</b> शैतान शमौन इस्करियोती के पुत्र यहूदा को यीशु को धोखा देने का विचार और इच्छा देता है।</p><p><b>तीसरे दृश्य में:</b> यीशु और बारह चेले एक साथ भोजन कर रहे हैं।</p><p><b>चौथे दृश्य में:</b> परमेश्वर की ओर से भेजा गया होने की अपनी स्थिति को पूरी तरह जानते हुए यीशु भोजन की मेज़ से उठा, अपने बाहरी वस्त्र उतारकर रख दिए और कमर में एक तौलिया बाँध लिया।</p><p><b>पाँचवें दृश्य में:</b> यीशु एक बर्तन में पानी डालता है और चेलों के पैर धोना शुरू करता है। वह उन्हें अपनी कमर में बँधे हुए तौलिये से पोंछता है।</p><p><b>छठे दृश्य में:</b> यीशु शमौन पतरस के पास जाता है, जो विरोध करता है और यीशु से कहता है कि उसे उसके पैर नहीं धोने चाहिए। यीशु ने शमौन पतरस को उत्तर देते हुए कहा कि वह अभी यीशु के काम नहीं समझता, लेकिन कुछ घटनाओं के बाद उन्हें समझेगा।</p><p><b>सातवें दृश्य में:</b> पतरस कड़ा विरोध करता है और यीशु से कहता है कि वह यीशु को उसके पैर कभी नहीं धोने देगा। यीशु उत्तर देता है कि जब तक वह पतरस के पैर नहीं धोता तब तक पतरस उसका नहीं होगा।</p><p><b>आठवें दृश्य में:</b> शमौन पतरस उत्साह से उत्तर देता है कि उस मामले में वह चाहता है कि यीशु उसके हाथ और सिर भी धो दें। यीशु उत्तर देता है कि जिसने स्नान किया है, उसे अपने पैरों को छोड़कर अपना पूरा शरीर फिर से धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर शुद्ध है। वह चेलों से कहता है कि वे शुद्ध हैं, लेकिन उनमें से सब नहीं।</p><p><b>नौवें दृश्य में:</b> लेखक यूहन्ना समझाता है कि यीशु जानता है कि कौन उसे धोखा देगा और यही कारण है कि उसने कहा कि सभी चेले शुद्ध नहीं थे।</p><p>इस भाग के पात्रों में शामिल हैं:</p><ul><li>यीशु</li><li>परमेश्वर पिता</li><li>शैतान</li><li>शमौन इस्करियोती का पुत्र, यहूदा</li><li>यीशु के चेले</li><li>और शमौन पतरस</li></ul><p>एक समूह में, भाग के परिवेश के इन हिस्सों पर ध्यान दें:</p><p>यह कहानी यहूदियों के फसह के पर्व से ठीक पहले शुरू होती है। यूहन्ना का एक बाद का भाग हमें बताता है कि ये घटनाएँ गुरुवार शाम को हो रही हैं। यीशु जानता था कि उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास वापस जाए। लेखक यूहन्ना कहता है कि यीशु ने हमेशा उन लोगों से प्रेम किया जो संसार में उसके हैं, जिन्हें परमेश्वर ने उसे दिया था। और यीशु ने अंत तक उनसे प्रेम किया।</p><p>यीशु अपने चेलों के साथ जब भोजन करने वाला था, उससे कुछ समय पहले ही, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी थी।</p><p>यीशु और बारह चेले एक साथ शाम को भोजन कर रहे थे। रात का खाना दिन का अन्तिम भोजन था। यह आमतौर पर एक बड़ा भोजन होता था जो शाम को होता था। यूहन्ना यह नहीं बताता कि यह कहाँ हुआ है, लेकिन हम अन्य सुसमाचारों से जानते हैं कि यीशु और बारह चेले यरूशलेम में कहीं ऊपरी कमरे में थे।</p><p>अब यूहन्ना समझाता है कि यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़ देगा और स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था। उसने अभी भी अपने अंदरूनी कपड़े पहने हुए थे, जो एक अंगरखा था। उसने अपनी कमर के चारों ओर एक तौलिया लपेटा।</p><p>यहाँ रुकें और समूह में यीशु के समय के पुरुषों के कपड़ों की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>चेले खाटों पर बाईं ओर करवट लेकर लेटे हुए थे। वे अपने दाहिने हाथों का उपयोग उन थालियों तक पहुँचने के लिए करते थे, जो मेज़ पर या उन मेज़ों पर रखी होती थी, जो सोफों के सामने थी। यीशु ने एक बर्तन में पानी डाला, जो पैर धोने के लिए एक विशेष बर्तन था। फिर वह सोफों के चारों ओर घूमकर उनके पीछे गया, जहाँ चेलों के पैर पीछे की ओर फैले हुए थे। वहाँ उसने बर्तन से उनके पैरों पर पानी डाला और उस तौलिए से, जिसे उसने अपनी कमर में बाँधा था, उनके पैर सुखाए।</p><p>यहाँ रुकें और समूह में पैर धोने की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>जब यीशु शमौन पतरस के पास उसके पैर धोने के लिए आया, तो शमौन पतरस ने उससे कहा, “हे प्रभु, तुझे मेरे पैर नहीं धोने चाहिए।” शमौन ने “तू” और “मेरे” शब्दों पर जोर दिया ताकि यह स्पष्ट हो सके कि यीशु के लिए उसके पैर धोना सही नहीं था। यीशु ने उत्तर दिया, “तू अभी नहीं समझता कि मैं तेरे पैर क्यों धोता हूँ, परन्तु बाद में तू समझेगा।”</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; यीशु ने पतरस को उत्तर देते हुए कहा, “यदि मैं तेरे पैर न धोऊँ तो तू मेरे लोगों में से नहीं है।”</p><p>पतरस ने उत्साहपूर्वक उत्तर दिया, जो यह संकेत देता है कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>लेकिन यीशु ने पतरस को रोजमर्रा के जीवन का उदाहरण देकर उत्तर दिया। उसने कहा कि जिस व्यक्ति ने अपने पूरे शरीर को धो लिया है, उसे अपने पैरों को छोड़कर शरीर के किसी भी हिस्से को दोबारा धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर साफ है। यीशु के कथन का एक आत्मिक अर्थ भी है। जब यीशु किसी व्यक्ति के पापों को क्षमा कर देता है, तो उस व्यक्ति को फिर से पूरी क्षमा पाने की आवश्यकता नहीं होती, बल्कि उसके बाद किए गए पापों के लिए ही क्षमा की आवश्यकता होती है। फिर यीशु ने कहा कि चेले पूरी तरह शुद्ध थे, लेकिन उनमें से सभी नहीं।</p><p>अब यूहन्ना एक स्पष्टीकरण जोड़ता है। यीशु जानता था कि उसके चेलों में से कौन उसे धोखा देगा। वह जानता था कि यह यहूदा था। यही कारण है कि उसने कहा, &quot;तुम सभी शुद्ध नहीं हो।&quot;</p><p>अब समूह को इस भाग और इसमें होने वाली घटनाओं को समझने के लिए चित्र बनाना, कथापट तैयार करना या वस्तुओं का उपयोग करना चाहिए।</p><p><b>रिकोर्डिंग यही समाप्त होती है।</b></p>\n<h2>4 पाठ को नाटकीय रूप देना</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग को नाटक के रूप में पेश करेगा।</p><p>इस भाग में नौ दृश्य हैं।</p><p>इस भाग के पात्रों में शामिल हैं:</p><ul><li>यीशु</li><li>परमेश्वर पिता</li><li>शैतान</li><li>शमौन इस्करियोती का पुत्र, यहूदा</li><li>यीशु के चेले</li><li>और शमौन पतरस</li></ul><p>एक समूह के रूप में, इस भाग का अभिनय दो बार करें। आपको इस भाग का अभिनय अपनी भाषा में करना चाहिए।</p><p>सबसे पहले, बिना रुके इस भाग का अभिनय करें। इस भाग के संवाद, प्रवाह, कथानक और कालक्रम पर ध्यान दें। यह सुनिश्चित करें कि आप इस भाग के कठिन या महत्वपूर्ण हिस्सों का अभिनय करना न छोड़े। इस भाग के हर हिस्से को याद करने में एक दूसरे की सहायता करें। इस ऑडियो को यहाँ रोकें और भाग का अभिनय करें।</p><p>समूह को इस भाग का दूसरी बार अभिनय करना चाहिए। नाटक में कुछ जगहों पर, अभिनय को रोकें और पात्र निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; पात्र निभाने वाले व्यक्ति को यह उत्तर देना चाहिए कि यदि वह उस पात्र की जगह होता, तो वह क्या महसूस करता या सोचता। उसके बाद अभिनय को जारी रखें। इस ऑडियो को यहाँ रोकें और इस भाग का अभिनय दूसरी बार करें।</p><p>इस नाटक के उदाहरण और सम्भावित उत्तर निम्नलिखित हैं।</p><p>यह कहानी यहूदियों के फसह के पर्व से ठीक पहले शुरू होती है। यीशु जानता था कि उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास वापस जाए। यीशु ने हमेशा उन लोगों से प्रेम किया जो संसार में उसके अपने थे, जिन्हें परमेश्वर ने उसे दिया था। और यीशु ने अपने जीवन के अन्त तक उनसे प्रेम किया।</p><p>यीशु अपने चेलों के साथ जो भोजन करने वाला था उससे कुछ समय पहले, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी। <b>अभिनय को रोकें</b>। यहूदा की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है कि “मुझे सच में और अधिक पैसा चाहिए,” या “मुझे पता है कि यहूदी यीशु को ढूँढ रहे हैं,” या “यदि मैं उन्हें बता दूँ कि वह कहाँ है, तो शायद वे मुझे कुछ पैसे देंगे?” अभिनय को जारी रखें।</p><p>यीशु और बारह चेले शाम को एक साथ भोजन कर रहे थे।</p><p>यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़कर स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए, और एक तौलिया अपनी कमर में लपेट लिया। <b>अभिनय को रोकें</b>। यीशु की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है, &quot;मेरा समय आ गया है!&quot; या &quot;इससे पहले कि मैं पिता के पास वापस जाऊँ, मुझे चेलों को विनम्र बनकर एक-दूसरे की सेवा करना सिखाना होगा,&quot; या &quot;क्या वे मुझे अपने पैर धोने देंगे?&quot; अभिनय को जारी रखें।</p><p>फिर उसने एक बर्तन में पानी डाला और चेलों के पैर धोना शुरू किया और उन्हें उस तौलिए से पोंछा, जिसे उसने अपनी कमर में लपेटा था।</p><p>जब यीशु शमौन पतरस के पास उसके पैर धोने के लिए आया, तो शमौन पतरस ने उससे कहा, “हे प्रभु, तुझे मेरे पैर नहीं धोने चाहिए।” <b>अभिनय को रोकें</b>। शमौन पतरस की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है, &quot;यीशु मेरे पैर धो रहा है? बिल्कुल नहीं! या &quot;यीशु मेरा प्रभु है, मेरा दास नहीं!&quot; या &quot;मैं उसके पैर धोने के योग्य भी नहीं हूँ!&quot; अभिनय को जारी रखें।</p><p>यीशु ने उत्तर दिया, “तू अभी नहीं समझता कि मैं तेरे पैर क्यों धोता हूँ, परन्तु बाद में तू समझेगा।”</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; यीशु ने पतरस को उत्तर देते हुए कहा, “यदि मैं तेरे पैर नहीं धोता तो तू मेरे लोगों में से नहीं है।”</p><p>पतरस ने उत्साह से उत्तर दिया, जिससे यह लगता है कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>यीशु ने कहा, &quot;जो व्यक्ति पूरी तरह से स्नान कर चूका है, उसे पूरी तरह शुद्ध होने के लिए अपने पैरों को छोड़कर कुछ और धोने की आवश्यकता नहीं है। और तुम चेले शुद्ध हो, लेकिन सब के सब नहीं।&quot; <b>अभिनय को रोकें</b>। चेलों की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; लोग इस तरह उत्तर दे सकते हैं, &quot;यीशु का क्या अर्थ है? हम उलझन में हैं,&quot; या &quot;हमें किसने शुद्ध किया?&quot; या &quot;क्या यीशु का अर्थ यह है कि परमेश्वर ने हमारे पाप को क्षमा कर दिया? हम में से कौन है जो शुद्ध नहीं है?&quot; अभिनय को जारी रखें।</p><p>यीशु ने कहा, &quot;तुम सब शुद्ध नहीं हो,&quot; क्योंकि वह जानता था कि कौन उसे धोखा देगा।</p><p><b>रिकॉर्डिंग यही समाप्त होती है।</b></p>\n<h2>5 आवश्यक जानकारी</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग के मुख्य शब्दों और शब्दावली पर चर्चा करेगा।</p><p><b>फसह</b> के पर्व से पहले, जब यीशु ने जान लिया कि उसका समय आ गया है कि वह इस संसार से <b>पिता</b> के पास जाए, तो उसने अपने लोगों से, जो संसार में थे, प्रेम किया था, और उसने उनसे अंत तक प्रेम रखा। फसह के लिए उसी शब्द या वाक्यांश का उपयोग करें जिसका उपयोग आपने पिछले भागों में किया है। <b>फसह</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली देखें।</p><p><b>पिता</b> एक तरीका है जिससे यीशु परमेश्वर को संबोधित करता है।</p><p>भोजन के समय, <b>शैतान</b> ने पहले ही शमौन के पुत्र यहूदा इस्करियोती के मन में उसे पकड़वाने का विचार डाल दिया था। नए नियम में शैतान को कभी-कभी दुष्ट भी कहा जाता है। <b>शैतान</b> बुरी आत्माओं के अगुवे को दर्शाता है। उसके नाम का अर्थ है विरोधी, शत्रु या आरोप लगानेवाला। परमेश्वर ने मूल रूप से शैतान को स्वर्गदूतों में से एक के रूप में बनाया, लेकिन उसने परमेश्वर के खिलाफ विद्रोह करने का निर्णय लिया।</p><p>यहाँ रुकें और समूह में चर्चा करें कि आप <b>शैतान</b> के लिए किस शब्द या वाक्यांश का उपयोग करेंगे। अधिक जानकारी के लिए मुख्य शब्दावली में <b>शैतान</b> शब्द को देखें। इस ऑडियो को यहाँ रोकें।</p><p>उसने अपने <b>बाहरी वस्त्र</b> उतार कर अलग रख दिए और एक तौलिया लेकर अपनी कमर में बाँध दिया। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था।</p><p>यहाँ रुकें और समूह में यीशु के समय के पुरुषों के कपड़ों की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>फिर उसने एक बर्तन में पानी डाला और चेलों के पैर धोने शुरू किए और उन्हें उस तौलिए से पोंछने लगा जो उसके चारों और लिपटा हुआ था। <b>चेलों</b> के लिए उसी शब्द का उपयोग करें जो आपने पिछले भागों में किया है। <b>चेलों</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली को देखें।</p><p>वह शमौन पतरस के पास आया, जिसने उससे कहा, &quot;<b>हे प्रभु</b>, क्या तू मेरे पाँव धोता है?&quot; प्रभु के लिए उसी शब्द या वाक्यांश का उपयोग करें जिसका उपयोग आपने पिछले भागों में किया है। <b>प्रभु</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली को देखें।</p>\n<h2>6 वचन बोलना</h2><p>इस भाग का ऑडियो संस्करण सबसे सरल अनुवाद में सुनें।</p><p>इस सत्र में, सामूहिक रूप में, अपनी भाषा में इस भाग को दोबारा बताएँ।</p><p>सबसे पहले, पूरे समूह को अपनी भाषा में इस भाग को बताने का अभ्यास करना चाहिए। पिछले चरणों में आपने जिन बातों को शामिल करने का निर्णय लिया था, उन्हें शामिल करना याद रखें, जैसे कि कालक्रम, शब्द, वाक्यांश, भावनाएँ, या ऐसी कोई और बात जिस पर आपने चर्चा की हो।</p><p>समूह का एक सदस्य इस भाग के कुछ वाक्य बताए और रुक जाए। फिर समूह का दूसरा सदस्य इस भाग के अगले हिस्से को बताए और रुक जाए। ऐसा तब तक करें जब तक कि समूह ने पूरा भाग दोहरा न दिया हो। इस चरण में समूह के सदस्य एक-दूसरे की गलतियों को सुधार सकते हैं। इस ऑडियो को यहाँ रोकें।</p><p>इसके बाद, समूह का प्रत्येक सदस्य कम से कम एक बार बिना रुकावट के इस पूरे भाग को बताए। समूह का कोई एक सदस्य इस भाग को याद करने में सहायता के लिए अलग-अलग वस्तुओं, हाव-भाव, या कथापट का उपयोग कर सकता है। इस ऑडियो को यहाँ रोकें।</p><p>उसके बाद, समूह यह तय कर सकता है कि उन्हें उस भाग का किसका संस्करण सबसे ज़्यादा पसंद आया। आप यह निर्णय ले सकते हैं कि आपको समूह के एक सदस्य के द्वारा एक दृश्य को बताने का तरीका पसंद आया, लेकिन आपको समूह के दूसरे सदस्य के द्वारा दूसरे दृश्य को बताने का तरीका भी पसंद आया। इस ऑडियो को यहाँ रोकें।</p><p>अन्त में, समूह मिलकर इस भाग का एक अन्तिम संस्करण तैयार कर सकता है जिस पर सब लोग सहमत हों। समूह का प्रत्येक सदस्य इस भाग के इस अन्तिम संस्करण को बताने का अभ्यास करे।</p>",
+"content": "<h2>1 सुने और मन में रखें</h2><p>इस चरण में, यूहन्ना 13:1–11 को सुनें और अपने मनों में रखें।</p><p>यदि सम्भव हो, तो यूहन्ना 13:1–11 का ऑडियो संस्करण तीन बार, तीन अलग-अलग अनुवादों में सुनें। उसके बाद, एक समूह में, नीचे दिए गए प्रश्नों पर चर्चा करें:</p><ul><li>इस भाग में आपको क्या अच्छा लगा?</li><li>इस भाग में आपको क्या अच्छा नहीं लगा या क्या समझ नहीं आया?</li><li>यह भाग हमें परमेश्वर या यीशु के बारे में क्या बताता है?</li><li>यह भाग हमें लोगों के बारे में क्या बताता है?</li><li>यह भाग हमारे दैनिक जीवन को कैसे प्रभावित करता है?</li><li>क्या आप किसी ऐसे व्यक्ति को जानते हैं, जिसे इस भाग को सुनने की आवश्यकता है?</li></ul>\n<h2>2 पाठ का परिचय</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>पिछले भाग में यूहन्ना बहुत से यहूदियों के यीशु पर विश्वास की कमी पर चर्चा करता है जिन्होंने यीशु को सुना और उसके चमत्कारों को देखा था। उनमें से बहुतों ने उसे ठुकरा दिया, जैसा कि यहूदी शास्त्रों में भविष्यवाणी की गई थी। दूसरों ने विश्वास किया, लेकिन चुप रहे, क्योंकि उन्हें डर था कि वे भी अस्वीकार कर दिए जाएँगे। फिर यीशु ने लोगों को अपने बारे में सिखाया कि— वह कौन है और वह संसार में क्यों आया है। उसने लोगों को प्रोत्साहित किया कि वे उस पर विश्वास करें और उसके वचन को स्वीकार करें। उसने जोर दिया कि वह परमेश्वर से आया है और अपनी हर बात में परमेश्वर का आज्ञाकारी था।</p><p>यह भाग एक कहानी है जो इसके बाद हुई घटनाओं का वर्णन करती है। यहूदियों के फसह के पर्व का समय लगभग आ चूका था। फसह एक ऐसा पर्व था जिसे यहूदी लोग हर साल मनाते थे। वे याद करते थे कि कैसे परमेश्वर ने उनके पूर्वजों को मिस्र में गुलामी से छुड़ाया था। फसह के शुरू होने से पहले यीशु ने जान लिया कि अब वह घड़ी आ गई है, या उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास जाए। यह उसके लिए लोगों के लिए मरने का समय था, जिसके लिए वह संसार में आया था। यीशु पहले से ही जानता था कि उसकी घड़ी आ चुकी है—उसने यह बात केवल उसी समय नहीं समझी। &quot;घड़ी&quot; शब्द का अर्थ यह नहीं था कि यीशु अगले साठ मिनट में मरेगा। यहाँ &quot;घड़ी&quot; शब्द उस समय को दर्शाता है जब यीशु संसार को छोड़ देगा जब लोग उसे अगले दिन मार डालेंगे। यीशु समझ गया कि अब उसके लिए यह इस संसार को छोड़कर अपने पिता के पास लौट जाने का समय है। यीशु अब अपने चेलों के साथ पृथ्वी पर नहीं रहेगा, बल्कि परमेश्वर के पास वापस चला जाएगा। लेखक यूहन्ना कहता है कि “उसने अपने उन लोगों से जो संसार में थे प्रेम किया था, और वह उनसे अंत तक प्रेम करता रहा।” यीशु ने अपनी सेवकाई के दौरान अपने चेलों से प्रेम किया था और वह अभी भी उनसे प्रेम करता था। उसके मन में हमेशा से उन लोगों के लिए गहरा प्रेम था जो पृथ्वी पर उसका अनुसरण करते थे, और उसने अपने कामों के द्वारा उनके प्रति प्रेम दिखाया। वह उनकी गहरी परवाह करता था और उसने उनके कल्याण और आशीष के लिए काम करना जारी रखा। चेले इस अर्थ में यीशु के अपने थे कि परमेश्वर ने उन्हें उसे दिया था, और वे उससे प्रेम करते थे, उसकी आज्ञा मानते थे, और उसका अनुसरण करते थे। यीशु समझ गया कि वह पृथ्वी पर अपने जीवन के अंत में पहुँच चुका है। यह जानते हुए भी, उसने अपने अनुयायियों को प्रेम करना और उन्हें प्रेम दिखाना जारी रखा। उनके लिए उसकी मृत्यु ने यह दिखाया और वह यीशु के प्रेम का सर्वोच्च कार्य था।</p><p>यीशु अपने चेलों के साथ जब भोजन करने वाला था उससे कुछ समय पहले ही, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी। शैतान ने उसे यीशु को उसके शत्रुओं के हाथों में सौंप देने के लिए राजी किया। शैतान बुरी आत्माओं का अगुवा है। उसके नाम का अर्थ है विरोधी, शत्रु या आरोप लगानेवाला। परमेश्वर ने मूल रूप से शैतान को स्वर्गदूतों में से एक के रूप में बनाया, लेकिन उसने परमेश्वर के खिलाफ विद्रोह करने का निर्णय लिया।</p><p>यीशु और उसके चेले शाम को एक साथ भोजन कर रहे थे। रात का खाना, दिन का आखिरी भोजन था। यह आमतौर पर एक बड़ा भोजन होता था जो शाम को होता था। यूहन्ना यह नहीं कहता है कि यह कहाँ हुआ था, लेकिन हम अन्य सुसमाचारों से जानते हैं कि यीशु और बारह चेले यरूशलेम में कहीं ऊपरी कमरे में थे।</p><p>यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़ देगा और स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। यह ऐसा कुछ नहीं था जो उसे उसी समय समझ आया हो। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था। उसने अभी भी अपने अंदरूनी कपड़े पहने हुए थे, जो एक अंगरखा था। अब उसने एक दास की तरह कपड़े पहने हुए थे जो सेवा करने के लिए तैयार था।</p><p>यहाँ रुकें और समूह में <data class=\"resource-ref\" data-content-id=\"a134\" data-resource-code=\"FIAImages\">यीशु के समय के पुरुषों के कपड़ों की तस्वीर</data> देखें। इस ऑडियो को यहाँ रोकें।</p><p>इसके बाद यीशु ने अपने हाथ को धोने के लिए खाली करने के लिए अपनी कमर के चारों ओर एक तौलिया लपेट लिया। तौलिया सन के कपड़े का एक लंबा टुकड़ा होता था। यह इतना लंबा था कि यीशु इसे अपनी कमर में लपेट सकता था और ढीले सिरे से अपने चेलों के पैरों को पोंछ सकता था।</p><p>फिर उसने एक बर्तन में पानी लिया। यह पानी ले जाने और उसमें से पानी डालने के लिए एक विशेष पात्र था। यह एक मिट्टी के बर्तन जैसा था। उसने चेलों के पैर धोने शुरू किए और उन्हें सुखाने के लिए उसने तौलिया इस्तेमाल किया जो उसने कमर में बाँधा था। चेले यीशु के अनुयायी थे। यहाँ यूहन्ना उसके सबसे करीबी चेलों की ओर संकेत कर रहा है, वे बारह चेलें जिन्हें यीशु ने चुना था। उन दिनों लोग चप्पल पहनते थे और धूल भरी सड़कों पर चलते थे। यह एक आम प्रथा थी कि जब मेहमान घर में प्रवेश करते थे तो मेजबान का कोई गुलाम, बच्चे या पत्नी आतिथ्य सत्कार के प्रतीक के रूप में उनके पैर धोते थे। यह एक विनम्र और अप्रिय काम था। चेलों के पैर धोकर यीशु ने एक दास का सबसे निचला काम किया।</p><p>यहाँ रुकें और समूह के रूप में <data class=\"resource-ref\" data-content-id=\"a2759\" data-resource-code=\"FIAImages\">पैर धोने</data> की तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>जब यीशु शमौन पतरस के पास पहुँचा, तो शमौन पतरस ने उससे एक प्रश्न पूछा, &quot;हे प्रभु, क्या तू मेरे पैर धोएगा?&quot; पतरस का प्रश्न उसका आश्चर्य दिखाता है और एक विनम्र डाँट को व्यक्त करता है। पतरस को नहीं लगता था कि यीशु को उसके पैर धोने चाहिए। पतरस नहीं चाहता था कि यीशु उसके पैर धोए। वह नहीं चाहता था कि यीशु एक दास की तरह व्यवहार करे और यह विनम्र काम करे।</p><p>यीशु ने उत्तर दिया, &quot;तू अभी नहीं समझता है कि मैं तेरे पैर क्यों धो रहा हूँ, लेकिन बाद में तू समझ सकेगा।&quot; यीशु चेलों को विनम्र बनने और एक-दूसरे की सेवा करने के लिए सिखा रहा था। लेकिन इस समय चेले समझ नहीं पा रहे थे कि यीशु उनके पैर क्यों धो रहा था। यीशु ने वादा किया कि भविष्य में किसी समय पतरस यीशु द्वारा उसके पैर धोने का अर्थ समझ जाएगा। वह शायद अपनी मृत्यु के बाद निकट भविष्य की बात कर रहा था। यानी, यीशु की मृत्यु और पुनरुत्थान के बाद ही पतरस और अन्य चेलों को यीशु द्वारा उनके पैर धोने का अर्थ समझ में आएगा।</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; पतरस ने इस विचार को अस्वीकार कर दिया कि वह कभी भी यीशु को अपने पैर धोने देगा। यीशु ने यह कहकर उत्तर दिया कि जब तक वह उसे नहीं धोएगा, पतरस उसका नहीं होगा। यीशु पतरस से कह रहा था कि पतरस के पैरों को धोने में जो प्रेम यीशु दिखाने वाला था उसे अस्वीकार करना केवल यह साबित करेगा कि वह यीशु के “संसार में अपने लोगों” में से नहीं है, बल्कि वह “संसार” का ही है। यीशु कह रहा है कि पैर धोना यीशु के साथ होने या उद्धार पाने के लिए आवश्यक शर्त थी। यह उस धोने की ओर संकेत करता है जो लोगों को उनके पापों से शुद्ध करता है, न कि उसके पैरों को धोने की ओर।</p><p>पतरस ने उत्साह से उत्तर दिया, जिससे यह संकेत मिला कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>लेकिन यीशु ने पतरस को रोजमर्रा के जीवन का उदाहरण देकर उत्तर दिया। उसने कहा कि जिसने अपने पूरे शरीर को नहला दिया है, तो उसे अपने पैरों को छोड़कर, शरीर के किसी भी भाग को धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर साफ होता है। यदि कोई स्नान करता है और फिर दूसरे घर जाता है, तो उसके पैर गंदे जाएँगे, लेकिन उसके शरीर का कोई और भाग नहीं। यीशु का यह कथन किसी व्यक्ति के परमेश्वर के साथ सही रिश्ते की स्थिति को भी दर्शाता है। एक बार जब यीशु किसी को धो देता है या क्षमा कर देता है, तो यीशु उस व्यक्ति के पाप को हमेशा के लिए क्षमा कर देता है। इसके बाद जब वह व्यक्ति पाप करता है, तो उसे दोबारा उद्धार पाने के लिए यीशु की आवश्यकता नहीं होती। उसे बस यीशु के पास आकर उस पाप के लिए क्षमा माँगनी है जो उसने यीशु द्वारा उद्धार दिए जाने के बाद किया था। पैर धोना उन पापों की क्षमा को दर्शाता है जो लोग यीशु द्वारा उद्धार दिए जाने के बाद करते हैं।</p><p>यहाँ रुकें और समूह के रूप में चर्चा करें कि क्या आपकी संस्कृति में ऐसी कहानियाँ हैं जो जीवन के बारे में गहरी सच्चाइयों को समझाती हैं या रोजमर्रा के जीवन के उदाहरणों के साथ आत्मिक सच्चाइयों को समझाती हैं। इन कहानियों में से एक को यहाँ साझा करें। इस ऑडियो को यहाँ रोकें।</p><p>फिर यीशु ने पानी से धोने की इस तुलना का उपयोग केवल शमौन से ही नहीं, बल्कि कमरे में मौजूद अन्य चेलों से भी बात करने के लिए किया। उसने कहा, &quot;और तुम शुद्ध हो, लेकिन सब के सब नहीं।&quot; वह कह रहा था कि उसने उनके पापों को माफ कर दिया और इसी कारण वे &quot;शुद्ध&quot; थे। जब चेलों ने यीशु के वचनों पर विश्वास किया और यह मान लिया कि यीशु ही मसीह, प्रतिज्ञा किया हुआ उद्धारकर्ता है, तो यीशु ने उनके पापों को क्षमा कर दिया। हालाँकि, उनमें से सभी ने यीशु पर विश्वास नहीं किया था और इसलिए उनमें से सभी शुद्ध नहीं थे।</p><p>अब यूहन्ना एक स्पष्टीकरण जोड़ता है। यीशु जानता था कि उसके चेलों में से कौन उसे धोखा देगा। किसी को धोखा देने का अर्थ है किसी मित्र को उसके शत्रुओं के अधिकार में सौंप देना। वह जानता था कि यह यहूदा था। यहूदा ने यीशु से उसे क्षमा करने और उसे धोने के लिए नहीं कहा बल्कि उसका विश्वासघात किया। इस कारण यीशु ने कहा कि &quot;तुम सब शुद्ध नहीं हो&quot; क्योंकि वह जानता था कि कौन उसे धोखा देगा।</p>\n<h2>3 घटनाओं को समझाना</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग के दृश्यों, परिवेश और पात्रों को परिभाषित करेगा। फिर समूह इस भाग को अपने मन में समझने की कोशिश करेगा।</p><p>इस भाग में नौ दृश्य हैं।</p><p><b>पहले दृश्य में:</b> यूहन्ना कहानी का समय और यीशु के विचारों की समझ देने के लिए दृश्य तैयार करता है। यह फसह के पर्व से ठीक पहले था और यीशु जानता था कि संसार से विदा होकर पिता के पास जाने का उसका समय आ गया है। यीशु, जिसने हमेशा उन लोगों से प्रेम किया है जो उस पर विश्वास करते थे, वह उनसे अन्त तक प्रेम करता रहेगा।</p><p><b>दूसरे दृश्य में:</b> शैतान शमौन इस्करियोती के पुत्र यहूदा को यीशु को धोखा देने का विचार और इच्छा देता है।</p><p><b>तीसरे दृश्य में:</b> यीशु और बारह चेले एक साथ भोजन कर रहे हैं।</p><p><b>चौथे दृश्य में:</b> परमेश्वर की ओर से भेजा गया होने की अपनी स्थिति को पूरी तरह जानते हुए यीशु भोजन की मेज़ से उठा, अपने बाहरी वस्त्र उतारकर रख दिए और कमर में एक तौलिया बाँध लिया।</p><p><b>पाँचवें दृश्य में:</b> यीशु एक बर्तन में पानी डालता है और चेलों के पैर धोना शुरू करता है। वह उन्हें अपनी कमर में बँधे हुए तौलिये से पोंछता है।</p><p><b>छठे दृश्य में:</b> यीशु शमौन पतरस के पास जाता है, जो विरोध करता है और यीशु से कहता है कि उसे उसके पैर नहीं धोने चाहिए। यीशु ने शमौन पतरस को उत्तर देते हुए कहा कि वह अभी यीशु के काम नहीं समझता, लेकिन कुछ घटनाओं के बाद उन्हें समझेगा।</p><p><b>सातवें दृश्य में:</b> पतरस कड़ा विरोध करता है और यीशु से कहता है कि वह यीशु को उसके पैर कभी नहीं धोने देगा। यीशु उत्तर देता है कि जब तक वह पतरस के पैर नहीं धोता तब तक पतरस उसका नहीं होगा।</p><p><b>आठवें दृश्य में:</b> शमौन पतरस उत्साह से उत्तर देता है कि उस मामले में वह चाहता है कि यीशु उसके हाथ और सिर भी धो दें। यीशु उत्तर देता है कि जिसने स्नान किया है, उसे अपने पैरों को छोड़कर अपना पूरा शरीर फिर से धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर शुद्ध है। वह चेलों से कहता है कि वे शुद्ध हैं, लेकिन उनमें से सब नहीं।</p><p><b>नौवें दृश्य में:</b> लेखक यूहन्ना समझाता है कि यीशु जानता है कि कौन उसे धोखा देगा और यही कारण है कि उसने कहा कि सभी चेले शुद्ध नहीं थे।</p><p>इस भाग के पात्रों में शामिल हैं:</p><ul><li>यीशु</li><li>परमेश्वर पिता</li><li>शैतान</li><li>शमौन इस्करियोती का पुत्र, यहूदा</li><li>यीशु के चेले</li><li>और शमौन पतरस</li></ul><p>एक समूह में, भाग के परिवेश के इन हिस्सों पर ध्यान दें:</p><p>यह कहानी यहूदियों के फसह के पर्व से ठीक पहले शुरू होती है। यूहन्ना का एक बाद का भाग हमें बताता है कि ये घटनाएँ गुरुवार शाम को हो रही हैं। यीशु जानता था कि उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास वापस जाए। लेखक यूहन्ना कहता है कि यीशु ने हमेशा उन लोगों से प्रेम किया जो संसार में उसके हैं, जिन्हें परमेश्वर ने उसे दिया था। और यीशु ने अंत तक उनसे प्रेम किया।</p><p>यीशु अपने चेलों के साथ जब भोजन करने वाला था, उससे कुछ समय पहले ही, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी थी।</p><p>यीशु और बारह चेले एक साथ शाम को भोजन कर रहे थे। रात का खाना दिन का अन्तिम भोजन था। यह आमतौर पर एक बड़ा भोजन होता था जो शाम को होता था। यूहन्ना यह नहीं बताता कि यह कहाँ हुआ है, लेकिन हम अन्य सुसमाचारों से जानते हैं कि यीशु और बारह चेले यरूशलेम में कहीं ऊपरी कमरे में थे।</p><p>अब यूहन्ना समझाता है कि यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़ देगा और स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था। उसने अभी भी अपने अंदरूनी कपड़े पहने हुए थे, जो एक अंगरखा था। उसने अपनी कमर के चारों ओर एक तौलिया लपेटा।</p><p>यहाँ रुकें और समूह में यीशु के समय के पुरुषों के कपड़ों की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>चेले खाटों पर बाईं ओर करवट लेकर लेटे हुए थे। वे अपने दाहिने हाथों का उपयोग उन थालियों तक पहुँचने के लिए करते थे, जो मेज़ पर या उन मेज़ों पर रखी होती थी, जो सोफों के सामने थी। यीशु ने एक बर्तन में पानी डाला, जो पैर धोने के लिए एक विशेष बर्तन था। फिर वह सोफों के चारों ओर घूमकर उनके पीछे गया, जहाँ चेलों के पैर पीछे की ओर फैले हुए थे। वहाँ उसने बर्तन से उनके पैरों पर पानी डाला और उस तौलिए से, जिसे उसने अपनी कमर में बाँधा था, उनके पैर सुखाए।</p><p>यहाँ रुकें और समूह में पैर धोने की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>जब यीशु शमौन पतरस के पास उसके पैर धोने के लिए आया, तो शमौन पतरस ने उससे कहा, “हे प्रभु, तुझे मेरे पैर नहीं धोने चाहिए।” शमौन ने “तू” और “मेरे” शब्दों पर जोर दिया ताकि यह स्पष्ट हो सके कि यीशु के लिए उसके पैर धोना सही नहीं था। यीशु ने उत्तर दिया, “तू अभी नहीं समझता कि मैं तेरे पैर क्यों धोता हूँ, परन्तु बाद में तू समझेगा।”</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; यीशु ने पतरस को उत्तर देते हुए कहा, “यदि मैं तेरे पैर न धोऊँ तो तू मेरे लोगों में से नहीं है।”</p><p>पतरस ने उत्साहपूर्वक उत्तर दिया, जो यह संकेत देता है कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>लेकिन यीशु ने पतरस को रोजमर्रा के जीवन का उदाहरण देकर उत्तर दिया। उसने कहा कि जिस व्यक्ति ने अपने पूरे शरीर को धो लिया है, उसे अपने पैरों को छोड़कर शरीर के किसी भी हिस्से को दोबारा धोने की आवश्यकता नहीं है, क्योंकि उसका पूरा शरीर साफ है। यीशु के कथन का एक आत्मिक अर्थ भी है। जब यीशु किसी व्यक्ति के पापों को क्षमा कर देता है, तो उस व्यक्ति को फिर से पूरी क्षमा पाने की आवश्यकता नहीं होती, बल्कि उसके बाद किए गए पापों के लिए ही क्षमा की आवश्यकता होती है। फिर यीशु ने कहा कि चेले पूरी तरह शुद्ध थे, लेकिन उनमें से सभी नहीं।</p><p>अब यूहन्ना एक स्पष्टीकरण जोड़ता है। यीशु जानता था कि उसके चेलों में से कौन उसे धोखा देगा। वह जानता था कि यह यहूदा था। यही कारण है कि उसने कहा, &quot;तुम सभी शुद्ध नहीं हो।&quot;</p><p>अब समूह को इस भाग और इसमें होने वाली घटनाओं को समझने के लिए चित्र बनाना, कथापट तैयार करना या वस्तुओं का उपयोग करना चाहिए।</p><p><b>रिकोर्डिंग यही समाप्त होती है।</b></p>\n<h2>4 पाठ को नाटकीय रूप देना</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग को नाटक के रूप में पेश करेगा।</p><p>इस भाग में नौ दृश्य हैं।</p><p>इस भाग के पात्रों में शामिल हैं:</p><ul><li>यीशु</li><li>परमेश्वर पिता</li><li>शैतान</li><li>शमौन इस्करियोती का पुत्र, यहूदा</li><li>यीशु के चेले</li><li>और शमौन पतरस</li></ul><p>एक समूह के रूप में, इस भाग का अभिनय दो बार करें। आपको इस भाग का अभिनय अपनी भाषा में करना चाहिए।</p><p>सबसे पहले, बिना रुके इस भाग का अभिनय करें। इस भाग के संवाद, प्रवाह, कथानक और कालक्रम पर ध्यान दें। यह सुनिश्चित करें कि आप इस भाग के कठिन या महत्वपूर्ण हिस्सों का अभिनय करना न छोड़े। इस भाग के हर हिस्से को याद करने में एक दूसरे की सहायता करें। इस ऑडियो को यहाँ रोकें और भाग का अभिनय करें।</p><p>समूह को इस भाग का दूसरी बार अभिनय करना चाहिए। नाटक में कुछ जगहों पर, अभिनय को रोकें और पात्र निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; पात्र निभाने वाले व्यक्ति को यह उत्तर देना चाहिए कि यदि वह उस पात्र की जगह होता, तो वह क्या महसूस करता या सोचता। उसके बाद अभिनय को जारी रखें। इस ऑडियो को यहाँ रोकें और इस भाग का अभिनय दूसरी बार करें।</p><p>इस नाटक के उदाहरण और सम्भावित उत्तर निम्नलिखित हैं।</p><p>यह कहानी यहूदियों के फसह के पर्व से ठीक पहले शुरू होती है। यीशु जानता था कि उसका समय आ गया है कि वह इस संसार को छोड़कर पिता के पास वापस जाए। यीशु ने हमेशा उन लोगों से प्रेम किया जो संसार में उसके अपने थे, जिन्हें परमेश्वर ने उसे दिया था। और यीशु ने अपने जीवन के अन्त तक उनसे प्रेम किया।</p><p>यीशु अपने चेलों के साथ जो भोजन करने वाला था उससे कुछ समय पहले, शैतान ने शमौन इस्करियोती के पुत्र यहूदा के मन में यीशु को पकड़वाने का विचार और इच्छा डाल दी। <b>अभिनय को रोकें</b>। यहूदा की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है कि “मुझे सच में और अधिक पैसा चाहिए,” या “मुझे पता है कि यहूदी यीशु को ढूँढ रहे हैं,” या “यदि मैं उन्हें बता दूँ कि वह कहाँ है, तो शायद वे मुझे कुछ पैसे देंगे?” अभिनय को जारी रखें।</p><p>यीशु और बारह चेले शाम को एक साथ भोजन कर रहे थे।</p><p>यीशु जानता था कि परमेश्वर पिता ने उसे हर चीज़ पर अधिकार दिया है। यीशु यह भी जानता था कि परमेश्वर ने उसे पृथ्वी पर भेजा है और वह जल्द ही पृथ्वी को छोड़कर स्वर्ग में परमेश्वर के पास लौट जाएगा। यीशु हमेशा से उन बातों को जानता था। और अपनी सच्ची स्थिति और अधिकार को पूरी तरह जानते हुए, यीशु मेज़ से उठा और अपने बाहरी वस्त्र उतारकर अलग रख दिए, और एक तौलिया अपनी कमर में लपेट लिया। <b>अभिनय को रोकें</b>। यीशु की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है, &quot;मेरा समय आ गया है!&quot; या &quot;इससे पहले कि मैं पिता के पास वापस जाऊँ, मुझे चेलों को विनम्र बनकर एक-दूसरे की सेवा करना सिखाना होगा,&quot; या &quot;क्या वे मुझे अपने पैर धोने देंगे?&quot; अभिनय को जारी रखें।</p><p>फिर उसने एक बर्तन में पानी डाला और चेलों के पैर धोना शुरू किया और उन्हें उस तौलिए से पोंछा, जिसे उसने अपनी कमर में लपेटा था।</p><p>जब यीशु शमौन पतरस के पास उसके पैर धोने के लिए आया, तो शमौन पतरस ने उससे कहा, “हे प्रभु, तुझे मेरे पैर नहीं धोने चाहिए।” <b>अभिनय को रोकें</b>। शमौन पतरस की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; वह व्यक्ति इस तरह उत्तर दे सकता है, &quot;यीशु मेरे पैर धो रहा है? बिल्कुल नहीं! या &quot;यीशु मेरा प्रभु है, मेरा दास नहीं!&quot; या &quot;मैं उसके पैर धोने के योग्य भी नहीं हूँ!&quot; अभिनय को जारी रखें।</p><p>यीशु ने उत्तर दिया, “तू अभी नहीं समझता कि मैं तेरे पैर क्यों धोता हूँ, परन्तु बाद में तू समझेगा।”</p><p>पतरस ने कड़ा विरोध किया, &quot;तू मेरे पैर कभी नहीं धोएगा।&quot; यीशु ने पतरस को उत्तर देते हुए कहा, “यदि मैं तेरे पैर नहीं धोता तो तू मेरे लोगों में से नहीं है।”</p><p>पतरस ने उत्साह से उत्तर दिया, जिससे यह लगता है कि वह यीशु का होना चाहता था। उसने कहा, &quot;हे प्रभु, तो केवल मेरे पैर ही नहीं बल्कि मेरे हाथ और सिर भी धो दे!&quot;</p><p>यीशु ने कहा, &quot;जो व्यक्ति पूरी तरह से स्नान कर चूका है, उसे पूरी तरह शुद्ध होने के लिए अपने पैरों को छोड़कर कुछ और धोने की आवश्यकता नहीं है। और तुम चेले शुद्ध हो, लेकिन सब के सब नहीं।&quot; <b>अभिनय को रोकें</b>। चेलों की भूमिका निभाने वाले व्यक्ति से पूछें, &quot;आप क्या महसूस कर रहे हैं या क्या सोच रहे हैं?&quot; लोग इस तरह उत्तर दे सकते हैं, &quot;यीशु का क्या अर्थ है? हम उलझन में हैं,&quot; या &quot;हमें किसने शुद्ध किया?&quot; या &quot;क्या यीशु का अर्थ यह है कि परमेश्वर ने हमारे पाप को क्षमा कर दिया? हम में से कौन है जो शुद्ध नहीं है?&quot; अभिनय को जारी रखें।</p><p>यीशु ने कहा, &quot;तुम सब शुद्ध नहीं हो,&quot; क्योंकि वह जानता था कि कौन उसे धोखा देगा।</p><p><b>रिकॉर्डिंग यही समाप्त होती है।</b></p>\n<h2>5 आवश्यक जानकारी</h2><p>यूहन्ना 13:1–11 का ऑडियो संस्करण सबसे आसानी से समझ में आने वाले अनुवाद में सुनें।</p><p>इस चरण में, समूह इस भाग के मुख्य शब्दों और शब्दावली पर चर्चा करेगा।</p><p><b>फसह</b> के पर्व से पहले, जब यीशु ने जान लिया कि उसका समय आ गया है कि वह इस संसार से <b>पिता</b> के पास जाए, तो उसने अपने लोगों से, जो संसार में थे, प्रेम किया था, और उसने उनसे अंत तक प्रेम रखा। फसह के लिए उसी शब्द या वाक्यांश का उपयोग करें जिसका उपयोग आपने पिछले भागों में किया है। <b>फसह</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली देखें।</p><p><b>पिता</b> एक तरीका है जिससे यीशु परमेश्वर को संबोधित करता है।</p><p>भोजन के समय, <b>शैतान</b> ने पहले ही शमौन के पुत्र यहूदा इस्करियोती के मन में उसे पकड़वाने का विचार डाल दिया था। नए नियम में शैतान को कभी-कभी दुष्ट भी कहा जाता है। <b>शैतान</b> बुरी आत्माओं के अगुवे को दर्शाता है। उसके नाम का अर्थ है विरोधी, शत्रु या आरोप लगानेवाला। परमेश्वर ने मूल रूप से शैतान को स्वर्गदूतों में से एक के रूप में बनाया, लेकिन उसने परमेश्वर के खिलाफ विद्रोह करने का निर्णय लिया।</p><p>यहाँ रुकें और समूह में चर्चा करें कि आप <b>शैतान</b> के लिए किस शब्द या वाक्यांश का उपयोग करेंगे। अधिक जानकारी के लिए मुख्य शब्दावली में <b>शैतान</b> शब्द को देखें। इस ऑडियो को यहाँ रोकें।</p><p>उसने अपने <b>बाहरी वस्त्र</b> उतार कर अलग रख दिए और एक तौलिया लेकर अपनी कमर में बाँध दिया। बाहरी वस्त्र एक झालरदार लपटने वाला कपड़ा था, जिसे यीशु एक चोगे की तरह इस्तेमाल करता था।</p><p>यहाँ रुकें और समूह में यीशु के समय के पुरुषों के कपड़ों की एक तस्वीर देखें। इस ऑडियो को यहाँ रोकें।</p><p>फिर उसने एक बर्तन में पानी डाला और चेलों के पैर धोने शुरू किए और उन्हें उस तौलिए से पोंछने लगा जो उसके चारों और लिपटा हुआ था। <b>चेलों</b> के लिए उसी शब्द का उपयोग करें जो आपने पिछले भागों में किया है। <b>चेलों</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली को देखें।</p><p>वह शमौन पतरस के पास आया, जिसने उससे कहा, &quot;<b>हे प्रभु</b>, क्या तू मेरे पाँव धोता है?&quot; प्रभु के लिए उसी शब्द या वाक्यांश का उपयोग करें जिसका उपयोग आपने पिछले भागों में किया है। <b>प्रभु</b> के बारे में अधिक जानकारी के लिए, मुख्य शब्दावली को देखें।</p>\n<h2>6 वचन बोलना</h2><p>इस भाग का ऑडियो संस्करण सबसे सरल अनुवाद में सुनें।</p><p>इस सत्र में, सामूहिक रूप में, अपनी भाषा में इस भाग को दोबारा बताएँ।</p><p>सबसे पहले, पूरे समूह को अपनी भाषा में इस भाग को बताने का अभ्यास करना चाहिए। पिछले चरणों में आपने जिन बातों को शामिल करने का निर्णय लिया था, उन्हें शामिल करना याद रखें, जैसे कि कालक्रम, शब्द, वाक्यांश, भावनाएँ, या ऐसी कोई और बात जिस पर आपने चर्चा की हो।</p><p>समूह का एक सदस्य इस भाग के कुछ वाक्य बताए और रुक जाए। फिर समूह का दूसरा सदस्य इस भाग के अगले हिस्से को बताए और रुक जाए। ऐसा तब तक करें जब तक कि समूह ने पूरा भाग दोहरा न दिया हो। इस चरण में समूह के सदस्य एक-दूसरे की गलतियों को सुधार सकते हैं। इस ऑडियो को यहाँ रोकें।</p><p>इसके बाद, समूह का प्रत्येक सदस्य कम से कम एक बार बिना रुकावट के इस पूरे भाग को बताए। समूह का कोई एक सदस्य इस भाग को याद करने में सहायता के लिए अलग-अलग वस्तुओं, हाव-भाव, या कथापट का उपयोग कर सकता है। इस ऑडियो को यहाँ रोकें।</p><p>उसके बाद, समूह यह तय कर सकता है कि उन्हें उस भाग का किसका संस्करण सबसे ज़्यादा पसंद आया। आप यह निर्णय ले सकते हैं कि आपको समूह के एक सदस्य के द्वारा एक दृश्य को बताने का तरीका पसंद आया, लेकिन आपको समूह के दूसरे सदस्य के द्वारा दूसरे दृश्य को बताने का तरीका भी पसंद आया। इस ऑडियो को यहाँ रोकें।</p><p>अन्त में, समूह मिलकर इस भाग का एक अन्तिम संस्करण तैयार कर सकता है जिस पर सब लोग सहमत हों। समूह का प्रत्येक सदस्य इस भाग के इस अन्तिम संस्करण को बताने का अभ्यास करे।</p>",
 "associations": {
 "passage": [
 {
@@ -6528,6 +6528,13 @@
 "content_id": "a134",
 "resource_code": "FIAImages",
 "label": "यीशु के समय के पुरुषों के कपड़ों की तस्वीर",
+"language": "hin"
+},
+{
+"reference_id": 0,
+"content_id": "a2759",
+"resource_code": "FIAImages",
+"label": "पैर धोने",
 "language": "hin"
 }
 ],
@@ -6568,39 +6575,11 @@
 "preferred_label": "अँगोछा"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "चेला बनना"
-},
-{
-"id": "person:Simon.7",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "शमौन"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "सदा"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "यहूदा"
 },
 {
 "id": "keyterm:Ability",
@@ -6617,11 +6596,39 @@
 "preferred_label": "फसह"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "चेला बनना"
+},
+{
+"id": "person:Simon.7",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "शमौन"
+},
+{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "मन"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "यहूदा"
 },
 {
 "id": "realia:Bowl",
@@ -6747,67 +6754,11 @@
 "preferred_label": "शमौन"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "बाध्य"
-},
-{
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "शैतान"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "चुना हुआ"
-},
-{
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "पतरस"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "आत्मा"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "पवित्रशास्त्र"
+"preferred_label": "धन्य"
 },
 {
 "id": "keyterm:BearWitness",
@@ -6817,11 +6768,67 @@
 "preferred_label": "गवाही देना"
 },
 {
-"id": "keyterm:Happy",
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "पतरस"
+},
+{
+"id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "धन्य"
+"preferred_label": "पवित्रशास्त्र"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "आत्मा"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "शैतान"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "बाध्य"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "चुना हुआ"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
 },
 {
 "id": "realia:MoneyBox",
@@ -6919,6 +6926,13 @@
 "preferred_label": "यीशु"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3125,
+"match_method": "canonical",
+"preferred_label": "पतरस"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.3125,
@@ -6940,13 +6954,6 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "person:Peter",
-"type": "person",
-"confidence": 0.3125,
-"match_method": "canonical",
-"preferred_label": "पतरस"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3125,
@@ -6954,11 +6961,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
+"preferred_label": "आज्ञा"
 },
 {
 "id": "keyterm:Disciple",
@@ -6968,11 +6975,11 @@
 "preferred_label": "चेला बनना"
 },
 {
-"id": "keyterm:Commandment",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "आज्ञा"
+"preferred_label": "सचमुच!"
 },
 {
 "id": "group:Jews",
@@ -7049,18 +7056,18 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2786,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
 "id": "person:Philip",
 "type": "person",
 "confidence": 0.2786,
 "match_method": "canonical",
 "preferred_label": "फिलिप्पुस"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2786,
+"match_method": "canonical",
+"preferred_label": "नाम"
 },
 {
 "id": "person:Jesus.2",
@@ -7077,32 +7084,18 @@
 "preferred_label": "सत्य"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "सचमुच!"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "जीवन"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
 "id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "थोमा"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "वचन"
 },
 {
 "id": "keyterm:Heart",
@@ -7112,11 +7105,25 @@
 "preferred_label": "मन"
 },
 {
-"id": "keyterm:Word",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "वचन"
+"preferred_label": "सचमुच!"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 },
 {
 "id": "realia:House",
@@ -7165,13 +7172,6 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.3571,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
-},
-{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.3571,
@@ -7179,11 +7179,11 @@
 "preferred_label": "आज्ञा"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3286,
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.3571,
 "match_method": "canonical",
-"preferred_label": "प्रेम"
+"preferred_label": "पवित्र आत्मा"
 },
 {
 "id": "keyterm:Ability",
@@ -7193,18 +7193,11 @@
 "preferred_label": "योग्यता"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Love",
 "type": "keyterm",
-"confidence": 0.2143,
+"confidence": 0.3286,
 "match_method": "canonical",
-"preferred_label": "सत्य"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "जीवन"
+"preferred_label": "प्रेम"
 },
 {
 "id": "keyterm:Always",
@@ -7219,6 +7212,20 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "माँगना"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "सत्य"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "जीवन"
 }
 ]
 }
@@ -7267,18 +7274,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.48,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.48,
 "match_method": "canonical",
 "preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.48,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
 },
 {
 "id": "person:Judas",
@@ -7288,18 +7295,32 @@
 "preferred_label": "यहूदा"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "आज्ञा देना"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "यीशु"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "मन"
 },
 {
 "id": "keyterm:Peace",
@@ -7323,25 +7344,11 @@
 "preferred_label": "यहूदा"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "यीशु"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
-},
-{
-"id": "keyterm:Heart",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "मन"
+"preferred_label": "नाम"
 }
 ]
 }
@@ -7439,11 +7446,25 @@
 "preferred_label": "चुना हुआ"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Clean",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "शुद्ध"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "आनन्द का कारण"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "वचन"
 },
 {
 "id": "keyterm:Disciple",
@@ -7451,6 +7472,13 @@
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
 },
 {
 "id": "keyterm:Glory",
@@ -7467,32 +7495,11 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Clean",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "शुद्ध"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "आनन्द का कारण"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "वचन"
+"preferred_label": "नाम"
 }
 ]
 }
@@ -7541,13 +7548,6 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.29,
@@ -7562,39 +7562,18 @@
 "preferred_label": "गवाही देना"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
 "id": "keyterm:Friendship",
 "type": "keyterm",
 "confidence": 0.215,
 "match_method": "canonical",
 "preferred_label": "मित्रता"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "सत्य"
-},
-{
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "चुना हुआ"
 },
 {
 "id": "keyterm:Law",
@@ -7604,11 +7583,39 @@
 "preferred_label": "व्यवस्था"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "नाम"
+},
+{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "सत्य"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "चुना हुआ"
 }
 ]
 }
@@ -7657,32 +7664,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "सत्य"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "धर्मी होना"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
+"preferred_label": "न्याय"
 },
 {
 "id": "keyterm:Ability",
@@ -7692,6 +7678,13 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
 "id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.26,
@@ -7699,11 +7692,32 @@
 "preferred_label": "मुकदमा"
 },
 {
-"id": "keyterm:Judgment",
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.26,
 "match_method": "canonical",
-"preferred_label": "न्याय"
+"preferred_label": "धर्मी होना"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "सत्य"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "माँगना"
 },
 {
 "id": "keyterm:Priesthood",
@@ -7711,6 +7725,13 @@
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "याजकपद"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "मन"
 },
 {
 "id": "keyterm:Glory",
@@ -7727,13 +7748,6 @@
 "preferred_label": "टहल-सेवा करना"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
-},
-{
 "id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.18,
@@ -7741,18 +7755,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "मन"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "माँगना"
+"preferred_label": "ठहराया"
 },
 {
 "id": "realia:Synagogue",
@@ -7800,11 +7807,11 @@
 "preferred_label": "माँगना"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "योग्यता"
 },
 {
 "id": "keyterm:Surely",
@@ -7821,11 +7828,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "योग्यता"
+"preferred_label": "नाम"
 },
 {
 "id": "keyterm:Disciple",
@@ -7833,13 +7840,6 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "चेलों का समूह"
 },
 {
 "id": "person:Jesus.2",
@@ -7854,6 +7854,13 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "मन"
+},
+{
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "चेलों का समूह"
 }
 ]
 }
@@ -7915,25 +7922,11 @@
 "preferred_label": "ढाढ़स बाँधना"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "मेल-मिलाप करना"
 },
 {
 "id": "group:GenericDisciples",
@@ -7955,6 +7948,20 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "मित्रता"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "मेल-मिलाप करना"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "नाम"
 }
 ]
 }
@@ -8087,25 +8094,11 @@
 "preferred_label": "सत्य"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "सदा"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "पवित्रता"
 },
 {
 "id": "person:Jesus.2",
@@ -8115,13 +8108,6 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "माँगना"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -8129,11 +8115,25 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Destroy",
+"id": "keyterm:AskFor",
 "type": "keyterm",
-"confidence": 0.1842,
+"confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "नष्ट करना"
+"preferred_label": "माँगना"
+},
+{
+"id": "keyterm:Consecration.2",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "पवित्रता"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
 },
 {
 "id": "keyterm:Authority.2",
@@ -8143,11 +8143,32 @@
 "preferred_label": "अधिकार"
 },
 {
-"id": "keyterm:Happen",
+"id": "keyterm:Destroy",
+"type": "keyterm",
+"confidence": 0.1842,
+"match_method": "canonical",
+"preferred_label": "नष्ट करना"
+},
+{
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "पूरा करना"
+"preferred_label": "शरीर"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "आकाश"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "वचन"
 },
 {
 "id": "keyterm:Holy",
@@ -8155,6 +8176,20 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "पवित्र"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -8169,34 +8204,6 @@
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "पवित्रशास्त्र"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "आकाश"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "वचन"
 }
 ]
 }
@@ -8280,11 +8287,11 @@
 "preferred_label": "विश्वास करना"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "माँगना"
 },
 {
 "id": "keyterm:Just",
@@ -8294,11 +8301,11 @@
 "preferred_label": "धर्मी होना"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "माँगना"
+"preferred_label": "नाम"
 }
 ]
 }
@@ -8410,18 +8417,18 @@
 "preferred_label": "कैफा"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
 "id": "place:Nazareth",
 "type": "place",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "नासरत"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
 },
 {
 "id": "keyterm:Disciple",
@@ -8438,11 +8445,11 @@
 "preferred_label": "पतरस"
 },
 {
-"id": "person:Malchus",
-"type": "person",
+"id": "group:MilitaryMembers",
+"type": "group",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "मलखुस"
+"preferred_label": "सैनिक"
 },
 {
 "id": "person:Annas",
@@ -8452,18 +8459,11 @@
 "preferred_label": "हन्ना"
 },
 {
-"id": "group:MilitaryMembers",
-"type": "group",
+"id": "person:Malchus",
+"type": "person",
 "confidence": 0.1964,
 "match_method": "canonical",
-"preferred_label": "सैनिक"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
+"preferred_label": "मलखुस"
 },
 {
 "id": "group:GenericOfficials",
@@ -8473,25 +8473,25 @@
 "preferred_label": "सरकारी अधिकारी"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "किद्रोन"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "नाम"
 },
 {
 "id": "group:Pharisee",
@@ -8501,11 +8501,11 @@
 "preferred_label": "फरीसी"
 },
 {
-"id": "realia:Torch",
-"type": "realia",
-"confidence": 0.1364,
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "मशाल"
+"preferred_label": "किद्रोन"
 },
 {
 "id": "realia:Lantern",
@@ -8520,6 +8520,13 @@
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "म्यान"
+},
+{
+"id": "realia:Torch",
+"type": "realia",
+"confidence": 0.1364,
+"match_method": "canonical",
+"preferred_label": "मशाल"
 }
 ]
 }
@@ -8610,13 +8617,6 @@
 "preferred_label": "यीशु"
 },
 {
-"id": "person:GenericServant",
-"type": "person",
-"confidence": 0.2692,
-"match_method": "canonical",
-"preferred_label": "एक सेवक"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2692,
@@ -8624,18 +8624,11 @@
 "preferred_label": "माँगना"
 },
 {
-"id": "person:Annas",
+"id": "person:GenericServant",
 "type": "person",
-"confidence": 0.1846,
+"confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "हन्ना"
-},
-{
-"id": "person:Caiaphas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "कैफा"
+"preferred_label": "एक सेवक"
 },
 {
 "id": "keyterm:Ability",
@@ -8645,11 +8638,11 @@
 "preferred_label": "योग्यता"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Annas",
+"type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "हन्ना"
 },
 {
 "id": "keyterm:BearWitness",
@@ -8659,18 +8652,25 @@
 "preferred_label": "गवाही देना"
 },
 {
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "कैफा"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "मन्दिर"
-},
-{
-"id": "realia:Courtyard",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "आँगन"
 },
 {
 "id": "realia:Door",
@@ -8685,6 +8685,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "मुर्गा"
+},
+{
+"id": "realia:Courtyard",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "आँगन"
 },
 {
 "id": "realia:Synagogue",
@@ -8782,11 +8789,11 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "keyterm:Truth",
+"id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "सत्य"
+"preferred_label": "फसह"
 },
 {
 "id": "keyterm:Ability",
@@ -8796,11 +8803,11 @@
 "preferred_label": "योग्यता"
 },
 {
-"id": "keyterm:Passover",
+"id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.2692,
 "match_method": "canonical",
-"preferred_label": "फसह"
+"preferred_label": "सत्य"
 },
 {
 "id": "realia:Palace",
@@ -8817,25 +8824,18 @@
 "preferred_label": "उचित होना"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "राज्य"
-},
-{
-"id": "person:Caiaphas",
+"id": "person:Barabbas",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "कैफा"
+"preferred_label": "बरअब्बा"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "गवाही देना"
 },
 {
 "id": "keyterm:Defilement",
@@ -8845,20 +8845,6 @@
 "preferred_label": "अशुद्ध करना"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "ठहराया"
-},
-{
-"id": "person:Barabbas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "बरअब्बा"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -8866,11 +8852,32 @@
 "preferred_label": "व्यवस्था"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "person:Caiaphas",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "कैफा"
+},
+{
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
+"preferred_label": "राज्य"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "ठहराया"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
 }
 ]
 }
@@ -9017,13 +9024,6 @@
 "preferred_label": "तिबिरियुस"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "अधिकार"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2562,
@@ -9031,11 +9031,39 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "अधिकार"
+},
+{
 "id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.1963,
 "match_method": "canonical",
 "preferred_label": "झड़बेरी"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "चोगा"
+},
+{
+"id": "realia:Crown.2",
+"type": "realia",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "मुकुट"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1963,
+"match_method": "canonical",
+"preferred_label": "कँटीली झाड़ी"
 },
 {
 "id": "realia:Crown",
@@ -9052,27 +9080,6 @@
 "preferred_label": "बबूल"
 },
 {
-"id": "realia:Crown.2",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "मुकुट"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "चोगा"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "कँटीली झाड़ी"
-},
-{
 "id": "place:Gabbatha",
 "type": "place",
 "confidence": 0.1906,
@@ -9080,25 +9087,18 @@
 "preferred_label": "गब्बता"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "भय"
-},
-{
 "id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "व्यवस्था"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
 },
 {
 "id": "keyterm:Ought",
@@ -9113,6 +9113,13 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "फसह"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "भय"
 },
 {
 "id": "realia:Palace",
@@ -9280,18 +9287,18 @@
 "preferred_label": "पिलातुस"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "पवित्रशास्त्र"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "पवित्रशास्त्र"
 },
 {
 "id": "realia:SourWine",
@@ -9329,13 +9336,6 @@
 "preferred_label": "क्लियुपास"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "पूरा करना"
-},
-{
 "id": "place:Golgotha",
 "type": "place",
 "confidence": 0.1821,
@@ -9343,18 +9343,18 @@
 "preferred_label": "गुलगुता"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "आत्मा"
-},
-{
 "id": "person:Marymagdalene",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "मरियम मगदलीनी"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "आत्मा"
 },
 {
 "id": "keyterm:Love",
@@ -9371,6 +9371,13 @@
 "preferred_label": "याजक"
 },
 {
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "पूरा करना"
+},
+{
 "id": "flora:Hyssop",
 "type": "flora",
 "confidence": 0.1364,
@@ -9378,18 +9385,18 @@
 "preferred_label": "जूफा"
 },
 {
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "अंगरखा"
-},
-{
 "id": "realia:Lot",
 "type": "realia",
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "चिट्ठी"
+},
+{
+"id": "realia:Tunic.2",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "अंगरखा"
 }
 ]
 }
@@ -9501,18 +9508,18 @@
 ],
 "acai": [
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.45,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.45,
 "match_method": "canonical",
 "preferred_label": "यीशु"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.45,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
 },
 {
 "id": "keyterm:Body.3",
@@ -9529,13 +9536,6 @@
 "preferred_label": "क्रूस"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "पवित्रशास्त्र"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.275,
@@ -9548,6 +9548,13 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "पिलातुस"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "पवित्रशास्त्र"
 },
 {
 "id": "realia:Aloes",
@@ -9585,11 +9592,32 @@
 "preferred_label": "अरिमतियाह"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "गवाही देना"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "चेला बनना"
+},
+{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "पूरा करना"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "लहू"
 },
 {
 "id": "keyterm:Fear",
@@ -9606,13 +9634,6 @@
 "preferred_label": "सच्चा"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "गवाही देना"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1875,
@@ -9620,18 +9641,11 @@
 "preferred_label": "विश्रामदिन"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.1875,
+"id": "flora:Aloes",
+"type": "flora",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "चेला बनना"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "लहू"
+"preferred_label": "एलवा"
 },
 {
 "id": "realia:Myrrh",
@@ -9639,13 +9653,6 @@
 "confidence": 0.1442,
 "match_method": "canonical",
 "preferred_label": "गन्धरस"
-},
-{
-"id": "flora:Aloes",
-"type": "flora",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "एलवा"
 },
 {
 "id": "realia:Spear",
@@ -9806,25 +9813,11 @@
 "preferred_label": "सनी का कपड़ा"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "विश्वास करना"
-},
-{
 "id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "सप्ताह"
-},
-{
-"id": "keyterm:Friendship",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "मित्रता"
 },
 {
 "id": "keyterm:Body.3",
@@ -9834,11 +9827,11 @@
 "preferred_label": "शरीर"
 },
 {
-"id": "deity:Lord",
+"id": "deity:Angel",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "यहोवा"
+"preferred_label": "एक स्वर्गदूत"
 },
 {
 "id": "keyterm:Scripture",
@@ -9848,11 +9841,25 @@
 "preferred_label": "पवित्रशास्त्र"
 },
 {
-"id": "deity:Angel",
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "मित्रता"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "विश्वास करना"
+},
+{
+"id": "deity:Lord",
 "type": "deity",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "एक स्वर्गदूत"
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:BandOfCloth",
@@ -10027,32 +10034,11 @@
 "preferred_label": "पाप करना"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "भय"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "धन्य"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "नाम"
+"preferred_label": "प्रतीक"
 },
 {
 "id": "group:Jews",
@@ -10062,25 +10048,18 @@
 "preferred_label": "यहूदी"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "चेलों का समूह"
-},
-{
-"id": "keyterm:Example",
+"id": "keyterm:Week",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "प्रतीक"
+"preferred_label": "सप्ताह"
 },
 {
-"id": "keyterm:Faithfulness",
+"id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "विश्वासयोग्यता"
+"preferred_label": "विश्वासघात करना"
 },
 {
 "id": "keyterm:Life",
@@ -10090,11 +10069,46 @@
 "preferred_label": "जीवन"
 },
 {
-"id": "keyterm:Week",
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "चेलों का समूह"
+},
+{
+"id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "सप्ताह"
+"preferred_label": "विश्वासयोग्यता"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "नाम"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "भय"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "धन्य"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
 },
 {
 "id": "keyterm:Forgive",
@@ -10102,13 +10116,6 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "क्षमा करना"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "विश्वासघात करना"
 },
 {
 "id": "realia:Nail",
@@ -10262,18 +10269,18 @@
 "preferred_label": "फेंकने का जाल"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.2864,
-"match_method": "canonical",
-"preferred_label": "मछली पकड़ने का जाल"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.2864,
 "match_method": "canonical",
 "preferred_label": "जहाज"
+},
+{
+"id": "realia:Fishnet",
+"type": "realia",
+"confidence": 0.2864,
+"match_method": "canonical",
+"preferred_label": "मछली पकड़ने का जाल"
 },
 {
 "id": "person:Nathanael",
@@ -10283,25 +10290,11 @@
 "preferred_label": "नतनएल"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "पुनरुत्थान"
-},
-{
-"id": "person:Zebedee",
+"id": "person:Thomas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "जब्दी"
+"preferred_label": "थोमा"
 },
 {
 "id": "place:Cana",
@@ -10311,11 +10304,18 @@
 "preferred_label": "काना"
 },
 {
-"id": "keyterm:Authority.2",
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "गलील की झील"
+},
+{
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "अधिकार"
+"preferred_label": "पुनरुत्थान"
 },
 {
 "id": "place:Galilee",
@@ -10325,18 +10325,25 @@
 "preferred_label": "गलील"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "keyterm:Love",
+"type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "गलील की झील"
+"preferred_label": "प्रेम"
 },
 {
-"id": "person:Thomas",
+"id": "person:Zebedee",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "थोमा"
+"preferred_label": "जब्दी"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "अधिकार"
 },
 {
 "id": "realia:Cubit.2",
@@ -10441,18 +10448,18 @@
 "preferred_label": "मित्रता"
 },
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.3727,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3727,
 "match_method": "canonical",
 "preferred_label": "चेला बनना"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.3727,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
 },
 {
 "id": "fauna:Lamb",
@@ -10462,25 +10469,11 @@
 "preferred_label": "भेड़"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "सचमुच!"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "सच्चा"
+"preferred_label": "गवाही देना"
 },
 {
 "id": "keyterm:Ability",
@@ -10490,6 +10483,27 @@
 "preferred_label": "योग्यता"
 },
 {
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "सच्चा"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "सचमुच!"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1909,
@@ -10497,11 +10511,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1909,
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "गवाही देना"
+"preferred_label": "बकरी"
 },
 {
 "id": "fauna:Flock",
@@ -10516,13 +10530,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "चर्मपत्र का पुलिंदा"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "बकरी"
 }
 ]
 }
